@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Normative Sources Catalog Schema",
+  "type": "object",
+  "required": ["schema_version", "sources"],
+  "properties": {
+    "schema_version": { "type": "string" },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "scope", "category", "pillars", "authority", "fetch_mode", "url", "enabled"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+          "title": { "type": "string", "minLength": 1 },
+          "scope": { "type": "string", "enum": ["federal", "jalisco", "sat", "sevac"] },
+          "category": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+          "pillars": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+          "authority": { "type": "string", "minLength": 1 },
+          "fetch_mode": { "type": "string", "enum": ["pdf", "html_pdf_index", "html", "binary"] },
+          "url": { "type": "string", "pattern": "^https?://" },
+          "link_pattern": { "type": "string" },
+          "seed_filename": { "type": "string" },
+          "output_filename": { "type": "string" },
+          "topics": { "type": "array", "items": { "type": "string" } },
+          "enabled": { "type": "boolean" }
+        }
+      }
+    }
+  }
+}

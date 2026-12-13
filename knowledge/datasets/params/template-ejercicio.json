@@ -1,0 +1,22 @@
+{
+  "ejercicio": 2026,
+  "ente_tipo": "plantilla",
+  "fuente_oficial_verificada": null,
+  "uma_diaria": null,
+  "compras_jalisco_umbrales": {
+    "adjudicacion_directa_max": null,
+    "invitacion_tres_max": null
+  },
+  "viaticos_plazo_max_dias": null,
+  "cheque_caducidad_dias": null,
+  "deposito_sin_identificar_max_dias": null,
+  "fais_tope_indirectos_pct": "0.03",
+  "fais_tope_desarrollo_institucional_pct": "0.02",
+  "retencion_archivo_min_anios": 5,
+  "tasas_ipejal": {
+    "fuente_tabulador": null,
+    "cuota_trabajador_pct": null,
+    "aportacion_patronal_pct": null
+  },
+  "lista_69b_rfcs": []
+}

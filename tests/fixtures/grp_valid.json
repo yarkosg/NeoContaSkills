@@ -1,0 +1,103 @@
+{
+  "ente": "Municipio Ejemplo Jalisco",
+  "tipo_ente": "municipio",
+  "ejercicio": 2026,
+  "ingresos_partidas": [
+    { "cri": "1101", "estimado": "500000.00", "modificado": "500000.00", "devengado": "450000.00", "recaudado": "450000.00", "devengo_simultaneo": false }
+  ],
+  "egresos_partidas": [
+    { "fuente": "RAMO_28", "cog": "3111", "modificado": "200000.00", "comprometido": "180000.00", "devengado": "180000.00", "ejercido": "180000.00", "pagado": "150000.00" },
+    { "fuente": "FAIS", "cog": "6121", "modificado": "300000.00", "comprometido": "200000.00", "devengado": "200000.00", "ejercido": "200000.00", "pagado": "200000.00" }
+  ],
+  "resumen_presupuestal_contable": {
+    "salidas_efectivo_egresos": "350000.00",
+    "cuentas_por_pagar_presupuestales": "30000.00"
+  },
+  "cuentas_bancarias": [
+    { "cuenta": "CTA-FAIS-001", "etiquetado": true, "fondos_operados": ["FAIS"], "saldo_cierre": "100000.00", "rendimientos_generados": "1250.00", "rendimientos_registrados": "1250.00", "rendimientos_aplicados_o_reintegrados": true },
+    { "cuenta": "CTA-CORR-002", "etiquetado": false, "fondos_operados": ["RAMO_28", "PROPIOS"], "saldo_cierre": "50000.00", "rendimientos_generados": "0.00", "rendimientos_registrados": "0.00", "rendimientos_aplicados_o_reintegrados": true }
+  ],
+  "cierre_ejercicio": {
+    "cuenta_8_1_saldo_cierre": "0.00",
+    "cuenta_8_2_saldo_cierre": "0.00",
+    "resultado_ejercicio": "70000.00",
+    "resultado_traspasado_patrimonio": "70000.00",
+    "saldo_inicial_apertura": "120000.00",
+    "saldo_cierre_anterior": "120000.00"
+  },
+  "estados_financieros": {
+    "activo": "500000.00",
+    "pasivo": "100000.00",
+    "hacienda_publica": "400000.00",
+    "resultado_actividades": "70000.00",
+    "resultado_situacion_financiera": "70000.00",
+    "resultado_variacion_hacienda": "70000.00",
+    "efectivo_final_flujos": "150000.00",
+    "efectivo_situacion_financiera": "150000.00",
+    "variacion_efectivo_cambios": "30000.00",
+    "variacion_efectivo_flujos": "30000.00",
+    "ingresos_analitico_devengado": "450000.00",
+    "ingresos_actividades": "450000.00",
+    "egresos_analitico_devengado": "380000.00",
+    "gastos_actividades": "180000.00",
+    "inversion_capitalizable": "200000.00"
+  },
+  "conciliaciones_bancarias": [
+    {
+      "cuenta": "CTA-CORR-002",
+      "saldo_contable": "50000.00",
+      "cheques_transito": "5000.00",
+      "depositos_no_identificados": "1000.00",
+      "comisiones_no_registradas": "200.00",
+      "rendimientos_no_registrados": "100.00",
+      "saldo_estado_cuenta": "53900.00",
+      "cheque_mas_antiguo_dias": 20,
+      "deposito_mas_antiguo_dias": 5
+    }
+  ],
+  "fondos_revolventes": [
+    { "fondo": "CAJA-TESORERIA", "monto_autorizado": "15000.00", "monto_comprobado_o_ejercido": "12000.00", "fraccionamiento_detectado": false }
+  ],
+  "deuda_publica": [
+    { "instrumento": "CRED-BANOBRAS-01", "folio_rpu": "RPU-JAL-2026-001", "autorizacion_congreso": true, "saldo_inicial": "100000.00", "disposiciones": "0.00", "amortizaciones": "20000.00", "saldo_final": "80000.00" }
+  ],
+  "juicios_contingencias": [
+    { "expediente": "LAB-10/2025", "estatus": "ACTIVO", "monto_estimado": "50000.00", "registrado_cuentas_orden": true }
+  ],
+  "operaciones_segregacion": [
+    { "operacion_id": "OP-100", "monto": "18000.00", "solicita_compromete": "usr_compras", "valida_recepcion": "usr_almacen", "autoriza_pago": "usr_tesorero", "registra_concilia": "usr_contador" }
+  ],
+  "periodos": { "2026-01": "CERRADO", "2026-02": "ABIERTO" },
+  "catalogo_claves_vigentes": ["5.1.1.1", "1.2.3.5"],
+  "polizas": [
+    { "id": "POL-001", "fecha": "2026-02-10", "periodo": "2026-02", "clave_contable": "5.1.1.1", "estado": "ACTIVA", "en_bitacora": true, "es_ajuste_autorizado": false, "monto": "18000.00" }
+  ],
+  "fondos_especiales": [
+    { "fondo": "FAIS", "monto_fondo": "1000000.00", "gastos_indirectos": "25000.00", "desarrollo_institucional": "15000.00", "destino_autorizado": true },
+    { "fondo": "FORTAMUN", "monto_fondo": "500000.00", "destino_autorizado": true }
+  ],
+  "convenios": [
+    { "convenio_id": "CONV-INFRA-01", "monto": "100000.00", "fecha_compromiso": "2026-03-01", "fecha_limite_compromiso": "2026-03-31", "fecha_devengo": "2026-06-15", "fecha_limite_devengo": "2026-08-31" }
+  ],
+  "almacen": [
+    { "clave": "MAT-001", "existencia": "50.00", "valor_fisico": "25000.00", "valor_contable": "25000.00" }
+  ],
+  "resguardo_documental": [
+    { "documento_id": "EXP-001", "tiene_soporte_xml_pdf": true, "anios_retencion": 6, "marcado_purga": false, "auditoria_o_deuda_vigente": false }
+  ],
+  "operaciones_fiscales": [
+    { "referencia": "UUID-001", "rfc_proveedor": "PROV800101AAA", "monto": "10000.00", "estatus_cfdi": "VIGENTE", "pagado": true, "en_lista_69b": false }
+  ],
+  "anticipos_obra_proveedores": [
+    { "contrato": "OP-2026-01", "saldo_por_amortizar": "0.00", "finiquito_emitido": true, "vencido": false }
+  ],
+  "gastos_por_comprobar": [
+    { "folio": "VIAT-01", "saldo_pendiente": "0.00", "dias_sin_comprobar": 5, "es_exfuncionario": false }
+  ],
+  "ayudas_sociales": [
+    { "programa": "APOYO-ESCOLAR", "monto": "30000.00", "requiere_padron": true, "tiene_padron": true, "tiene_recibo_firmado": true }
+  ],
+  "cuentas_puente_heredadas": [
+    { "cuenta": "1.1.9.9-DEPURACION", "saldo": "50000.00", "antiguedad_dias": 600, "tiene_acuerdo_depuracion": true }
+  ]
+}

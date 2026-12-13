@@ -1,0 +1,33 @@
+# Python & cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+
+# Entornos y secretos
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+
+# Paquetes exportados multiplataforma (regenerables con scripts/export_platforms.py)
+dist/
+
+# Logs y temporales
+*.log
+tmp/
+
+# Banco normativo generado localmente (regenerable con scripts/sync_normativa.py)
+# Se versionan sources.json, manifest.json, README.md, markdown/**/*.md, datasets/params/ y estructura .gitkeep
+knowledge/raw_html/
+knowledge/archive/
+knowledge/index/*.sqlite
+knowledge/index/*.sqlite-*
+knowledge/pdfs/**/*.pdf
+knowledge/datasets/oficiales/
+knowledge/images/**/*.png
+knowledge/images/**/*.jpg
+knowledge/images/**/*.jpeg
+knowledge/images/**/*.webp

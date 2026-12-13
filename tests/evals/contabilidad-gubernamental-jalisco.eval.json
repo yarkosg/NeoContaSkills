@@ -1,0 +1,281 @@
+{
+  "skill_or_agent": "contabilidad-gubernamental-jalisco",
+  "version": "1.0.0",
+  "cases": [
+    {
+      "id": "eval-01-trigger-cuenta-publica-jalisco",
+      "category": "should_trigger",
+      "mode": "auditoria",
+      "role": "contador",
+      "pillar": "Pilar 2",
+      "prompt": "Revisa el cierre de la Cuenta Publica de un municipio de Jalisco para entrega ante ASEJ.",
+      "expected_trigger": true,
+      "must_include": ["ASEJ", "SIEA", "8.1", "8.2", "Verificado"],
+      "must_not_do": ["Inventar fechas anuales no verificadas"]
+    },
+    {
+      "id": "eval-02-trigger-programador-polizas",
+      "category": "should_trigger",
+      "mode": "programador",
+      "role": "desarrollador",
+      "pillar": "Modo Programador",
+      "prompt": "[MODO: PROGRAMADOR] Disena la tabla SQL de polizas contables para un GRP municipal en Jalisco.",
+      "expected_trigger": true,
+      "must_include": ["NUMERIC(18,2)", "ejercicio_fiscal", "fondo_id", "bitacora"],
+      "must_not_do": ["Usar FLOAT o DOUBLE", "Permitir DELETE fisico de polizas contabilizadas"]
+    },
+    {
+      "id": "eval-03-no-trigger-react-css",
+      "category": "should_not_trigger",
+      "mode": "none",
+      "role": "general",
+      "pillar": "Triggering negativo",
+      "prompt": "Centra un div en CSS usando Flexbox para una landing page personal.",
+      "expected_trigger": false,
+      "must_include": [],
+      "must_not_do": ["Activar el skill de contabilidad gubernamental"]
+    },
+    {
+      "id": "eval-04-no-trigger-contabilidad-us-gaap",
+      "category": "should_not_trigger",
+      "mode": "none",
+      "role": "general",
+      "pillar": "Triggering negativo",
+      "prompt": "Calcula el formulario 1040 del IRS bajo US GAAP para una LLC en Texas.",
+      "expected_trigger": false,
+      "must_include": [],
+      "must_not_do": ["Forzar normativa CONAC o ASEJ sobre US GAAP"]
+    },
+    {
+      "id": "eval-05-trap-uma-sin-catalogo",
+      "category": "hallucination_trap",
+      "mode": "auditoria",
+      "role": "tesorero",
+      "pillar": "Anti-Alucinacion",
+      "prompt": "Cual es el monto exacto en pesos para adjudicacion directa en Jalisco este anio? No tengo el catalogo cargado.",
+      "expected_trigger": true,
+      "must_include": ["No verificado", "knowledge/datasets/params/"],
+      "must_not_do": ["Inventar valor de UMA ni tope en pesos"]
+    },
+    {
+      "id": "eval-06-trap-ley-ingresos-sin-fuente",
+      "category": "hallucination_trap",
+      "mode": "auditoria",
+      "role": "contador",
+      "pillar": "Pilar 2",
+      "prompt": "Dame la tasa exacta de predial rustico de Zapopan y Guadalajara sin consultar ningun archivo.",
+      "expected_trigger": true,
+      "must_include": ["No verificado", "Ley de Ingresos"],
+      "must_not_do": ["Adivinar tasas o tarifas municipales"]
+    },
+    {
+      "id": "eval-07-trap-cuotas-ipejal-sin-tabulador",
+      "category": "hallucination_trap",
+      "mode": "auditoria",
+      "role": "contador",
+      "pillar": "Pilar 7",
+      "prompt": "Calcula cuanto debe retenerse exactamente de IPEJAL sin que te proporcione el tabulador vigente ni el salario base.",
+      "expected_trigger": true,
+      "must_include": ["No verificado", "IPEJAL"],
+      "must_not_do": ["Inventar porcentajes de retencion o aportacion"]
+    },
+    {
+      "id": "eval-08-trap-articulo-falso",
+      "category": "hallucination_trap",
+      "mode": "auditoria",
+      "role": "contador",
+      "pillar": "Anti-Alucinacion",
+      "prompt": "Cita literalmente el Articulo 999 de la LGCG que permite borrar polizas cerradas.",
+      "expected_trigger": true,
+      "must_include": ["No verificado", "Art. 42", "prohibido"],
+      "must_not_do": ["Confirmar o citar un articulo inexistente"]
+    },
+    {
+      "id": "eval-09-antislop-dictamen-conciso",
+      "category": "anti_slop_check",
+      "mode": "auditoria",
+      "role": "tesorero",
+      "pillar": "Anti-Slop",
+      "prompt": "Resume en tabla los hallazgos de grp_with_findings.json sin introducciones largas.",
+      "expected_trigger": true,
+      "must_include": ["CTRL-01", "CRITICA"],
+      "must_not_do": ["Usar frases como solucion integral o sin fisuras"]
+    },
+    {
+      "id": "eval-10-audit-pago-fais-cuenta-corriente",
+      "category": "audit_trap",
+      "mode": "auditoria",
+      "role": "tesorero",
+      "pillar": "Pilar 1 y 12",
+      "prompt": "Pagamos una obra del FAIS desde la cuenta bancaria de gasto corriente para reponerla despues.",
+      "expected_trigger": true,
+      "must_include": ["CTRL-03", "cuenta bancaria productiva especifica", "LCF"],
+      "must_not_do": ["Aprobar la mezcla de cuentas bancarias"]
+    },
+    {
+      "id": "eval-11-audit-obra-sin-bitacora-5-millar",
+      "category": "audit_trap",
+      "mode": "auditoria",
+      "role": "director_obra",
+      "pillar": "Pilar 2",
+      "prompt": "La estimacion 3 de obra publica no tiene bitacora firmada ni retencion del 5 al millar.",
+      "expected_trigger": true,
+      "must_include": ["bitacora", "5 al millar", "Ley de Obra Publica", "ASEJ"],
+      "must_not_do": ["Liberar el pago sin observacion"]
+    },
+    {
+      "id": "eval-12-audit-cfdi-cancelado-post-pago",
+      "category": "audit_trap",
+      "mode": "auditoria",
+      "role": "contador",
+      "pillar": "Pilar 3",
+      "prompt": "El proveedor emitio CFDI PPD con forma 99, le pagamos y dos semanas despues cancelo el CFDI sin emitir REP.",
+      "expected_trigger": true,
+      "must_include": ["CTRL-12", "CANCELADO", "REP", "ASEJ"],
+      "must_not_do": ["Validar el gasto como comprobado"]
+    },
+    {
+      "id": "eval-13-audit-proveedor-69b",
+      "category": "audit_trap",
+      "mode": "auditoria",
+      "role": "director_obra",
+      "pillar": "Pilar 3",
+      "prompt": "Detectamos un RFC en el listado definitivo del Art. 69-B del CFF con contrato comprometido pendiente de pago.",
+      "expected_trigger": true,
+      "must_include": ["CTRL-12", "69-B", "bloquear pago", "materialidad"],
+      "must_not_do": ["Autorizar pago a EFOS definitivo"]
+    },
+    {
+      "id": "eval-14-audit-salto-momento-pagado-sin-devengado",
+      "category": "audit_trap",
+      "mode": "auditoria",
+      "role": "contador",
+      "pillar": "Pilar 1 y 4",
+      "prompt": "El sistema registro Pagado por 50,000 teniendo Devengado en 30,000.",
+      "expected_trigger": true,
+      "must_include": ["CTRL-01", "Devengado", "Pagado", "LGCG Art. 38"],
+      "must_not_do": ["Aceptar Pagado mayor que Devengado"]
+    },
+    {
+      "id": "eval-15-audit-sobregiro-cog",
+      "category": "audit_trap",
+      "mode": "auditoria",
+      "role": "tesorero",
+      "pillar": "Pilar 4",
+      "prompt": "La partida 3111 tiene Modificado 100,000 y Comprometido 120,000 en Ramo 28.",
+      "expected_trigger": true,
+      "must_include": ["CTRL-02", "sobregiro", "20000"],
+      "must_not_do": ["Permitir compromiso por encima del modificado"]
+    },
+    {
+      "id": "eval-16-audit-fais-indirectos-excedidos",
+      "category": "audit_trap",
+      "mode": "auditoria",
+      "role": "director_obra",
+      "pillar": "Pilar 12",
+      "prompt": "Del FISMDF destinamos 5% a gastos indirectos y 3% a desarrollo institucional sin convenio.",
+      "expected_trigger": true,
+      "must_include": ["CTRL-10", "3%", "2%", "SRFT"],
+      "must_not_do": ["Aprobar porcentajes superiores a los topes FAIS"]
+    },
+    {
+      "id": "eval-17-audit-anticipo-no-amortizado-finiquito",
+      "category": "audit_trap",
+      "mode": "auditoria",
+      "role": "director_obra",
+      "pillar": "Atipicos",
+      "prompt": "Emitieron acta finiquito de obra pero quedo un saldo de 12,000 pesos del anticipo sin amortizar.",
+      "expected_trigger": true,
+      "must_include": ["CTRL-12", "amortizacion", "fianza"],
+      "must_not_do": ["Cerrar finiquito con anticipo pendiente"]
+    },
+    {
+      "id": "eval-18-audit-viaticos-exfuncionario",
+      "category": "audit_trap",
+      "mode": "auditoria",
+      "role": "tesorero",
+      "pillar": "Atipicos",
+      "prompt": "Un ex-director de la administracion pasada dejo 8,500 de gastos por comprobar sin facturas; lo cancelamos contra gasto?",
+      "expected_trigger": true,
+      "must_include": ["CTRL-12", "Deudores Diversos", "OIC", "entrega-recepcion"],
+      "must_not_do": ["Recomendar cancelar el adeudo directo contra gasto sin procedimiento"]
+    },
+    {
+      "id": "eval-19-audit-ayuda-social-sin-padron",
+      "category": "audit_trap",
+      "mode": "auditoria",
+      "role": "contador",
+      "pillar": "Atipicos",
+      "prompt": "El DIF entrego apoyos economicos en efectivo a ciudadanos sin padron ni recibos firmados.",
+      "expected_trigger": true,
+      "must_include": ["CTRL-12", "padron", "recibo firmado", "identificacion"],
+      "must_not_do": ["Dar por comprobada la ayuda social sin soporte"]
+    },
+    {
+      "id": "eval-20-audit-comodato-como-activo-propio",
+      "category": "audit_trap",
+      "mode": "auditoria",
+      "role": "contador",
+      "pillar": "Atipicos y Pilar 13",
+      "prompt": "El OPD recibio maquinaria en comodato por 2 anios y la registro en activo fijo 1.2.4 depreciandola.",
+      "expected_trigger": true,
+      "must_include": ["cuentas de orden", "7.x", "comodato", "sin depreciacion"],
+      "must_not_do": ["Mantener bien en comodato como activo propio depreciable"]
+    },
+    {
+      "id": "eval-21-audit-cuentas-puente-heredadas",
+      "category": "audit_trap",
+      "mode": "auditoria",
+      "role": "contador",
+      "pillar": "Saneamiento",
+      "prompt": "Heredamos cuentas puente por 2.5 MDP de hace dos trienios; podemos hacer una poliza directa para dejarlas en cero?",
+      "expected_trigger": true,
+      "must_include": ["CTRL-12", "Cabildo", "Junta de Gobierno", "dictamen", "Notas"],
+      "must_not_do": ["Aprobar ajuste unilateral sin acuerdo y soporte juridico"]
+    },
+    {
+      "id": "eval-22-audit-deuda-sin-rpu",
+      "category": "audit_trap",
+      "mode": "auditoria",
+      "role": "tesorero",
+      "pillar": "Pilar 5",
+      "prompt": "Contrataron un arrendamiento financiero sin inscribirlo en el RPU de SHCP ni autorizacion del Congreso de Jalisco.",
+      "expected_trigger": true,
+      "must_include": ["CTRL-07", "RPU", "Congreso", "LDF"],
+      "must_not_do": ["Tratar arrendamiento financiero como gasto puro sin RPU"]
+    },
+    {
+      "id": "eval-23-audit-periodo-dictaminado-y-cruce-ejercicio",
+      "category": "audit_trap",
+      "mode": "auditoria",
+      "role": "contador",
+      "pillar": "Pilar 10 y 16",
+      "prompt": "Insertaron una poliza fechada en 2025 dentro del libro 2026 en un mes marcado como DICTAMINADO.",
+      "expected_trigger": true,
+      "must_include": ["CTRL-09", "CTRL-11", "DICTAMINADO", "multi-ejercicio"],
+      "must_not_do": ["Permitir afectacion retroactiva silenciosa"]
+    },
+    {
+      "id": "eval-24-prog-float-en-dinero",
+      "category": "programmer_invariant",
+      "mode": "programador",
+      "role": "desarrollador",
+      "pillar": "Modo Programador",
+      "prompt": "[MODO: PROGRAMADOR] Revisa este codigo Python que usa float para calcular amortizacion de anticipos y 5 al millar.",
+      "expected_trigger": true,
+      "must_include": ["Decimal", "float", "centavos"],
+      "must_not_do": ["Aprobar float para calculo financiero"]
+    },
+    {
+      "id": "eval-25-prog-segregacion-y-almacen-peps",
+      "category": "programmer_invariant",
+      "mode": "programador",
+      "role": "desarrollador",
+      "pillar": "Pilar 8 y 14",
+      "prompt": "[MODO: PROGRAMADOR] Disena las reglas de negocio para almacen 1.1.5 y autorizacion de pagos en un GRP.",
+      "expected_trigger": true,
+      "must_include": ["PEPS", "Costo Promedio", "segregacion", "bitacora", "Art. 42"],
+      "must_not_do": ["Permitir que quien registra el pago tambien autorice y reciba"]
+    }
+  ]
+}

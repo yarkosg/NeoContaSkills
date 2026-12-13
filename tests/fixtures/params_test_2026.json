@@ -1,0 +1,20 @@
+{
+  "ejercicio": 2026,
+  "ente_tipo": "municipio",
+  "fuente_oficial_verificada": "fixture_prueba_sintetica",
+  "uma_diaria": "115.00",
+  "compras_jalisco_umbrales": {
+    "adjudicacion_directa_max": "50000.00",
+    "invitacion_tres_max": "250000.00"
+  },
+  "viaticos_plazo_max_dias": 15,
+  "cheque_caducidad_dias": 180,
+  "deposito_sin_identificar_max_dias": 30,
+  "fais_tope_indirectos_pct": "0.03",
+  "fais_tope_desarrollo_institucional_pct": "0.02",
+  "retencion_archivo_min_anios": 5,
+  "tasas_ipejal": {
+    "fuente_tabulador": "fixture_prueba_sintetica"
+  },
+  "lista_69b_rfcs": ["EFOS900101XXX"]
+}

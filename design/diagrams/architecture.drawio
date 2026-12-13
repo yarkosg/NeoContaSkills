@@ -1,0 +1,109 @@
+<mxfile host="Electron" modified="2026-12-13T16:05:00.000Z" version="26.0.0">
+  <diagram id="neoconta-arch-1" name="Arquitectura NeoContaSkills">
+    <mxGraphModel dx="1422" dy="860" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Capa 1: 8 Plataformas IA -->
+        <mxCell id="layer-platforms" value="Capa Multiplataforma (8 Entornos IA desde SSOT: AGENTS.md / CLAUDE.md / GEMINI.md + scripts/export_platforms.py)" style="swimlane;startSize=30;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="30" width="1320" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="p-gemini" value="Gemini / CLI" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;" vertex="1" parent="layer-platforms">
+          <mxGeometry x="20" y="50" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p-agy" value="Antigravity" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;" vertex="1" parent="layer-platforms">
+          <mxGeometry x="180" y="50" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p-claude" value="Claude Web/Projects" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;" vertex="1" parent="layer-platforms">
+          <mxGeometry x="340" y="50" width="145" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p-claudecode" value="Claude Code" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;" vertex="1" parent="layer-platforms">
+          <mxGeometry x="505" y="50" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p-chatgpt" value="ChatGPT (&lt;=8k chars)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;" vertex="1" parent="layer-platforms">
+          <mxGeometry x="665" y="50" width="150" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p-codex" value="Codex CLI" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;" vertex="1" parent="layer-platforms">
+          <mxGeometry x="835" y="50" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p-hermes" value="Hermes" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;" vertex="1" parent="layer-platforms">
+          <mxGeometry x="995" y="50" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p-openclaw" value="OpenClaw (metadata)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;" vertex="1" parent="layer-platforms">
+          <mxGeometry x="1155" y="50" width="145" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- Capa 2: Skill y Agentes Dual-Mode -->
+        <mxCell id="layer-skill" value="Skill Productivo: contabilidad-gubernamental-jalisco (16 Pilares + Saneamiento + Operaciones Atipicas)" style="swimlane;startSize=30;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="200" width="640" height="280" as="geometry" />
+        </mxCell>
+        <mxCell id="mode-auditor" value="Modo Auditoria Contable&#10;(Solo lectura, Dictamen, ASEJ)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontStyle=1;" vertex="1" parent="layer-skill">
+          <mxGeometry x="20" y="50" width="280" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="mode-prog" value="Modo Programador Contable&#10;(GRP Decimal, Inmutabilidad, Tests)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontStyle=1;" vertex="1" parent="layer-skill">
+          <mxGeometry x="340" y="50" width="280" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="playbooks" value="Playbooks por Rol: Contador | Tesorero | Director de Obra | Desarrollador" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="layer-skill">
+          <mxGeometry x="20" y="135" width="600" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="refs-box" value="11 Referencias Modulares (Progressive Disclosure):&#10;CONAC/LGCG/LDF/LCF | ASEJ/Jalisco | SAT/Patrimonio/SEvAC | Deuda/RPU | Tesoreria | IPEJAL/Nomina | Control Interno/Entes/Periodos | PbR/FAIS/Inmuebles/Almacen | LGRA/FIEL/Multi-Ejercicio | Saneamiento y Atipicos" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;" vertex="1" parent="layer-skill">
+          <mxGeometry x="20" y="195" width="600" height="70" as="geometry" />
+        </mxCell>
+
+        <!-- Capa 2 Der: Motor Determinista GRP -->
+        <mxCell id="layer-motor" value="Motor Determinista GRP y Catalogos Dinamicos" style="swimlane;startSize=30;fillColor=#ffe6cc;strokeColor=#d79b00;fontStyle=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="720" y="200" width="640" height="280" as="geometry" />
+        </mxCell>
+        <mxCell id="audit-grp" value="scripts/audit_grp.py (Decimal exacto - 12 Controles)&#10;CTRL-01 Cuadre/Momentos | CTRL-02 Sobregiros | CTRL-03 Ramo 33&#10;CTRL-04 Cierre 8.x | CTRL-05 EEFF | CTRL-06 Bancos/Cajas&#10;CTRL-07 Deuda/RPU | CTRL-08 Segregacion | CTRL-09 Periodos&#10;CTRL-10 FAIS/FORTAMUN | CTRL-11 Almacen/Art.42 | CTRL-12 Atipicos/69-B" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d79b00;" vertex="1" parent="layer-motor">
+          <mxGeometry x="20" y="50" width="600" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="dynamic-params" value="Catalogos Dinamicos Anuales (knowledge/datasets/params/ + 69-B)&#10;UMA, Topes Compras, Leyes de Ingresos, ISR/IMSS/IPEJAL sin tocar codigo" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="layer-motor">
+          <mxGeometry x="20" y="190" width="600" height="70" as="geometry" />
+        </mxCell>
+
+        <!-- Capa 3 Izq: Banco Normativo -->
+        <mxCell id="layer-knowledge" value="Banco Normativo Oficial Actualizable (knowledge/ + sync_normativa.py + query_normativa.py)" style="swimlane;startSize=30;fillColor=#e1d5e7;strokeColor=#9673a6;fontStyle=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="530" width="640" height="260" as="geometry" />
+        </mxCell>
+        <mxCell id="sources-box" value="107 Fuentes Oficiales Verificadas (sources.json):&#10;79 CONAC (NOR_*, CLDF, MIF) | 8 ASEJ (PDF/XLSX/XLS) | 7 Leyes Diputados | 13 Portales (CONAC, ASEJ, Congreso Jal., Info Jal., SNCF, DOF, SAT, SHCP, INEGI, Bienestar, ITEI, IPEJAL)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#9673a6;" vertex="1" parent="layer-knowledge">
+          <mxGeometry x="20" y="45" width="600" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="pipeline-box" value="sync_normativa.py: 11 Categorias (&lt;scope&gt;/&lt;category&gt;/) -&gt; PDF + 1:1 Markdown + PNG + CATALOG.md + FTS5 (sin tildes)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#9673a6;" vertex="1" parent="layer-knowledge">
+          <mxGeometry x="20" y="125" width="600" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="query-box" value="query_normativa.py (--list --pillar | FTS5 remove_diacritics 2 | --read --page)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="layer-knowledge">
+          <mxGeometry x="20" y="195" width="600" height="45" as="geometry" />
+        </mxCell>
+
+        <!-- Capa 3 Der: Guardrails y QA -->
+        <mxCell id="layer-qa" value="Guardrails Anti-Alucinacion / Anti-Slop y Calidad Automatizada (QA/CI)" style="swimlane;startSize=30;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="720" y="530" width="640" height="260" as="geometry" />
+        </mxCell>
+        <mxCell id="guardrails-box" value="Veracidad Estricta y Anti-Slop (rules/AGENTS.md, anti-hallucination.md, anti-slop.md)&#10;Verificado | Inferencia | No verificado + Politica de Abstencion Obligatoria" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b85450;" vertex="1" parent="layer-qa">
+          <mxGeometry x="20" y="45" width="600" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="validator-box" value="tests/validate_repo.py + unittest (audit_grp, sync_normativa, export_platforms, new_item)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b85450;" vertex="1" parent="layer-qa">
+          <mxGeometry x="20" y="120" width="600" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="evals-box" value="tests/evals/: 25 Casos Trampa (Triggering, Trampas de Alucinacion, Anti-Slop, 4 Roles) + Hard-Fail Rubric" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="layer-qa">
+          <mxGeometry x="20" y="190" width="600" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- Conectores principales -->
+        <mxCell id="e-plat-skill" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#6c8ebf;strokeWidth=2;" edge="1" source="layer-platforms" target="layer-skill" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-skill-motor" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#82b366;strokeWidth=2;" edge="1" source="layer-skill" target="layer-motor" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-know-skill" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#9673a6;strokeWidth=2;" edge="1" source="layer-knowledge" target="layer-skill" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-qa-motor" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#b85450;strokeWidth=2;" edge="1" source="layer-qa" target="layer-motor" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

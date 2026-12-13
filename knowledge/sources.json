@@ -1,0 +1,2069 @@
+{
+  "schema_version": "1.0.0",
+  "sources": [
+    {
+      "id": "lgcg",
+      "title": "Ley General de Contabilidad Gubernamental",
+      "scope": "federal",
+      "authority": "Camara de Diputados / Congreso de la Union",
+      "fetch_mode": "pdf",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGCG.pdf",
+      "seed_filename": "LGCG_Vigente_DOF_14-05-2026.pdf",
+      "topics": [
+        "lgcg",
+        "momentos",
+        "cuenta-publica",
+        "resguardo-art-42-43",
+        "sed-art-54-79"
+      ],
+      "enabled": true,
+      "category": "01-leyes-federales",
+      "pillars": [
+        "pilar-01",
+        "pilar-04",
+        "pilar-11",
+        "pilar-16"
+      ]
+    },
+    {
+      "id": "ldfefm",
+      "title": "Ley de Disciplina Financiera de las Entidades Federativas y los Municipios",
+      "scope": "federal",
+      "authority": "Camara de Diputados / Congreso de la Union",
+      "fetch_mode": "pdf",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LDFEFM.pdf",
+      "seed_filename": "LDFEFM_Vigente_DOF_10-05-2022.pdf",
+      "topics": [
+        "ldf",
+        "balance-sostenible",
+        "servicios-personales",
+        "rpu",
+        "reintegros-art-17"
+      ],
+      "enabled": true,
+      "category": "01-leyes-federales",
+      "pillars": [
+        "pilar-01",
+        "pilar-05",
+        "pilar-12"
+      ]
+    },
+    {
+      "id": "lcf",
+      "title": "Ley de Coordinacion Fiscal",
+      "scope": "federal",
+      "authority": "Camara de Diputados / Congreso de la Union",
+      "fetch_mode": "pdf",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LCF.pdf",
+      "topics": [
+        "ramo-28",
+        "ramo-33",
+        "fais",
+        "fortamun-art-37"
+      ],
+      "enabled": true,
+      "category": "01-leyes-federales",
+      "pillars": [
+        "pilar-01",
+        "pilar-06",
+        "pilar-12"
+      ]
+    },
+    {
+      "id": "lgra",
+      "title": "Ley General de Responsabilidades Administrativas",
+      "scope": "federal",
+      "authority": "Camara de Diputados / Congreso de la Union",
+      "fetch_mode": "pdf",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGRA.pdf",
+      "topics": [
+        "lgra",
+        "faltas-graves",
+        "faltas-no-graves",
+        "peculado"
+      ],
+      "enabled": true,
+      "category": "01-leyes-federales",
+      "pillars": [
+        "pilar-08",
+        "pilar-15"
+      ]
+    },
+    {
+      "id": "cff",
+      "title": "Codigo Fiscal de la Federacion",
+      "scope": "sat",
+      "authority": "Camara de Diputados / Congreso de la Union",
+      "fetch_mode": "pdf",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf",
+      "topics": [
+        "cfdi",
+        "art-69",
+        "art-69-b",
+        "conservacion-fiscal"
+      ],
+      "enabled": true,
+      "category": "01-leyes-fiscales-y-portal",
+      "pillars": [
+        "pilar-03",
+        "pilar-16",
+        "atipicos"
+      ]
+    },
+    {
+      "id": "lisr",
+      "title": "Ley del Impuesto Sobre la Renta",
+      "scope": "sat",
+      "authority": "Camara de Diputados / Congreso de la Union",
+      "fetch_mode": "pdf",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf",
+      "topics": [
+        "isr-nomina",
+        "retenciones-honorarios",
+        "regimen-603"
+      ],
+      "enabled": true,
+      "category": "01-leyes-fiscales-y-portal",
+      "pillars": [
+        "pilar-03",
+        "pilar-07"
+      ]
+    },
+    {
+      "id": "liva",
+      "title": "Ley del Impuesto al Valor Agregado",
+      "scope": "sat",
+      "authority": "Camara de Diputados / Congreso de la Union",
+      "fetch_mode": "pdf",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LIVA.pdf",
+      "topics": [
+        "iva-retenciones",
+        "servicios-independientes"
+      ],
+      "enabled": true,
+      "category": "01-leyes-fiscales-y-portal",
+      "pillars": [
+        "pilar-03"
+      ]
+    },
+    {
+      "id": "conac-nor-01-01-003",
+      "title": "CONAC: Reglas de Operación de los Consejos de Armonización Contable de las Entidades Federativas",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_01_003.pdf",
+      "seed_filename": "NOR_01_01_003.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "02-marco-conceptual-y-postulados",
+      "pillars": [
+        "pilar-01",
+        "pilar-03"
+      ]
+    },
+    {
+      "id": "conac-nor-01-01-001",
+      "title": "CONAC: Marco conceptual de Contabilidad Gubernamental",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_01_001.pdf",
+      "seed_filename": "NOR_01_01_001.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "02-marco-conceptual-y-postulados",
+      "pillars": [
+        "pilar-01"
+      ]
+    },
+    {
+      "id": "conac-nor-01-01-002",
+      "title": "CONAC: Postulados básicos de Contabilidad Gubernamental",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_01_002.pdf",
+      "seed_filename": "NOR_01_01_002.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "02-marco-conceptual-y-postulados",
+      "pillars": [
+        "pilar-01"
+      ]
+    },
+    {
+      "id": "conac-nor-01-18-001",
+      "title": "CONAC: Manual de Contabilidad Gubernamental",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_18_001.pdf",
+      "seed_filename": "NOR_01_18_001.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "03-manual-contabilidad-y-matrices",
+      "pillars": [
+        "pilar-01",
+        "pilar-04",
+        "pilar-05",
+        "pilar-06"
+      ]
+    },
+    {
+      "id": "conac-nor-01-01-006",
+      "title": "CONAC: Antecedentes, Presentación e Introducción",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_01_006.pdf",
+      "seed_filename": "NOR_01_01_006.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "03-manual-contabilidad-y-matrices",
+      "pillars": [
+        "pilar-01"
+      ]
+    },
+    {
+      "id": "conac-nor-01-01-004",
+      "title": "CONAC: Capítulo I Aspectos Generales del Sistema de Contabilidad Gubernamental",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_01_004.pdf",
+      "seed_filename": "NOR_01_01_004.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "03-manual-contabilidad-y-matrices",
+      "pillars": [
+        "pilar-01"
+      ]
+    },
+    {
+      "id": "conac-nor-01-01-005",
+      "title": "CONAC: Capítulo II Fundamentos Metodológicos de la Integración y Producción Automática de Información Financiera",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_01_005.pdf",
+      "seed_filename": "NOR_01_01_005.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "03-manual-contabilidad-y-matrices",
+      "pillars": [
+        "pilar-01",
+        "pilar-04"
+      ]
+    },
+    {
+      "id": "conac-nor-01-03-001",
+      "title": "CONAC: Capítulo III Plan de Cuentas",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_03_001.pdf",
+      "seed_filename": "NOR_01_03_001.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "03-manual-contabilidad-y-matrices",
+      "pillars": [
+        "pilar-01",
+        "pilar-10"
+      ]
+    },
+    {
+      "id": "conac-nor-01-05-001",
+      "title": "CONAC: Capítulo IV Instructivos de Manejo de Cuentas",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_05_001.pdf",
+      "seed_filename": "NOR_01_05_001.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "03-manual-contabilidad-y-matrices",
+      "pillars": [
+        "pilar-01",
+        "saneamiento"
+      ]
+    },
+    {
+      "id": "conac-nor-01-06-002",
+      "title": "CONAC: Capítulo V Modelo de Asientos para el Registro Contable",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_06_002.pdf",
+      "seed_filename": "NOR_01_06_002.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "03-manual-contabilidad-y-matrices",
+      "pillars": [
+        "pilar-01",
+        "pilar-04",
+        "atipicos"
+      ]
+    },
+    {
+      "id": "conac-nor-01-06-001",
+      "title": "CONAC: Capítulo VI Guías Contabilizadoras",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_06_001.pdf",
+      "seed_filename": "NOR_01_06_001.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "03-manual-contabilidad-y-matrices",
+      "pillars": [
+        "pilar-01",
+        "pilar-05",
+        "pilar-06",
+        "atipicos"
+      ]
+    },
+    {
+      "id": "conac-nor-01-08-010",
+      "title": "CONAC: Capítulo VII de los Estados e Informes Contables, Presupuestarios, Programáticos y de los Indicadores de Postura Fiscal",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_08_010.pdf",
+      "seed_filename": "NOR_01_08_010.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "03-manual-contabilidad-y-matrices",
+      "pillars": [
+        "pilar-01",
+        "pilar-04"
+      ]
+    },
+    {
+      "id": "conac-nor-01-08-012",
+      "title": "CONAC: I. Objetivos y Consideraciones Generales",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_08_012.pdf",
+      "seed_filename": "NOR_01_08_012.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "03-manual-contabilidad-y-matrices",
+      "pillars": [
+        "pilar-01",
+        "pilar-04"
+      ]
+    },
+    {
+      "id": "conac-nor-01-08-001",
+      "title": "CONAC: a) Estado de Actividades",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_08_001.pdf",
+      "seed_filename": "NOR_01_08_001.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "03-manual-contabilidad-y-matrices",
+      "pillars": [
+        "pilar-01",
+        "pilar-04"
+      ]
+    },
+    {
+      "id": "conac-nor-01-08-002",
+      "title": "CONAC: b) Estado de Situación Financiera",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_08_002.pdf",
+      "seed_filename": "NOR_01_08_002.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "03-manual-contabilidad-y-matrices",
+      "pillars": [
+        "pilar-01",
+        "pilar-04"
+      ]
+    },
+    {
+      "id": "conac-nor-01-08-003",
+      "title": "CONAC: c) Estado de Variación en la Hacienda Pública",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_08_003.pdf",
+      "seed_filename": "NOR_01_08_003.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "03-manual-contabilidad-y-matrices",
+      "pillars": [
+        "pilar-01",
+        "pilar-04",
+        "saneamiento"
+      ]
+    },
+    {
+      "id": "conac-nor-01-08-006",
+      "title": "CONAC: d) Estado de Cambios en la Situación Financiera",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_08_006.pdf",
+      "seed_filename": "NOR_01_08_006.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "03-manual-contabilidad-y-matrices",
+      "pillars": [
+        "pilar-01",
+        "pilar-04"
+      ]
+    },
+    {
+      "id": "conac-nor-01-08-007",
+      "title": "CONAC: e) Estado de Flujos de Efectivo",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_08_007.pdf",
+      "seed_filename": "NOR_01_08_007.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "03-manual-contabilidad-y-matrices",
+      "pillars": [
+        "pilar-01",
+        "pilar-04",
+        "pilar-06"
+      ]
+    },
+    {
+      "id": "conac-nor-01-08-004",
+      "title": "CONAC: f) Estado Analítico del Activo",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_08_004.pdf",
+      "seed_filename": "NOR_01_08_004.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "03-manual-contabilidad-y-matrices",
+      "pillars": [
+        "pilar-01",
+        "pilar-04",
+        "pilar-13"
+      ]
+    },
+    {
+      "id": "conac-nor-01-08-005",
+      "title": "CONAC: g) Estado Analítico de la Deuda y Otros Pasivos",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_08_005.pdf",
+      "seed_filename": "NOR_01_08_005.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "03-manual-contabilidad-y-matrices",
+      "pillars": [
+        "pilar-01",
+        "pilar-04",
+        "pilar-05"
+      ]
+    },
+    {
+      "id": "conac-nor-01-08-011",
+      "title": "CONAC: h) Informe sobre Pasivos Contingentes",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_08_011.pdf",
+      "seed_filename": "NOR_01_08_011.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "03-manual-contabilidad-y-matrices",
+      "pillars": [
+        "pilar-01",
+        "pilar-05"
+      ]
+    },
+    {
+      "id": "conac-nor-01-08-008",
+      "title": "CONAC: i) Notas a los estados financieros",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_08_008.pdf",
+      "seed_filename": "NOR_01_08_008.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "03-manual-contabilidad-y-matrices",
+      "pillars": [
+        "pilar-01",
+        "pilar-04",
+        "saneamiento"
+      ]
+    },
+    {
+      "id": "conac-nor-01-04-008",
+      "title": "CONAC: Formato de conciliación entre los ingresos presupuestarios y contables, así como entre los egresos presupuestarios y los gastos contables",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_04_008.pdf",
+      "seed_filename": "NOR_01_04_008.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "03-manual-contabilidad-y-matrices",
+      "pillars": [
+        "pilar-01",
+        "pilar-04"
+      ]
+    },
+    {
+      "id": "conac-nor-01-09-001",
+      "title": "CONAC: a) Estado Analítico de Ingresos",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_09_001.pdf",
+      "seed_filename": "NOR_01_09_001.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "03-manual-contabilidad-y-matrices",
+      "pillars": [
+        "pilar-01",
+        "pilar-04"
+      ]
+    },
+    {
+      "id": "conac-nor-01-09-002",
+      "title": "CONAC: b) Estado Analítico del Ejercicio del Presupuesto de Egresos** incluye endeudamiento neto e intereses de la deuda",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_09_002.pdf",
+      "seed_filename": "NOR_01_09_002.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "03-manual-contabilidad-y-matrices",
+      "pillars": [
+        "pilar-01",
+        "pilar-04",
+        "pilar-05"
+      ]
+    },
+    {
+      "id": "conac-nor-01-09-006",
+      "title": "CONAC: c) Endeudamiento Neto",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_09_006.pdf",
+      "seed_filename": "NOR_01_09_006.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "03-manual-contabilidad-y-matrices",
+      "pillars": [
+        "pilar-01",
+        "pilar-05"
+      ]
+    },
+    {
+      "id": "conac-nor-01-09-007",
+      "title": "CONAC: d) Intereses de la Deuda",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_09_007.pdf",
+      "seed_filename": "NOR_01_09_007.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "03-manual-contabilidad-y-matrices",
+      "pillars": [
+        "pilar-01",
+        "pilar-05"
+      ]
+    },
+    {
+      "id": "conac-nor-01-09-004",
+      "title": "CONAC: a) Estados e Informes Programáticos",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_09_004.pdf",
+      "seed_filename": "NOR_01_09_004.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "03-manual-contabilidad-y-matrices",
+      "pillars": [
+        "pilar-01",
+        "pilar-11"
+      ]
+    },
+    {
+      "id": "conac-nor-01-09-005",
+      "title": "CONAC: a) Indicadores de Postura Fiscal",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_09_005.pdf",
+      "seed_filename": "NOR_01_09_005.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "03-manual-contabilidad-y-matrices",
+      "pillars": [
+        "pilar-01",
+        "pilar-04"
+      ]
+    },
+    {
+      "id": "conac-nor-01-07-001",
+      "title": "CONAC: a) Matrices de Conversión",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_07_001.pdf",
+      "seed_filename": "NOR_01_07_001.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "03-manual-contabilidad-y-matrices",
+      "pillars": [
+        "pilar-01",
+        "pilar-04"
+      ]
+    },
+    {
+      "id": "conac-nor-01-10-001",
+      "title": "CONAC: Manual de Contabilidad Gubernamental del Sistema Simplificado Básico (SSB) para los Municipios con Menos de Cinco Mil Habitantes",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_10_001.pdf",
+      "seed_filename": "NOR_01_10_001.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "03-manual-contabilidad-y-matrices",
+      "pillars": [
+        "pilar-01",
+        "pilar-09"
+      ]
+    },
+    {
+      "id": "conac-nor-01-10-002",
+      "title": "CONAC: Manual de Contabilidad Gubernamental del Sistema Simplificado General (SSG) para los Municipios con población de entre cinco mil a veinticinco mil habitantes",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_10_002.pdf",
+      "seed_filename": "NOR_01_10_002.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "03-manual-contabilidad-y-matrices",
+      "pillars": [
+        "pilar-01",
+        "pilar-09"
+      ]
+    },
+    {
+      "id": "conac-nor-01-04-006",
+      "title": "CONAC: Reglas de Registro y Valuación del Patrimonio",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_04_006.pdf",
+      "seed_filename": "NOR_01_04_006.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "05-patrimonio-inventarios-y-bienes",
+      "pillars": [
+        "pilar-01",
+        "pilar-03",
+        "pilar-13",
+        "pilar-14"
+      ]
+    },
+    {
+      "id": "conac-nor-01-04-005",
+      "title": "CONAC: a) Parámetros de Estimación de Vida Útil",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_04_005.pdf",
+      "seed_filename": "NOR_01_04_005.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "05-patrimonio-inventarios-y-bienes",
+      "pillars": [
+        "pilar-01",
+        "pilar-03",
+        "pilar-13"
+      ]
+    },
+    {
+      "id": "conac-nor-01-02-001",
+      "title": "CONAC: a) Clasificador por Rubros de Ingresos",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_02_001.pdf",
+      "seed_filename": "NOR_01_02_001.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "04-clasificadores-y-momentos",
+      "pillars": [
+        "pilar-01",
+        "pilar-10"
+      ]
+    },
+    {
+      "id": "conac-nor-01-02-002",
+      "title": "CONAC: b) Clasificación Administrativa",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_02_002.pdf",
+      "seed_filename": "NOR_01_02_002.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "04-clasificadores-y-momentos",
+      "pillars": [
+        "pilar-01",
+        "pilar-10"
+      ]
+    },
+    {
+      "id": "conac-nor-01-02-003",
+      "title": "CONAC: c) Clasificación Funcional del Gasto",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_02_003.pdf",
+      "seed_filename": "NOR_01_02_003.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "04-clasificadores-y-momentos",
+      "pillars": [
+        "pilar-01",
+        "pilar-10",
+        "pilar-11"
+      ]
+    },
+    {
+      "id": "conac-nor-01-02-004",
+      "title": "CONAC: d) Clasificación Programática",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_02_004.pdf",
+      "seed_filename": "NOR_01_02_004.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "04-clasificadores-y-momentos",
+      "pillars": [
+        "pilar-01",
+        "pilar-10",
+        "pilar-11"
+      ]
+    },
+    {
+      "id": "conac-nor-01-02-005",
+      "title": "CONAC: e) Clasificador por Tipo de Gasto",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_02_005.pdf",
+      "seed_filename": "NOR_01_02_005.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "04-clasificadores-y-momentos",
+      "pillars": [
+        "pilar-01",
+        "pilar-10"
+      ]
+    },
+    {
+      "id": "conac-nor-01-02-006",
+      "title": "CONAC: f) Clasificador por Objeto del Gasto",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_02_006.pdf",
+      "seed_filename": "NOR_01_02_006.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "04-clasificadores-y-momentos",
+      "pillars": [
+        "pilar-01",
+        "pilar-10"
+      ]
+    },
+    {
+      "id": "conac-nor-01-02-007",
+      "title": "CONAC: g) Clasificador por Fuentes de Financiamiento",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_02_007.pdf",
+      "seed_filename": "NOR_01_02_007.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "04-clasificadores-y-momentos",
+      "pillars": [
+        "pilar-01",
+        "pilar-10",
+        "pilar-12"
+      ]
+    },
+    {
+      "id": "conac-nor-01-04-002",
+      "title": "CONAC: a) Normas y Metodología para la Determinación de los Momentos Contables de los Ingresos",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_04_002.pdf",
+      "seed_filename": "NOR_01_04_002.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "04-clasificadores-y-momentos",
+      "pillars": [
+        "pilar-01",
+        "pilar-04"
+      ]
+    },
+    {
+      "id": "conac-nor-01-04-003",
+      "title": "CONAC: b) Normas y Metodología para la Determinación de los Momentos Contables de los Egresos",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_04_003.pdf",
+      "seed_filename": "NOR_01_04_003.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "04-clasificadores-y-momentos",
+      "pillars": [
+        "pilar-01",
+        "pilar-04"
+      ]
+    },
+    {
+      "id": "conac-nor-01-13-003",
+      "title": "CONAC: a) Lineamientos para la elaboración del Catálogo de Bienes que permita la interrelación automática con el Clasificador por Objeto del Gasto y la Lista de Cuentas",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_13_003.pdf",
+      "seed_filename": "NOR_01_13_003.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "05-patrimonio-inventarios-y-bienes",
+      "pillars": [
+        "pilar-03",
+        "pilar-13",
+        "pilar-14"
+      ]
+    },
+    {
+      "id": "conac-nor-01-13-004",
+      "title": "CONAC: b) Lineamientos dirigidos a asegurar que el Sistema de Contabilidad Gubernamental facilite el Registro y Control de los Inventarios de los Bienes Muebles e Inmuebles de los Entes Públicos",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_13_004.pdf",
+      "seed_filename": "NOR_01_13_004.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "05-patrimonio-inventarios-y-bienes",
+      "pillars": [
+        "pilar-03",
+        "pilar-13",
+        "pilar-14"
+      ]
+    },
+    {
+      "id": "conac-nor-01-13-005",
+      "title": "CONAC: c) Lineamientos para la Elaboración del Catálogo de Bienes Inmuebles que Permita la Interrelación Automática con el Clasificador por Objeto del Gasto y la Lista de Cuentas",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_13_005.pdf",
+      "seed_filename": "NOR_01_13_005.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "05-patrimonio-inventarios-y-bienes",
+      "pillars": [
+        "pilar-03",
+        "pilar-13"
+      ]
+    },
+    {
+      "id": "conac-nor-01-04-004",
+      "title": "CONAC: d) Lineamientos que deberán observar los entes públicos para registrar en las cuentas de activo los fideicomisos sin estructura orgánica y contratos análogos, incluyendo mandatos",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_04_004.pdf",
+      "seed_filename": "NOR_01_04_004.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "05-patrimonio-inventarios-y-bienes",
+      "pillars": [
+        "pilar-01",
+        "pilar-09"
+      ]
+    },
+    {
+      "id": "conac-nor-01-14-019",
+      "title": "CONAC: e) Lineamientos para el registro presupuestario y contable de los Recursos del Fondo de Aportaciones para la Nómina Educativa y Gasto Operativo",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_14_019.pdf",
+      "seed_filename": "NOR_01_14_019.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "07-portales-y-lineamientos",
+      "pillars": [
+        "pilar-01",
+        "pilar-07",
+        "pilar-12"
+      ]
+    },
+    {
+      "id": "conac-nor-01-14-020",
+      "title": "CONAC: f) Lineamientos para el registro de los Recursos del Fondo de Aportaciones Múltiples para las operaciones derivadas del Programa de Mejoramiento de la Infraestructura Física Educativa (Programa Escuelas al CIEN).",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_14_020.pdf",
+      "seed_filename": "NOR_01_14_020.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "07-portales-y-lineamientos",
+      "pillars": [
+        "pilar-01",
+        "pilar-12"
+      ]
+    },
+    {
+      "id": "conac-nor-01-15-001",
+      "title": "CONAC: g) Lineamientos sobre los Indicadores para Medir los Avances Físicos y Financieros relacionados con los Recursos Públicos Federales",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_15_001.pdf",
+      "seed_filename": "NOR_01_15_001.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "07-portales-y-lineamientos",
+      "pillars": [
+        "pilar-11",
+        "pilar-12"
+      ]
+    },
+    {
+      "id": "conac-nor-01-15-002",
+      "title": "CONAC: h) Lineamientos para la construcción y diseño de indicadores de desempeño mediante la Metodología de Marco Lógico",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_15_002.pdf",
+      "seed_filename": "NOR_01_15_002.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "07-portales-y-lineamientos",
+      "pillars": [
+        "pilar-11"
+      ]
+    },
+    {
+      "id": "conac-nor-01-13-002",
+      "title": "CONAC: a) Lineamientos Mínimos relativos al Diseño e Integración del Registro en los Libros Diario, Mayor e Inventarios y Balances (Registro Electrónico)",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_13_002.pdf",
+      "seed_filename": "NOR_01_13_002.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "04-clasificadores-y-momentos",
+      "pillars": [
+        "pilar-01",
+        "pilar-08",
+        "pilar-16"
+      ]
+    },
+    {
+      "id": "conac-nor-01-13-001",
+      "title": "CONAC: b) Lineamientos para el Registro Auxiliar Sujeto a Inventario de Bienes Arqueológicos, Artísticos e Históricos Bajo Custodia de los Entes Públicos",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_13_001.pdf",
+      "seed_filename": "NOR_01_13_001.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "05-patrimonio-inventarios-y-bienes",
+      "pillars": [
+        "pilar-03",
+        "pilar-13"
+      ]
+    },
+    {
+      "id": "conac-nor-01-14-001",
+      "title": "CONAC: a) Norma para armonizar la presentación de la información adicional a la iniciativa de la Ley de Ingresos",
+      "scope": "sevac",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_14_001.pdf",
+      "seed_filename": "NOR_01_14_001.pdf",
+      "topics": [
+        "conac",
+        "sevac"
+      ],
+      "enabled": true,
+      "category": "01-transparencia-y-evaluacion",
+      "pillars": [
+        "pilar-01",
+        "pilar-03"
+      ]
+    },
+    {
+      "id": "conac-nor-01-14-002",
+      "title": "CONAC: b) Norma para armonizar la presentación de la información adicional del Proyecto del Presupuesto de Egresos",
+      "scope": "sevac",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_14_002.pdf",
+      "seed_filename": "NOR_01_14_002.pdf",
+      "topics": [
+        "conac",
+        "sevac"
+      ],
+      "enabled": true,
+      "category": "01-transparencia-y-evaluacion",
+      "pillars": [
+        "pilar-01",
+        "pilar-03"
+      ]
+    },
+    {
+      "id": "conac-nor-01-14-003",
+      "title": "CONAC: c) Norma para la difusión a la ciudadanía de la Ley de Ingresos y del Presupuesto de Egresos",
+      "scope": "sevac",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_14_003.pdf",
+      "seed_filename": "NOR_01_14_003.pdf",
+      "topics": [
+        "conac",
+        "sevac"
+      ],
+      "enabled": true,
+      "category": "01-transparencia-y-evaluacion",
+      "pillars": [
+        "pilar-03"
+      ]
+    },
+    {
+      "id": "conac-nor-01-14-004",
+      "title": "CONAC: d) Norma para establecer la estructura del Calendario de Ingresos base mensual",
+      "scope": "sevac",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_14_004.pdf",
+      "seed_filename": "NOR_01_14_004.pdf",
+      "topics": [
+        "conac",
+        "sevac"
+      ],
+      "enabled": true,
+      "category": "01-transparencia-y-evaluacion",
+      "pillars": [
+        "pilar-03",
+        "pilar-06"
+      ]
+    },
+    {
+      "id": "conac-nor-01-14-010",
+      "title": "CONAC: e) Norma para establecer la estructura de información de la relación de las cuentas bancarias productivas específicas que se presentan en la cuenta pública, en las cuales se depositen los recursos federales transferidos",
+      "scope": "sevac",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_14_010.pdf",
+      "seed_filename": "NOR_01_14_010.pdf",
+      "topics": [
+        "conac",
+        "sevac"
+      ],
+      "enabled": true,
+      "category": "01-transparencia-y-evaluacion",
+      "pillars": [
+        "pilar-01",
+        "pilar-03",
+        "pilar-04",
+        "pilar-06"
+      ]
+    },
+    {
+      "id": "conac-nor-01-14-005",
+      "title": "CONAC: f) Norma para establecer la estructura del Calendario del Presupuesto de Egresos base mensual",
+      "scope": "sevac",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_14_005.pdf",
+      "seed_filename": "NOR_01_14_005.pdf",
+      "topics": [
+        "conac",
+        "sevac"
+      ],
+      "enabled": true,
+      "category": "01-transparencia-y-evaluacion",
+      "pillars": [
+        "pilar-03"
+      ]
+    },
+    {
+      "id": "conac-nor-01-14-007",
+      "title": "CONAC: Normas para establecer la estructura de información del formato del ejercicio y destino de gasto federalizado y reintegros",
+      "scope": "sevac",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_14_007.pdf",
+      "seed_filename": "NOR_01_14_007.pdf",
+      "topics": [
+        "conac",
+        "sevac"
+      ],
+      "enabled": true,
+      "category": "01-transparencia-y-evaluacion",
+      "pillars": [
+        "pilar-01",
+        "pilar-03",
+        "pilar-06",
+        "pilar-12"
+      ]
+    },
+    {
+      "id": "conac-nor-01-14-006",
+      "title": "CONAC: a) Norma para establecer la estructura de información de montos pagados por ayudas y subsidios",
+      "scope": "sevac",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_14_006.pdf",
+      "seed_filename": "NOR_01_14_006.pdf",
+      "topics": [
+        "conac",
+        "sevac"
+      ],
+      "enabled": true,
+      "category": "01-transparencia-y-evaluacion",
+      "pillars": [
+        "pilar-03",
+        "atipicos"
+      ]
+    },
+    {
+      "id": "conac-nor-01-14-008",
+      "title": "CONAC: b) Norma para establecer la estructura de los formatos de información de obligaciones pagadas o garantizadas con fondos federales",
+      "scope": "sevac",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_14_008.pdf",
+      "seed_filename": "NOR_01_14_008.pdf",
+      "topics": [
+        "conac",
+        "sevac"
+      ],
+      "enabled": true,
+      "category": "01-transparencia-y-evaluacion",
+      "pillars": [
+        "pilar-03",
+        "pilar-05",
+        "pilar-12"
+      ]
+    },
+    {
+      "id": "conac-nor-01-14-009",
+      "title": "CONAC: c) Norma para establecer la estructura de información del formato de programas con recursos federales por orden de gobierno",
+      "scope": "sevac",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_14_009.pdf",
+      "seed_filename": "NOR_01_14_009.pdf",
+      "topics": [
+        "conac",
+        "sevac"
+      ],
+      "enabled": true,
+      "category": "01-transparencia-y-evaluacion",
+      "pillars": [
+        "pilar-03",
+        "pilar-11",
+        "pilar-12"
+      ]
+    },
+    {
+      "id": "conac-nor-01-14-017",
+      "title": "CONAC: d) Norma para establecer la estructura de la información que las entidades federativas deberán presentar respecto al Fondo de Aportaciones para la Educación Tecnológica y de Adultos, y los formatos de presentación",
+      "scope": "sevac",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_14_017.pdf",
+      "seed_filename": "NOR_01_14_017.pdf",
+      "topics": [
+        "conac",
+        "sevac"
+      ],
+      "enabled": true,
+      "category": "01-transparencia-y-evaluacion",
+      "pillars": [
+        "pilar-03",
+        "pilar-12"
+      ]
+    },
+    {
+      "id": "conac-nor-01-14-013",
+      "title": "CONAC: e ) Norma para establecer la estructura de la información que las entidades federativas deberán presentar relativa a las aportaciones federales en materia de salud y los formatos de presentación",
+      "scope": "sevac",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_14_013.pdf",
+      "seed_filename": "NOR_01_14_013.pdf",
+      "topics": [
+        "conac",
+        "sevac"
+      ],
+      "enabled": true,
+      "category": "01-transparencia-y-evaluacion",
+      "pillars": [
+        "pilar-03",
+        "pilar-12"
+      ]
+    },
+    {
+      "id": "conac-nor-01-14-014",
+      "title": "CONAC: f) Normas y modelo de estructura de información relativa a los Fondos de Ayuda Federal para la Seguridad Pública",
+      "scope": "sevac",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_14_014.pdf",
+      "seed_filename": "NOR_01_14_014.pdf",
+      "topics": [
+        "conac",
+        "sevac"
+      ],
+      "enabled": true,
+      "category": "01-transparencia-y-evaluacion",
+      "pillars": [
+        "pilar-03",
+        "pilar-12"
+      ]
+    },
+    {
+      "id": "conac-nor-01-14-015",
+      "title": "CONAC: g) Norma para establecer la estructura de información del formato de aplicación de recursos del Fondo de Aportaciones para el Fortalecimiento de los Municipios y de las Demarcaciones Territoriales del Distrito Federal (FORTAMUN)",
+      "scope": "sevac",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_14_015.pdf",
+      "seed_filename": "NOR_01_14_015.pdf",
+      "topics": [
+        "conac",
+        "sevac"
+      ],
+      "enabled": true,
+      "category": "01-transparencia-y-evaluacion",
+      "pillars": [
+        "pilar-01",
+        "pilar-03",
+        "pilar-12"
+      ]
+    },
+    {
+      "id": "conac-nor-01-14-018",
+      "title": "CONAC: h) Lineamientos de información pública financiera para el Fondo de Aportaciones para la Infraestructura Social",
+      "scope": "sevac",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_14_018.pdf",
+      "seed_filename": "NOR_01_14_018.pdf",
+      "topics": [
+        "conac",
+        "sevac"
+      ],
+      "enabled": true,
+      "category": "01-transparencia-y-evaluacion",
+      "pillars": [
+        "pilar-01",
+        "pilar-03",
+        "pilar-12"
+      ]
+    },
+    {
+      "id": "conac-nor-01-14-011",
+      "title": "CONAC: a) Norma para establecer el formato para la difusión de los resultados de las evaluaciones de los recursos federales ministrados a las entidades federativas",
+      "scope": "sevac",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_14_011.pdf",
+      "seed_filename": "NOR_01_14_011.pdf",
+      "topics": [
+        "conac",
+        "sevac"
+      ],
+      "enabled": true,
+      "category": "01-transparencia-y-evaluacion",
+      "pillars": [
+        "pilar-03",
+        "pilar-11",
+        "pilar-12"
+      ]
+    },
+    {
+      "id": "conac-nor-01-11-002",
+      "title": "CONAC: Acuerdo por el que se armoniza la estructura de las cuentas públicas",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_11_002.pdf",
+      "seed_filename": "NOR_01_11_002.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "06-cuenta-publica-y-ldf",
+      "pillars": [
+        "pilar-01",
+        "pilar-04"
+      ]
+    },
+    {
+      "id": "conac-nor-01-04-007",
+      "title": "CONAC: Norma en materia de consolidación de Estados Financieros y demás información contable",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_04_007.pdf",
+      "seed_filename": "NOR_01_04_007.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "06-cuenta-publica-y-ldf",
+      "pillars": [
+        "pilar-01",
+        "pilar-09"
+      ]
+    },
+    {
+      "id": "conac-nor-01-13-006",
+      "title": "CONAC: Norma para establecer la estructura del formato de la relación de bienes que componen el patrimonio del ente público",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_13_006.pdf",
+      "seed_filename": "NOR_01_13_006.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "06-cuenta-publica-y-ldf",
+      "pillars": [
+        "pilar-03",
+        "pilar-13"
+      ]
+    },
+    {
+      "id": "conac-nor-01-12-002",
+      "title": "CONAC: Disposiciones Generales para el Archivo Contable Gubernamental",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_12_002.pdf",
+      "seed_filename": "NOR_01_12_002.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "06-cuenta-publica-y-ldf",
+      "pillars": [
+        "pilar-08",
+        "pilar-16"
+      ]
+    },
+    {
+      "id": "conac-nor-01-12-001",
+      "title": "CONAC: Clasificación Económica de los Ingresos, de los Gastos y del Financiamiento de los Entes Públicos",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_12_001.pdf",
+      "seed_filename": "NOR_01_12_001.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "04-clasificadores-y-momentos",
+      "pillars": [
+        "pilar-01",
+        "pilar-10"
+      ]
+    },
+    {
+      "id": "conac-nor-01-11-003",
+      "title": "CONAC: Metodología que permita hacer comparables las cifras presupuestales de los últimos seis ejercicios fiscales del ámbito federal",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_11_003.pdf",
+      "seed_filename": "NOR_01_11_003.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "07-portales-y-lineamientos",
+      "pillars": [
+        "pilar-01"
+      ]
+    },
+    {
+      "id": "conac-nor-01-11-001",
+      "title": "CONAC: Marco Metodológico Sobre la Forma y Términos en que Deberá Orientarse el Desarrollo del Análisis de los Componentes de las Finanzas Públicas con Relación a los Objetivos y Prioridades que, en la Materia, Establezca la Planeación del Desarrollo, para su Integración en la Cuenta Pública",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_11_001.pdf",
+      "seed_filename": "NOR_01_11_001.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "07-portales-y-lineamientos",
+      "pillars": [
+        "pilar-01",
+        "pilar-11"
+      ]
+    },
+    {
+      "id": "conac-nor-01-16-002",
+      "title": "CONAC: Norma de información financiera para precisar los alcances del Acuerdo 1 aprobado por el Consejo Nacional de Armonización Contable, en reunión del 3 de mayo de 2013 y publicado el 16 de mayo de 2013",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_16_002.pdf",
+      "seed_filename": "NOR_01_16_002.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "07-portales-y-lineamientos",
+      "pillars": [
+        "pilar-01",
+        "pilar-16"
+      ]
+    },
+    {
+      "id": "conac-cldf-01-01-001",
+      "title": "CONAC: Criterios para la elaboración y presentación homogénea de la información financiera y de los formatos a que hace referencia la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/normatividad/CLDF_01_01_001.pdf",
+      "seed_filename": "CLDF_01_01_001.pdf",
+      "topics": [
+        "conac",
+        "federal"
+      ],
+      "enabled": true,
+      "category": "06-cuenta-publica-y-ldf",
+      "pillars": [
+        "pilar-01",
+        "pilar-04",
+        "pilar-05"
+      ]
+    },
+    {
+      "id": "conac-manual-mif-municipal",
+      "title": "CONAC: Instructivo para el Uso del Módulo de Información Financiera Municipal (SEvAC)",
+      "scope": "sevac",
+      "authority": "CONAC",
+      "fetch_mode": "pdf",
+      "url": "https://www.conac.gob.mx/work/models/CONAC/SEvAC/micrositio/alcance/Manual_MIF_Municipal.pdf",
+      "seed_filename": "Manual_MIF_Municipal.pdf",
+      "topics": [
+        "conac",
+        "sevac"
+      ],
+      "enabled": true,
+      "category": "01-transparencia-y-evaluacion",
+      "pillars": [
+        "pilar-03",
+        "pilar-09"
+      ]
+    },
+    {
+      "id": "asej-formato-presupuesto-egresos-2026-asej-v4",
+      "title": "ASEJ: Plantilla Oficial Presupuesto de Egresos Municipal 2026 v4 (19 hojas)",
+      "scope": "jalisco",
+      "authority": "ASEJ",
+      "fetch_mode": "binary",
+      "url": "https://www.asej.gob.mx/capacitacion/sites/default/files/2025-12/Formato%20prespuesto%2020XX-v4%20%281%29.xlsx",
+      "seed_filename": "Formato_Presupuesto_Egresos_2026_ASEJ_v4.xlsx",
+      "topics": [
+        "asej",
+        "jalisco",
+        "cuenta-publica"
+      ],
+      "enabled": true,
+      "output_filename": "Formato_Presupuesto_Egresos_2026_ASEJ_v4.xlsx",
+      "category": "01-asej-formatos-y-lineamientos",
+      "pillars": [
+        "pilar-02",
+        "pilar-09",
+        "pilar-10"
+      ]
+    },
+    {
+      "id": "asej-formato-37-i-flujocontable-avances-estatal-asej",
+      "title": "ASEJ: Flujo Contable de Ingresos y Egresos (Avances de Gestión Financiera)",
+      "scope": "jalisco",
+      "authority": "ASEJ",
+      "fetch_mode": "binary",
+      "url": "https://www.asej.gob.mx/capacitacion/sites/default/files/2025-07/37_I_FlujoContable__0.xls",
+      "seed_filename": "Formato_37_I_FlujoContable_Avances_Estatal_ASEJ.xls",
+      "topics": [
+        "asej",
+        "jalisco",
+        "cuenta-publica"
+      ],
+      "enabled": true,
+      "output_filename": "Formato_37_I_FlujoContable_Avances_Estatal_ASEJ.xls",
+      "category": "01-asej-formatos-y-lineamientos",
+      "pillars": [
+        "pilar-02",
+        "pilar-04",
+        "pilar-06"
+      ]
+    },
+    {
+      "id": "asej-instructivo-presupuesto-municipal-asej",
+      "title": "ASEJ: Instructivo para el llenado de formatos del presupuesto municipal",
+      "scope": "jalisco",
+      "authority": "ASEJ",
+      "fetch_mode": "pdf",
+      "url": "https://www.asej.gob.mx/capacitacion/sites/default/files/2024-12/Instructivo%20presupuesto%20municipal.pdf",
+      "seed_filename": "Instructivo_Presupuesto_Municipal_ASEJ.pdf",
+      "topics": [
+        "asej",
+        "jalisco",
+        "cuenta-publica"
+      ],
+      "enabled": true,
+      "category": "01-asej-formatos-y-lineamientos",
+      "pillars": [
+        "pilar-02",
+        "pilar-09"
+      ]
+    },
+    {
+      "id": "asej-presupuesto-municipal-base-gestion-financiera-asej",
+      "title": "ASEJ: Presupuesto Municipal: Base de la gestión financiera",
+      "scope": "jalisco",
+      "authority": "ASEJ",
+      "fetch_mode": "pdf",
+      "url": "https://www.asej.gob.mx/capacitacion/sites/default/files/2024-12/Presupuesto.pdf",
+      "seed_filename": "Presupuesto_Municipal_Base_Gestion_Financiera_ASEJ.pdf",
+      "topics": [
+        "asej",
+        "jalisco",
+        "cuenta-publica"
+      ],
+      "enabled": true,
+      "category": "01-asej-formatos-y-lineamientos",
+      "pillars": [
+        "pilar-02",
+        "pilar-09"
+      ]
+    },
+    {
+      "id": "asej-calendario-obligaciones-estados-informes-asej",
+      "title": "ASEJ: Calendario de Obligaciones y Catálogo de Estados e Informes Financieros (F1-F23)",
+      "scope": "jalisco",
+      "authority": "ASEJ",
+      "fetch_mode": "pdf",
+      "url": "https://www.asej.gob.mx/capacitacion/sites/default/files/2023-08/Estados%20e%20informes%20con%20calendario.pdf",
+      "seed_filename": "Calendario_Obligaciones_Estados_Informes_ASEJ.pdf",
+      "topics": [
+        "asej",
+        "jalisco",
+        "cuenta-publica"
+      ],
+      "enabled": true,
+      "category": "01-asej-formatos-y-lineamientos",
+      "pillars": [
+        "pilar-02",
+        "pilar-10",
+        "pilar-15"
+      ]
+    },
+    {
+      "id": "asej-instructivo-siea-rendicion-cuentas-asej",
+      "title": "ASEJ: Instructivo para la descarga, instalación y uso del SIEA Subsistema Rendición de Cuentas",
+      "scope": "jalisco",
+      "authority": "ASEJ",
+      "fetch_mode": "pdf",
+      "url": "https://www.asej.gob.mx/capacitacion/sites/default/files/2022-04/Instrucciones_de_Instalacion_SIEA_2022.pdf",
+      "seed_filename": "Instructivo_SIEA_Rendicion_Cuentas_ASEJ.pdf",
+      "topics": [
+        "asej",
+        "jalisco",
+        "cuenta-publica"
+      ],
+      "enabled": true,
+      "category": "01-asej-formatos-y-lineamientos",
+      "pillars": [
+        "pilar-02",
+        "pilar-15",
+        "pilar-16"
+      ]
+    },
+    {
+      "id": "asej-paaya-2026-asej",
+      "title": "ASEJ: Programa Anual de Actividades y Auditorías 2026",
+      "scope": "jalisco",
+      "authority": "ASEJ",
+      "fetch_mode": "pdf",
+      "url": "https://www.asej.gob.mx/transparencia_asej/sites/default/files/2026-02/PAAyA_2026.pdf",
+      "seed_filename": "PAAyA_2026_ASEJ.pdf",
+      "topics": [
+        "asej",
+        "jalisco",
+        "cuenta-publica"
+      ],
+      "enabled": true,
+      "category": "01-asej-formatos-y-lineamientos",
+      "pillars": [
+        "pilar-02",
+        "pilar-15"
+      ]
+    },
+    {
+      "id": "asej-lineamientos-entrega-recepcion-asej",
+      "title": "ASEJ: Lineamientos para los Procesos de Entrega-Recepción ASEJ",
+      "scope": "jalisco",
+      "authority": "ASEJ",
+      "fetch_mode": "pdf",
+      "url": "https://www.asej.gob.mx/nivo-slider/demo/images/LINEAMIENTOS_ER_ASEJ.pdf",
+      "seed_filename": "Lineamientos_Entrega_Recepcion_ASEJ.pdf",
+      "topics": [
+        "asej",
+        "jalisco",
+        "cuenta-publica"
+      ],
+      "enabled": true,
+      "category": "01-asej-formatos-y-lineamientos",
+      "pillars": [
+        "pilar-02",
+        "pilar-08",
+        "saneamiento"
+      ]
+    },
+    {
+      "id": "conac-portal",
+      "title": "Portal Principal del Consejo Nacional de Armonizacion Contable (CONAC)",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "html",
+      "url": "https://www.conac.gob.mx/",
+      "topics": [
+        "federal"
+      ],
+      "enabled": true,
+      "category": "07-portales-y-lineamientos",
+      "pillars": [
+        "pilar-01"
+      ]
+    },
+    {
+      "id": "conac-normatividad-index",
+      "title": "CONAC — Indice Web de Normatividad Vigente",
+      "scope": "federal",
+      "authority": "CONAC",
+      "fetch_mode": "html",
+      "url": "https://www.conac.gob.mx/es/CONAC/Normatividad_Vigente",
+      "topics": [
+        "federal"
+      ],
+      "enabled": true,
+      "category": "07-portales-y-lineamientos",
+      "pillars": [
+        "pilar-01"
+      ]
+    },
+    {
+      "id": "sncf-portal",
+      "title": "Sistema Nacional de Coordinacion Fiscal (SNCF)",
+      "scope": "federal",
+      "authority": "SNCF",
+      "fetch_mode": "html",
+      "url": "https://www.sncf.gob.mx/",
+      "topics": [
+        "federal"
+      ],
+      "enabled": true,
+      "category": "07-portales-y-lineamientos",
+      "pillars": [
+        "pilar-01",
+        "pilar-12"
+      ]
+    },
+    {
+      "id": "dof-portal",
+      "title": "Diario Oficial de la Federacion (DOF)",
+      "scope": "federal",
+      "authority": "SEGOB / DOF",
+      "fetch_mode": "html",
+      "url": "https://dof.gob.mx/",
+      "topics": [
+        "federal"
+      ],
+      "enabled": true,
+      "category": "07-portales-y-lineamientos",
+      "pillars": [
+        "pilar-01",
+        "pilar-03"
+      ]
+    },
+    {
+      "id": "shcp-portal",
+      "title": "Secretaria de Hacienda y Credito Publico (LDF, RPU, SRFT)",
+      "scope": "federal",
+      "authority": "SHCP",
+      "fetch_mode": "html",
+      "url": "https://www.gob.mx/shcp",
+      "topics": [
+        "federal"
+      ],
+      "enabled": true,
+      "category": "07-portales-y-lineamientos",
+      "pillars": [
+        "pilar-01",
+        "pilar-05",
+        "pilar-12"
+      ]
+    },
+    {
+      "id": "sat-portal",
+      "title": "Servicio de Administracion Tributaria (CFDI 4.0, 69-B, Nomina)",
+      "scope": "sat",
+      "authority": "SAT",
+      "fetch_mode": "html",
+      "url": "https://www.sat.gob.mx/",
+      "topics": [
+        "sat"
+      ],
+      "enabled": true,
+      "category": "01-leyes-fiscales-y-portal",
+      "pillars": [
+        "pilar-03",
+        "pilar-07",
+        "pilar-16"
+      ]
+    },
+    {
+      "id": "asej-portal",
+      "title": "Auditoria Superior del Estado de Jalisco (ASEJ)",
+      "scope": "jalisco",
+      "authority": "ASEJ",
+      "fetch_mode": "html",
+      "url": "https://www.asej.gob.mx/",
+      "topics": [
+        "jalisco"
+      ],
+      "enabled": true,
+      "category": "02-portales-estatales-e-ipejal",
+      "pillars": [
+        "pilar-02",
+        "pilar-15"
+      ]
+    },
+    {
+      "id": "congreso-jalisco",
+      "title": "Congreso del Estado de Jalisco — Leyes Vigentes Estatales y Municipales",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "html",
+      "url": "https://congresoweb.congresojal.gob.mx/",
+      "topics": [
+        "jalisco"
+      ],
+      "enabled": true,
+      "category": "02-portales-estatales-e-ipejal",
+      "pillars": [
+        "pilar-02",
+        "pilar-05",
+        "pilar-08",
+        "pilar-09",
+        "pilar-15"
+      ]
+    },
+    {
+      "id": "info-jalisco",
+      "title": "Info Jalisco — Normatividad Estatal y Transparencia",
+      "scope": "jalisco",
+      "authority": "Gobierno del Estado de Jalisco",
+      "fetch_mode": "html",
+      "url": "https://info.jalisco.gob.mx/",
+      "topics": [
+        "jalisco"
+      ],
+      "enabled": true,
+      "category": "02-portales-estatales-e-ipejal",
+      "pillars": [
+        "pilar-02",
+        "pilar-03",
+        "pilar-09"
+      ]
+    },
+    {
+      "id": "inegi-uma",
+      "title": "INEGI — Unidad de Medida y Actualizacion (UMA)",
+      "scope": "federal",
+      "authority": "INEGI",
+      "fetch_mode": "html",
+      "url": "https://www.inegi.org.mx/temas/uma/",
+      "topics": [
+        "federal"
+      ],
+      "enabled": true,
+      "category": "07-portales-y-lineamientos",
+      "pillars": [
+        "pilar-02",
+        "pilar-03",
+        "pilar-10"
+      ]
+    },
+    {
+      "id": "bienestar-fais",
+      "title": "Secretaria de Bienestar — Lineamientos FAIS (FISE / FISMDF)",
+      "scope": "federal",
+      "authority": "Secretaria de Bienestar",
+      "fetch_mode": "html",
+      "url": "https://www.gob.mx/bienestar",
+      "topics": [
+        "federal"
+      ],
+      "enabled": true,
+      "category": "07-portales-y-lineamientos",
+      "pillars": [
+        "pilar-01",
+        "pilar-12"
+      ]
+    },
+    {
+      "id": "itei-jalisco",
+      "title": "ITEI Jalisco — Obligaciones de Transparencia Art. 8 LTAIPEJM",
+      "scope": "sevac",
+      "authority": "ITEI Jalisco",
+      "fetch_mode": "html",
+      "url": "https://www.itei.org.mx/v4/",
+      "topics": [
+        "sevac"
+      ],
+      "enabled": true,
+      "category": "01-transparencia-y-evaluacion",
+      "pillars": [
+        "pilar-02",
+        "pilar-03",
+        "pilar-09"
+      ]
+    },
+    {
+      "id": "ipejal-portal",
+      "title": "Instituto de Pensiones del Estado de Jalisco (IPEJAL)",
+      "scope": "jalisco",
+      "authority": "IPEJAL",
+      "fetch_mode": "html",
+      "url": "https://pensiones.jalisco.gob.mx/",
+      "topics": [
+        "jalisco"
+      ],
+      "enabled": true,
+      "category": "02-portales-estatales-e-ipejal",
+      "pillars": [
+        "pilar-02",
+        "pilar-07",
+        "pilar-09"
+      ]
+    }
+  ]
+}

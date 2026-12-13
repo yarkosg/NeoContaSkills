@@ -1,0 +1,102 @@
+{
+  "ente": "Municipio Con Anomalias Prueba",
+  "tipo_ente": "municipio",
+  "ejercicio": 2026,
+  "ingresos_partidas": [
+    { "cri": "4101", "estimado": "100000.00", "modificado": "100000.00", "devengado": "50000.00", "recaudado": "65000.00", "devengo_simultaneo": false }
+  ],
+  "egresos_partidas": [
+    { "fuente": "RAMO_28", "cog": "3111", "modificado": "100000.00", "comprometido": "120000.00", "devengado": "110000.00", "ejercido": "90000.00", "pagado": "95000.00" }
+  ],
+  "resumen_presupuestal_contable": {
+    "salidas_efectivo_egresos": "80000.00",
+    "cuentas_por_pagar_presupuestales": "10000.00"
+  },
+  "cuentas_bancarias": [
+    { "cuenta": "CTA-FAIS-MEZCLA", "etiquetado": true, "fondos_operados": ["FAIS", "RAMO_28"], "saldo_cierre": "50000.00", "rendimientos_generados": "500.00", "rendimientos_registrados": "0.00", "rendimientos_aplicados_o_reintegrados": false }
+  ],
+  "cierre_ejercicio": {
+    "cuenta_8_1_saldo_cierre": "1500.00",
+    "cuenta_8_2_saldo_cierre": "0.00",
+    "resultado_ejercicio": "40000.00",
+    "resultado_traspasado_patrimonio": "35000.00",
+    "saldo_inicial_apertura": "90000.00",
+    "saldo_cierre_anterior": "95000.00"
+  },
+  "estados_financieros": {
+    "activo": "300000.00",
+    "pasivo": "100000.00",
+    "hacienda_publica": "190000.00",
+    "resultado_actividades": "40000.00",
+    "resultado_situacion_financiera": "35000.00",
+    "resultado_variacion_hacienda": "35000.00",
+    "efectivo_final_flujos": "80000.00",
+    "efectivo_situacion_financiera": "75000.00",
+    "variacion_efectivo_cambios": "10000.00",
+    "variacion_efectivo_flujos": "10000.00",
+    "ingresos_analitico_devengado": "50000.00",
+    "ingresos_actividades": "50000.00",
+    "egresos_analitico_devengado": "110000.00",
+    "gastos_actividades": "100000.00",
+    "inversion_capitalizable": "10000.00"
+  },
+  "conciliaciones_bancarias": [
+    {
+      "cuenta": "CTA-CORR-ERR",
+      "saldo_contable": "50000.00",
+      "cheques_transito": "5000.00",
+      "depositos_no_identificados": "2000.00",
+      "comisiones_no_registradas": "100.00",
+      "rendimientos_no_registrados": "0.00",
+      "saldo_estado_cuenta": "55000.00",
+      "cheque_mas_antiguo_dias": 210,
+      "deposito_mas_antiguo_dias": 45
+    }
+  ],
+  "fondos_revolventes": [
+    { "fondo": "CAJA-OBRAS", "monto_autorizado": "10000.00", "monto_comprobado_o_ejercido": "12500.00", "fraccionamiento_detectado": true }
+  ],
+  "deuda_publica": [
+    { "instrumento": "CRED-SIN-RPU", "folio_rpu": "", "autorizacion_congreso": false, "saldo_inicial": "100000.00", "disposiciones": "0.00", "amortizaciones": "10000.00", "saldo_final": "95000.00" }
+  ],
+  "juicios_contingencias": [
+    { "expediente": "LAB-99/2024", "estatus": "ACTIVO", "monto_estimado": "120000.00", "registrado_cuentas_orden": false }
+  ],
+  "operaciones_segregacion": [
+    { "operacion_id": "OP-999", "monto": "25000.00", "solicita_compromete": "usr_mismo", "valida_recepcion": "usr_almacen", "autoriza_pago": "usr_mismo", "registra_concilia": "usr_cont" }
+  ],
+  "periodos": { "2026-01": "DICTAMINADO", "2026-02": "ABIERTO" },
+  "catalogo_claves_vigentes": ["5.1.1.1"],
+  "polizas": [
+    { "id": "POL-BAD-1", "fecha": "2025-12-20", "periodo": "2026-01", "clave_contable": "9.9.9.9", "estado": "CANCELADA", "en_bitacora": false, "es_ajuste_autorizado": false, "monto": "5000.00" }
+  ],
+  "fondos_especiales": [
+    { "fondo": "FAIS", "monto_fondo": "100000.00", "gastos_indirectos": "5000.00", "desarrollo_institucional": "3000.00", "destino_autorizado": true },
+    { "fondo": "FORTAMUN", "monto_fondo": "80000.00", "destino_autorizado": false }
+  ],
+  "convenios": [
+    { "convenio_id": "CONV-ERR", "monto": "50000.00", "fecha_compromiso": "2026-05-01", "fecha_limite_compromiso": "2026-04-30", "fecha_devengo": "2026-09-01", "fecha_limite_devengo": "2026-08-31" }
+  ],
+  "almacen": [
+    { "clave": "REF-99", "existencia": "-3.00", "valor_fisico": "1000.00", "valor_contable": "1500.00" }
+  ],
+  "resguardo_documental": [
+    { "documento_id": "EXP-BAD", "tiene_soporte_xml_pdf": false, "anios_retencion": 3, "marcado_purga": true, "auditoria_o_deuda_vigente": true }
+  ],
+  "operaciones_fiscales": [
+    { "referencia": "UUID-BAD", "rfc_proveedor": "EFOS900101XXX", "monto": "45000.00", "estatus_cfdi": "CANCELADO", "pagado": true, "en_lista_69b": false }
+  ],
+  "anticipos_obra_proveedores": [
+    { "contrato": "OP-FINIQUITO-CON-SALDO", "saldo_por_amortizar": "12000.00", "finiquito_emitido": true, "vencido": true }
+  ],
+  "gastos_por_comprobar": [
+    { "folio": "VIAT-EX", "saldo_pendiente": "3500.00", "dias_sin_comprobar": 45, "es_exfuncionario": true },
+    { "folio": "VIAT-VENC", "saldo_pendiente": "2000.00", "dias_sin_comprobar": 30, "es_exfuncionario": false }
+  ],
+  "ayudas_sociales": [
+    { "programa": "DESPENSAS-SIN-PADRON", "monto": "20000.00", "requiere_padron": true, "tiene_padron": false, "tiene_recibo_firmado": false }
+  ],
+  "cuentas_puente_heredadas": [
+    { "cuenta": "1.1.9.9-HEREDADA", "saldo": "250000.00", "antiguedad_dias": 900, "tiene_acuerdo_depuracion": false }
+  ]
+}

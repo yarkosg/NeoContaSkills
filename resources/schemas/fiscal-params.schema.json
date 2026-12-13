@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Parametros Fiscales y Legales Dinamicos por Ejercicio (Jalisco)",
+  "type": "object",
+  "required": ["ejercicio", "fuente_oficial_verificada", "uma_diaria", "compras_jalisco_umbrales", "viaticos_plazo_max_dias", "cheque_caducidad_dias", "deposito_sin_identificar_max_dias", "lista_69b_rfcs"],
+  "properties": {
+    "ejercicio": { "type": "integer", "minimum": 2020 },
+    "ente_tipo": { "type": "string", "enum": ["municipio", "opd", "fideicomiso", "estatal", "plantilla"] },
+    "fuente_oficial_verificada": { "type": ["string", "null"] },
+    "uma_diaria": { "type": ["string", "null"] },
+    "compras_jalisco_umbrales": {
+      "type": "object",
+      "required": ["adjudicacion_directa_max", "invitacion_tres_max"],
+      "properties": {
+        "adjudicacion_directa_max": { "type": ["string", "null"] },
+        "invitacion_tres_max": { "type": ["string", "null"] }
+      }
+    },
+    "viaticos_plazo_max_dias": { "type": ["integer", "null"], "minimum": 1 },
+    "cheque_caducidad_dias": { "type": ["integer", "null"], "minimum": 1 },
+    "deposito_sin_identificar_max_dias": { "type": ["integer", "null"], "minimum": 1 },
+    "fais_tope_indirectos_pct": { "type": ["string", "null"] },
+    "fais_tope_desarrollo_institucional_pct": { "type": ["string", "null"] },
+    "retencion_archivo_min_anios": { "type": ["integer", "null"], "minimum": 5 },
+    "tasas_ipejal": { "type": "object" },
+    "lista_69b_rfcs": { "type": "array", "items": { "type": "string" } }
+  }
+}
