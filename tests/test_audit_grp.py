@@ -5,11 +5,13 @@ from __future__ import annotations
 
 import csv
 import json
+import os
 import sys
 import tempfile
 import unittest
 from decimal import Decimal
 from pathlib import Path
+from unittest import mock
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO_ROOT / "skills" / "contabilidad-gubernamental-jalisco" / "scripts"))
@@ -67,6 +69,46 @@ class TestAuditGrp(unittest.TestCase):
         md = audit_grp.render_markdown(report)
         self.assertIn("Fuentes Oficiales Verificadas del Dictamen", md)
         self.assertIn("https://", md)
+
+    def test_ctrl09_requires_bitacora_on_closed_period_adjustment(self) -> None:
+        case = json.loads(json.dumps(self.valid_data))
+        case["polizas"] = [
+            {
+                "id": "POL-CERRADO-SIN-BITACORA",
+                "fecha": "2026-01-15",
+                "periodo": "2026-01",
+                "clave_contable": "5.1.1.1",
+                "estado": "ACTIVA",
+                "en_bitacora": False,
+                "es_ajuste_autorizado": True,
+                "monto": "5000.00",
+            }
+        ]
+        report = audit_grp.run_audit(case, params=self.params)
+        ctrl09 = [f for f in report["findings"] if f["control"] == "CTRL-09"]
+        self.assertEqual(len(ctrl09), 1)
+
+        case["polizas"][0]["en_bitacora"] = True
+        report_ok = audit_grp.run_audit(case, params=self.params)
+        ctrl09_ok = [f for f in report_ok["findings"] if f["control"] == "CTRL-09"]
+        self.assertEqual(ctrl09_ok, [])
+
+    def test_manifest_resolution_via_neoconta_root_env(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp) / "neoconta"
+            kdir = root / "knowledge"
+            kdir.mkdir(parents=True)
+            (kdir / "manifest.json").write_text(
+                json.dumps({"sources": {"demo-src": {"title": "Fuente Demo", "url": "https://example.gob.mx"}}}),
+                encoding="utf-8",
+            )
+            isolated_script = Path(tmp) / "external" / "skills" / "demo" / "scripts" / "audit_grp.py"
+            with (
+                mock.patch.dict(os.environ, {"NEOCONTA_ROOT": str(root)}),
+                mock.patch.object(audit_grp, "__file__", str(isolated_script)),
+            ):
+                sources = audit_grp._load_knowledge_manifest()
+                self.assertIn("demo-src", sources)
 
 
 if __name__ == "__main__":

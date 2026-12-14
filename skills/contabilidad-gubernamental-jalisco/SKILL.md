@@ -32,7 +32,7 @@ Identifica el modo y el perfil del usuario antes de responder o ejecutar accione
 - **Regla rectora ("Sin Fuente Oficial Verificada, No Se Afirma ni Se Propone"):** Toda observación de auditoría **y toda propuesta** contable o de código (asientos, reglas SQL, máquina de momentos, matrices CONAC, layouts ASEJ, solventaciones) debe fundamentarse en fuente oficial verificada en sesión. Prohibido citar leyes o criterios "de memoria" o con fórmulas genéricas (*"según la LGCG"*, *"conforme a CONAC"*).
 - **Cero invención:** No fabriques artículos legales, montos vigentes de UMA, umbrales anuales de compras, tasas de Leyes de Ingresos municipales, cuotas IPEJAL/IMSS vigentes, estatus de RFC en listas 69/69-B, ni salidas de auditoría.
 - **Flujo obligatorio de verificación oficial en 4 pasos:**
-  1. Ubica el documento en [knowledge/CATALOG.md](../../knowledge/CATALOG.md) o lista por pilar: `python scripts/query_normativa.py --list --pillar pilar-XX`.
+  1. Ubica el documento en `knowledge/CATALOG.md` o lista por pilar: `python scripts/query_normativa.py --list --pillar pilar-XX`.
   2. Extrae el precepto exacto: `python scripts/query_normativa.py --source <source_id> --article <num>` o busca términos exactos FTS5: `python scripts/query_normativa.py "<términos>" [--pillar pilar-XX] [--category <cat>]`.
   3. Lee páginas específicas en manuales sin artículos numerados: `python scripts/query_normativa.py --read <source_id> --page 1-3`.
   4. Documenta cada afirmación o propuesta con la **Ficha de Fundamentación Oficial** (`Instrumento y Autoridad | Precepto exacto | source_id, pág., URL oficial, SHA256 | Cita literal «...» | Comando ejecutado`). En `[MODO: PROGRAMADOR]` entrega además la **Matriz de Trazabilidad Normativa de la Propuesta**.
@@ -54,7 +54,7 @@ Para actualizar o verificar la última versión de la normatividad oficial en PD
 python scripts/sync_normativa.py --all
 ```
 
-> **Uso multi-workspace (instalación global en Antigravity):** Si esta skill se activa fuera de `NeoContaSkills`, antepone la ruta del repositorio local `NEOCONTA_ROOT=c:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills` al invocar `scripts/query_normativa.py`, `scripts/sync_normativa.py`, `skills/contabilidad-gubernamental-jalisco/scripts/audit_grp.py`, `knowledge/CATALOG.md` y `knowledge/datasets/params/`.
+> **Uso multi-workspace y modo web (Cuenta de Gemini):** Si esta skill se activa en CLI fuera del repositorio, define `NEOCONTA_ROOT=<ruta-local-NeoContaSkills>` (o antepone `$NEOCONTA_ROOT/`) al invocar `scripts/query_normativa.py`, `scripts/sync_normativa.py`, `skills/contabilidad-gubernamental-jalisco/scripts/audit_grp.py`, `knowledge/CATALOG.md` y `knowledge/datasets/params/`. En entorno web sin terminal local (Cuenta de Gemini), consulta las referencias empaquetadas en `references/` y `resources/` y verifica preceptos vigentes en portales oficiales `.gob.mx` antes de afirmar o proponer.
 
 ## 4. Mapa de Referencias (*Progressive Disclosure*)
 

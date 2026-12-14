@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import re
 import sqlite3
 import sys
@@ -12,6 +13,15 @@ from pathlib import Path
 from typing import Any
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
+
+
+def _default_root() -> Path:
+    env_root = os.environ.get("NEOCONTA_ROOT", "").strip()
+    if env_root:
+        candidate = Path(env_root).expanduser().resolve()
+        if candidate.exists():
+            return candidate
+    return REPO_ROOT
 MAX_READ_PAGES = 10
 DEFAULT_ARTICLE_MAX_CHARS = 4000
 ANY_ARTICLE_HDR_RE = re.compile(
@@ -425,7 +435,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--all-pages", action="store_true", help="Permite leer mas de 10 paginas con --read.")
     parser.add_argument("--limit", type=int, default=5, help="Maximo de resultados en busqueda.")
     parser.add_argument("--format", choices=["text", "json"], default="text", help="Formato de salida.")
-    parser.add_argument("--root", default=str(REPO_ROOT), help="Raiz del repositorio.")
+    parser.add_argument("--root", default=str(_default_root()), help="Raiz del repositorio.")
     args = parser.parse_args(argv)
 
     root = Path(args.root).resolve()

@@ -23,6 +23,7 @@ SLOP_WORDS_RE = re.compile(
 FENCED_CODE_RE = re.compile(r"```.*?```", re.DOTALL)
 INLINE_CODE_RE = re.compile(r"`[^`\n]+`")
 MD_LINK_RE = re.compile(r"\[[^\]]+\]\(([^)]+)\)")
+LOCAL_USER_PATH_RE = re.compile(r"(?:[A-Za-z]:[/\\](?:Users|Usuarios)[/\\]|/Users/[^/\s]+/)")
 
 
 def strip_code_segments(markdown_text: str) -> str:
@@ -161,10 +162,13 @@ def validate_repo(root: Path) -> list[str]:
             if (sdir / "resources").exists():
                 files_to_scan.extend(sorted((sdir / "resources").glob("*.md")))
             for md_file in files_to_scan:
-                prose = strip_code_segments(md_file.read_text(encoding="utf-8"))
+                md_text = md_file.read_text(encoding="utf-8")
+                if LOCAL_USER_PATH_RE.search(md_text):
+                    errors.append(f"Ruta local personal hardcodeada en {md_file.relative_to(root)}")
+                prose = strip_code_segments(md_text)
                 if PLACEHOLDER_RE.search(prose):
                     errors.append(f"Placeholder sin resolver en {md_file.relative_to(root)}")
-                for target_link in MD_LINK_RE.findall(md_file.read_text(encoding="utf-8")):
+                for target_link in MD_LINK_RE.findall(md_text):
                     if target_link.startswith(("http://", "https://", "#", "mailto:", "file://")):
                         continue
                     clean_link = target_link.split("#", 1)[0]
@@ -201,6 +205,8 @@ def validate_repo(root: Path) -> list[str]:
                         )
             if PLACEHOLDER_RE.search(strip_code_segments(body)):
                 errors.append(f"Placeholder sin resolver en agents/{ag_file.name}")
+            if LOCAL_USER_PATH_RE.search(raw_ag):
+                errors.append(f"Ruta local personal hardcodeada en agents/{ag_file.name}")
 
     # 5. Plugins (si existen)
     plugins_dir = root / "plugins"

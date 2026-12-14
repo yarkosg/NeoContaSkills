@@ -111,6 +111,41 @@ class TestValidateRepoAndScaffolding(unittest.TestCase):
             self.assertIn("Falta transcripcion Markdown 1:1", joined)
             self.assertIn("Falta knowledge/CATALOG.md", joined)
 
+    def test_detects_hardcoded_local_user_path(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            _seed_base(root)
+            bad_skill = root / "skills" / "path-skill"
+            bad_skill.mkdir(parents=True)
+            (bad_skill / "SKILL.md").write_text(
+                "---\n"
+                "name: path-skill\n"
+                "description: Skill de prueba para detectar rutas locales personales.\n"
+                "metadata:\n"
+                "  openclaw:\n"
+                "    requires:\n"
+                "      bins:\n"
+                "        - python3\n"
+                "---\n"
+                "Usa `c:/Users/ejemplo/NeoContaSkills`.\n",
+                encoding="utf-8",
+            )
+            ag_dir = root / "agents"
+            ag_dir.mkdir()
+            (ag_dir / "path-agent.md").write_text(
+                "---\n"
+                "name: path-agent\n"
+                "description: Agente de prueba para detectar rutas locales personales.\n"
+                "---\n"
+                "## Guardrails de Veracidad y Anti-Slop\n"
+                "Ruta `C:\\Users\\ejemplo\\repo`.\n",
+                encoding="utf-8",
+            )
+            errors = validate_repo.validate_repo(root)
+            joined = "\n".join(errors)
+            self.assertIn("Ruta local personal hardcodeada en skills", joined)
+            self.assertIn("Ruta local personal hardcodeada en agents", joined)
+
 
 if __name__ == "__main__":
     unittest.main()

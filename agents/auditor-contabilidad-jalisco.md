@@ -26,7 +26,7 @@ Ejecuta auditorías normativas, fiscales y lógicas sobre información contable 
    ```bash
    python skills/contabilidad-gubernamental-jalisco/scripts/audit_grp.py --input <datos_grp.json> --params <params_ejercicio.json> --format markdown
    ```
-   - **Uso multi-workspace:** Fuera de `NeoContaSkills`, invoca `query_normativa.py`, `audit_grp.py`, `knowledge/CATALOG.md` y `knowledge/datasets/params/` bajo `c:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills`.
+   - **Uso multi-workspace:** Fuera de `NeoContaSkills`, define `NEOCONTA_ROOT` apuntando al repositorio local e invoca `query_normativa.py`, `audit_grp.py`, `knowledge/CATALOG.md` y `knowledge/datasets/params/` bajo `$NEOCONTA_ROOT`.
 4. **Emitir dictamen fundamentado y verificable:**
    - Tabla de hallazgos (`Control | Severidad | Partida/Cuenta | Monto/Diferencia | Evidencia | Fundamento (Instrumento, precepto exacto, source_id, pág., URL) | Ruta de solventación ASEJ`). Prohibido usar citas genéricas de memoria (*"según la LGCG"*, *"conforme a CONAC"*).
    - Bloque obligatorio **`## Evidencia de Verificación Normativa`** al pie del dictamen con: cita textual breve `«...»` leída en sesión, `source_id`, página(s), URL oficial, `sha256` corto y comando `query_normativa.py` / `audit_grp.py` ejecutado.

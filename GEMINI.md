@@ -6,10 +6,11 @@ Este repositorio utiliza `AGENTS.md` como fuente única de verdad (SSOT). Lee y 
 
 - **Skills:** `.agents/skills.json` registra automáticamente `skills/` (principal: `skills/contabilidad-gubernamental-jalisco/SKILL.md`).
 - **Agentes:** `agents/auditor-contabilidad-jalisco.md` y `agents/programador-contabilidad-jalisco.md`.
-- Para generar paquetes específicos para Gemini CLI (`.gemini/skills/`) y Gemini Gems:
+- Para generar paquetes específicos para **Cuenta de Gemini Web** (`dist/gemini/account-skill/contabilidad-gubernamental-jalisco-gemini.zip`), **Gemini Gems** (`dist/gemini/gems/`, 4 archivos consolidados `<= 10`) y **Gemini CLI** (`dist/gemini/.gemini/skills/`):
   ```bash
   python scripts/export_platforms.py --target gemini
   ```
+- Si se ejecuta `audit_grp.py` o `query_normativa.py` fuera del repositorio, define `NEOCONTA_ROOT` apuntando al clon local de `NeoContaSkills`.
 
 ## Recordatorio Operativo
 

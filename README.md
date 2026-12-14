@@ -9,7 +9,7 @@ Incluye el Skill y Agentes dual-mode de **Contabilidad Gubernamental en México 
 | Plataforma | Soporte en `NeoContaSkills` |
 | :--- | :--- |
 | **Antigravity** | `.agents/skills.json`, `.agents/plugins.json`, `AGENTS.md`, `agents/*.md` e instalación global en `~/.gemini/config/{skills,agents}` |
-| **Gemini / Gemini CLI** | `GEMINI.md` + `scripts/export_platforms.py --target gemini` (`.gemini/skills/` y Gems) |
+| **Gemini / Gemini CLI / Cuenta Web** | `GEMINI.md` + `scripts/export_platforms.py --target gemini` (ZIP para `gemini.google.com` Skills, Gems `<= 10` archivos y `.gemini/skills/`) |
 | **Claude Code** | `CLAUDE.md` + `scripts/export_platforms.py --target claude-code` (`.claude/skills/` y `.claude/agents/`) |
 | **Claude (Web / Projects)** | `scripts/export_platforms.py --target claude` |
 | **ChatGPT (Custom GPT / Projects)** | `scripts/export_platforms.py --target chatgpt` (instrucciones compactas validadas `<= 8,000` caracteres) |
@@ -48,6 +48,14 @@ python scripts/export_platforms.py --all
 
 # 7. Crear un nuevo Skill, Agente o Plugin desde plantilla
 python scripts/new_item.py skill mi-nuevo-skill --description "Describe que hace y cuando activarlo."
+```
+
+Instalación en Cuenta de Gemini Web (`gemini.google.com` → *Customize → Skills → Upload*):
+
+```bash
+python scripts/export_platforms.py --target gemini
+# Subir: dist/gemini/account-skill/contabilidad-gubernamental-jalisco-gemini.zip
+# Ver guia completa (Cuenta Web, Gems y Gemini CLI) en dist/gemini/INSTALL-GEMINI.md
 ```
 
 Instalación global en Antigravity (Windows PowerShell, manteniendo SSOT en este repositorio para la skill):

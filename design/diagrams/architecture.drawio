@@ -9,7 +9,7 @@
         <mxCell id="layer-platforms" value="Capa Multiplataforma (8 Entornos IA desde SSOT: AGENTS.md / CLAUDE.md / GEMINI.md + scripts/export_platforms.py)" style="swimlane;startSize=30;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;rounded=1;" vertex="1" parent="1">
           <mxGeometry x="40" y="30" width="1320" height="120" as="geometry" />
         </mxCell>
-        <mxCell id="p-gemini" value="Gemini / CLI" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;" vertex="1" parent="layer-platforms">
+        <mxCell id="p-gemini" value="Gemini (Web ZIP / Gems / CLI)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;" vertex="1" parent="layer-platforms">
           <mxGeometry x="20" y="50" width="140" height="50" as="geometry" />
         </mxCell>
         <mxCell id="p-agy" value="Antigravity" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;" vertex="1" parent="layer-platforms">

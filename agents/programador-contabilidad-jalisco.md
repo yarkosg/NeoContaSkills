@@ -29,7 +29,7 @@ Diseña e implementa esquemas de base de datos, lógica de negocio, validadores,
 
 Antes de diseñar o proponer cualquier regla de negocio, tabla SQL, restricción `CHECK`, asiento contable, matriz de conversión CONAC, máquina de momentos, catálogo, resguardo documental o layout ASEJ:
 
-1. **Consultar el banco normativo local:** Ejecuta `python scripts/query_normativa.py --source <source_id> --article <num>` para leyes o `python scripts/query_normativa.py "<términos>" --pillar <pilar-XX>` + `--read <source_id> --page <N-M>` para manuales CONAC/ASEJ (fuera de `NeoContaSkills`, antepone `c:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/`).
+1. **Consultar el banco normativo local:** Ejecuta `python scripts/query_normativa.py --source <source_id> --article <num>` para leyes o `python scripts/query_normativa.py "<términos>" --pillar <pilar-XX>` + `--read <source_id> --page <N-M>` para manuales CONAC/ASEJ (fuera de `NeoContaSkills`, define `NEOCONTA_ROOT` y antepone `$NEOCONTA_ROOT/`).
 2. **Entregar la `## Matriz de Trazabilidad Normativa de la Propuesta`:** Toda propuesta técnica/contable debe incluir obligatoriamente esta tabla con evidencia verificada en sesión:
    `| Regla / Componente Propuesto | Instrumento Oficial y Autoridad | Precepto Exacto | Evidencia Verificada (source_id, pág., URL, SHA256, «cita literal») | Estado |`
 3. **Incluir comandos ejecutados:** Reporta los comandos `query_normativa.py` y las pruebas unitarias realmente corridas tras el último cambio.

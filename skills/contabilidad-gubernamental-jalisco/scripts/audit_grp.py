@@ -10,9 +10,9 @@ from __future__ import annotations
 import argparse
 import csv
 import json
+import os
 import sys
 from collections import defaultdict
-from datetime import datetime
 from decimal import Decimal, InvalidOperation
 from pathlib import Path
 from typing import Any
@@ -45,9 +45,20 @@ CONTROL_EXTERNAL_NOTES: dict[str, str] = {
 
 def _load_knowledge_manifest(knowledge_root: Path | None = None) -> dict[str, dict[str, Any]]:
     """Carga el mapa de fuentes verificadas desde knowledge/manifest.json."""
-    root = knowledge_root or Path(__file__).resolve().parents[3]
-    manifest_path = root / "knowledge" / "manifest.json"
-    if not manifest_path.exists():
+    candidates: list[Path] = []
+    if knowledge_root is not None:
+        candidates.append(knowledge_root)
+    else:
+        candidates.append(Path(__file__).resolve().parents[3])
+        env_root = os.environ.get("NEOCONTA_ROOT", "").strip()
+        if env_root:
+            candidates.append(Path(env_root).expanduser().resolve())
+
+    manifest_path = next(
+        (cand / "knowledge" / "manifest.json" for cand in candidates if (cand / "knowledge" / "manifest.json").exists()),
+        None,
+    )
+    if manifest_path is None:
         return {}
     try:
         payload = json.loads(manifest_path.read_text(encoding="utf-8"))
@@ -552,14 +563,16 @@ def check_ctrl_09_periodos_catalogos(data: dict[str, Any], findings: list[dict[s
         pid = pol.get("id", "POLIZA")
         periodo = str(pol.get("periodo", ""))
         estado_per = periodos.get(periodo, "ABIERTO")
-        if estado_per in {"CERRADO", "DICTAMINADO"} and not bool(pol.get("es_ajuste_autorizado", False)):
+        if estado_per in {"CERRADO", "DICTAMINADO"} and not (
+            bool(pol.get("es_ajuste_autorizado", False)) and bool(pol.get("en_bitacora", False))
+        ):
             add_finding(
                 findings,
                 "CTRL-09",
                 "CRITICA",
                 f"Poliza {pid} Periodo {periodo}",
                 to_dec(pol.get("monto")),
-                f"Afectacion retroactiva en periodo {estado_per} sin autorizacion formal.",
+                f"Afectacion retroactiva en periodo {estado_per} sin autorizacion formal y bitacora.",
                 "Control Interno Cierres; LGCG",
             )
         clave = str(pol.get("clave_contable", "")).strip()
