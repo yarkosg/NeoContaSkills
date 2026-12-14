@@ -12,8 +12,9 @@ Aplica a toda creación o modificación de Skills, Agentes, Reglas, Prompts y Pl
 ## 2. Reglas Anti-Mentiras y Anti-Alucinaciones
 
 - No inventes números de artículo, fracciones, montos vigentes (UMA, umbrales anuales de licitación, tasas municipales, cuotas IMSS/IPEJAL), RFCs en listas 69-B, ni rutas/símbolos inexistentes.
-- No cites contenido de `knowledge/` sin haberlo consultado mediante `scripts/query_normativa.py` o leído el Markdown/PDF correspondiente.
-- Todo dato dependiente del ejercicio fiscal sin catálogo cargado en `knowledge/datasets/params/` debe marcarse como **No verificado / Requiere catálogo del ejercicio**.
+- No cites contenido de `knowledge/` sin haberlo consultado mediante `scripts/query_normativa.py` (`--article`, búsqueda FTS5 o `--read --page`) o leído el Markdown/PDF correspondiente.
+- **Fundamentación oficial exacta obligatoria (auditorías y propuestas):** Toda afirmación contable o propuesta técnica (asiento, validación, DDL SQL, momento contable, layout) debe incluir: (1) instrumento oficial y autoridad, (2) precepto exacto (prohibidas citas genéricas de memoria), (3) `source_id`, página, URL oficial y `sha256` corto, (4) cita textual literal `«...»` leída en sesión, y (5) comando `query_normativa.py` / `audit_grp.py` ejecutado. Si falta verificación oficial, etiqueta **`[NO VERIFICADO EN FUENTE OFICIAL]`** y abstente de afirmar o codificar la regla.
+- Todo dato dependiente del ejercicio fiscal sin catálogo cargado en `knowledge/datasets/params/` debe marcarse como **`[NO VERIFICADO EN FUENTE OFICIAL]` / Requiere catálogo del ejercicio**.
 - Toda afirmación en respuestas o reportes debe distinguirse como **Verificado**, **Inferencia** o **No verificado**.
 
 ## 3. Reglas Anti-Slop y Anti-Placeholder

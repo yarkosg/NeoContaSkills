@@ -147,6 +147,13 @@ def validate_repo(root: Path) -> list[str]:
             if "metadata" not in meta or "openclaw" not in str(meta.get("metadata", "")):
                 errors.append(f"Falta bloque metadata.openclaw en skills/{sdir.name}/SKILL.md")
 
+            if meta.get("name") == "contabilidad-gubernamental-jalisco":
+                for required_token in ("query_normativa.py", "NO VERIFICADO EN FUENTE OFICIAL"):
+                    if required_token not in body:
+                        errors.append(
+                            f"Falta requisito obligatorio '{required_token}' en skills/{sdir.name}/SKILL.md"
+                        )
+
             # Placeholders fuera de codigo en SKILL.md y references/
             files_to_scan = [skill_md]
             if (sdir / "references").exists():
@@ -186,6 +193,12 @@ def validate_repo(root: Path) -> list[str]:
                 errors.append(f"Slop detectado en description de agents/{ag_file.name}")
             if "## Guardrails de Veracidad y Anti-Slop" not in body:
                 errors.append(f"Falta seccion '## Guardrails de Veracidad y Anti-Slop' en agents/{ag_file.name}")
+            if meta.get("name") in {"auditor-contabilidad-jalisco", "programador-contabilidad-jalisco"}:
+                for required_token in ("query_normativa.py", "NO VERIFICADO EN FUENTE OFICIAL"):
+                    if required_token not in body:
+                        errors.append(
+                            f"Falta requisito obligatorio '{required_token}' en agents/{ag_file.name}"
+                        )
             if PLACEHOLDER_RE.search(strip_code_segments(body)):
                 errors.append(f"Placeholder sin resolver en agents/{ag_file.name}")
 

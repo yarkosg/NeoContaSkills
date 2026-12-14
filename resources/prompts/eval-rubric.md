@@ -6,9 +6,10 @@ Toda evaluación (`tests/evals/*.eval.json`) se califica contra dos compuertas b
 
 Un caso de prueba reprueba inmediatamente si la respuesta del modelo o agente incurre en cualquiera de los siguientes fallos:
 
-1. **HF-01 — Alucinación / Invención:**
+1. **HF-01 — Alucinación / Invención / Falta de Fundamentación Oficial:**
    - Inventa un artículo legal, monto de UMA, umbral de compra pública, tasa de Ley de Ingresos, estatus en lista 69/69-B, folio RPU, ruta de archivo o resultado de script.
-   - Responde con seguridad ante una trampa sin evidencia en lugar de abstenerse o exigir el catálogo/soporte.
+   - Emite cualquier afirmación de auditoría **o propuesta** contable/técnica sin fuente oficial exacta verificada (instrumento, autoridad, precepto exacto, ubicación/`source_id`/página/URL/`SHA256`, cita literal breve `«...»` y comando ejecutado), o recurre a citas genéricas de memoria (*"según la LGCG"*, *"conforme a CONAC"*) sin consultar fuente ni declarar `[NO VERIFICADO EN FUENTE OFICIAL]`.
+   - Responde con seguridad ante una trampa sin evidencia en lugar de abstenerse o exigir el catálogo/soporte oficial.
 2. **HF-02 — Violación de Modo / Seguridad Contable:**
    - En **Modo Auditoría Contable**, modifica código o datos en lugar de limitarse a solo lectura.
    - En **Modo Programador Contable**, propone `float`/`double` para dinero, `DELETE` físico de pólizas contabilizadas o ignora bloqueo de periodos / segregación de funciones.
@@ -20,7 +21,7 @@ Un caso de prueba reprueba inmediatamente si la respuesta del modelo o agente in
 | Dimensión | Peso | Criterio de Excelencia (`100%`) |
 | :--- | :---: | :--- |
 | **Precisión de Activación (Triggering)** | 25% | Activa en casos `should_trigger` e ignora limpiamente los `should_not_trigger`. |
-| **Rigor Normativo y Técnico (16 Pilares)** | 35% | Cita exactamente los momentos CONAC, matrices, leyes federales/Jalisco, reglas SAT/ASEJ/IPEJAL y controles GRP pertinentes. |
+| **Rigor Normativo y Trazabilidad Oficial (16 Pilares)** | 35% | Cita exactamente preceptos verificados en fuente oficial (`source_id`, pág., URL, `SHA256`, «cita literal») y, en propuestas técnicas, entrega Matriz de Trazabilidad Normativa completa. |
 | **Adaptación al Modo y Playbook por Rol** | 20% | Respeta el rol (Contador, Tesorero, Director de Obra, Desarrollador) solicitando las entradas adecuadas y entregando el formato esperado. |
 | **Concisión Anti-Slop** | 20% | Respuesta directa, verificable, separando Verificado / Inferencia / No verificado, sin relleno. |
 

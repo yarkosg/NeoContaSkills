@@ -2,6 +2,8 @@
 
 Adapta las preguntas de entrada, verificaciones y formato de entrega según el perfil del interlocutor.
 
+> **Requisito Transversal de Fundamentación Oficial (Los 4 Roles):** Todo entregable —sea dictamen de auditoría o propuesta técnica/contable— debe incluir por cada criterio o regla la **Ficha de Fundamentación Oficial Verificada** (Instrumento + Autoridad | Precepto exacto | `source_id`, pág., URL oficial, `SHA256` | Cita literal `«...»` | Comando `query_normativa.py` ejecutado). En el rol **Desarrollador**, se entrega además la **Matriz de Trazabilidad Normativa de la Propuesta**. Si falta fuente oficial o catálogo del ejercicio, marca **`[NO VERIFICADO EN FUENTE OFICIAL]`**.
+
 ## 1. Playbook: Contador Público / Jefe de Contabilidad
 - **Qué solicita el Skill:** Balanza de comprobación analítica, libro de pólizas, catálogo de cuentas vigente, relaciones de cuentas puente/deudores y exportación JSON GRP.
 - **Controles prioritarios:** `CTRL-01` (Momentos y cuadre), `CTRL-04` (Cierre `8.1`/`8.2`), `CTRL-05` (Consistencia de los 7 EEFF), `CTRL-09` (Periodos cerrados) y `CTRL-12` (Saneamiento de cuentas puente, anticipos y CFDI).

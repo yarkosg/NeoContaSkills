@@ -248,6 +248,88 @@ class TestSyncNormativaPipeline(unittest.TestCase):
             self.assertIn("Resumen_2026", excel_md.read_text(encoding="utf-8"))
             self.assertTrue((root / "knowledge" / "datasets" / "oficiales" / "jalisco" / "01-asej-formatos-y-lineamientos" / "formato_asej.xlsx").exists())
 
+    def test_extract_article_and_official_provenance(self) -> None:
+        doc = pymupdf.open()
+        p1 = doc.new_page()
+        y = 50
+        lines = [
+            "LEY DE PRUEBA PARA EXTRACCION EXACTA",
+            "Artículo 1o.- Disposición general de prueba para entes públicos.",
+            "Artículo 17.- Reintegro de recursos etiquetados a más tardar el 15 de enero.",
+            "Artículo 17-A.- Actualización de montos conforme al índice oficial aplicable.",
+            "Artículo 170.- Disposición distinta para validar que 17 no coincide con 170.",
+            "Artículo 69-B.- Presunción de operaciones inexistentes sin capacidad material.",
+            "Artículo 69-B Bis.- Transmisión indebida de pérdidas fiscales.",
+        ]
+        for ln in lines:
+            p1.insert_text((45, y), ln, fontsize=10)
+            y += 28
+        pdf_bytes = doc.tobytes()
+        doc.close()
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp) / "repo"
+            seed_dir = Path(tmp) / "seed"
+            root.mkdir(parents=True)
+            seed_dir.mkdir(parents=True)
+            (root / "knowledge").mkdir(parents=True)
+            (seed_dir / "ley_articulos.pdf").write_bytes(pdf_bytes)
+
+            sources = {
+                "schema_version": "1.0.0",
+                "sources": [
+                    {
+                        "id": "ley-articulos",
+                        "title": "Ley Oficial de Prueba",
+                        "scope": "federal",
+                        "category": "01-leyes-federales",
+                        "pillars": ["pilar-01"],
+                        "authority": "Congreso de la Union",
+                        "fetch_mode": "pdf",
+                        "url": "https://example.invalid/ley_articulos.pdf",
+                        "seed_filename": "ley_articulos.pdf",
+                        "enabled": True,
+                    }
+                ],
+            }
+            (root / "knowledge" / "sources.json").write_text(json.dumps(sources), encoding="utf-8")
+            sync_normativa.sync_sources(root, seed_from=seed_dir, offline_seed=True)
+
+            listed = query_normativa.list_sources(root)
+            self.assertEqual(len(listed), 1)
+            self.assertEqual(listed[0]["authority"], "Congreso de la Union")
+            self.assertEqual(listed[0]["url"], "https://example.invalid/ley_articulos.pdf")
+            self.assertTrue(listed[0]["sha256"])
+
+            hits = query_normativa.query_index(root, "Reintegro etiquetados")
+            self.assertTrue(hits)
+            self.assertEqual(hits[0]["url"], "https://example.invalid/ley_articulos.pdf")
+            self.assertIn("SHA256", hits[0]["citation_line"])
+
+            art1 = query_normativa.extract_article(root, "ley-articulos", "1")
+            self.assertTrue(art1["found"])
+            self.assertIn("Disposición general de prueba", art1["text"])
+            self.assertEqual(art1["pages"], [1])
+
+            art17 = query_normativa.extract_article(root, "ley-articulos", "17")
+            self.assertTrue(art17["found"])
+            self.assertIn("Reintegro de recursos etiquetados", art17["text"])
+            self.assertNotIn("Artículo 17-A", art17["text"])
+            self.assertNotIn("Artículo 170", art17["text"])
+
+            art17a = query_normativa.extract_article(root, "ley-articulos", "17-A")
+            self.assertTrue(art17a["found"])
+            self.assertIn("Actualización de montos", art17a["text"])
+
+            art69b = query_normativa.extract_article(root, "ley-articulos", "69-B")
+            self.assertTrue(art69b["found"])
+            self.assertIn("operaciones inexistentes", art69b["text"])
+            self.assertNotIn("69-B Bis", art69b["text"])
+
+            art999 = query_normativa.extract_article(root, "ley-articulos", "999")
+            self.assertFalse(art999["found"])
+            self.assertIn("NO ENCONTRADO EN FUENTE OFICIAL LOCAL", art999["message"])
+
 
 if __name__ == "__main__":
     unittest.main()

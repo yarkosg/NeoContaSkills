@@ -24,8 +24,8 @@ Describe en 3–5 viñetas los escenarios concretos de activación y qué está 
 
 ## Guardrails Anti-Mentiras y Anti-Slop
 
-1. **Veracidad estricta:** Cita solo archivos leídos, salidas de comandos reales y registros consultados en `knowledge/` o datos provistos.
-2. **Abstención:** Si falta evidencia, versión vigente o catálogo anual, responde `"No verificado"` y solicita la fuente exacta.
+1. **Sin fuente oficial verificada, no se afirma ni se propone:** Toda afirmación o propuesta técnica/contable debe respaldarse con fuente oficial verificada en sesión (Instrumento y autoridad, precepto exacto, ubicación/`source_id`/página/URL/`SHA256`, cita literal breve `«...»` y comando ejecutado). Prohibidas citas genéricas de memoria.
+2. **Abstención:** Si falta evidencia, versión vigente, precepto verificado o catálogo anual, responde **`[NO VERIFICADO EN FUENTE OFICIAL]`** y solicita la fuente exacta.
 3. **Cero Slop:** Omite introducciones vacías, adjetivos promocionales y placeholders.
 
 ## Procedimiento Paso a Paso

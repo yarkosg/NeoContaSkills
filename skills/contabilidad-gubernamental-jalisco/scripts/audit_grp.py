@@ -20,6 +20,66 @@ from typing import Any
 ZERO = Decimal("0.00")
 TOLERANCE = Decimal("0.00")
 
+CONTROL_OFFICIAL_SOURCES: dict[str, tuple[str, ...]] = {
+    "CTRL-01": ("lgcg", "conac-nor-01-04-002", "conac-nor-01-04-003", "conac-nor-01-07-001"),
+    "CTRL-02": ("lgcg", "ldfefm", "asej-presupuesto-municipal-base-gestion-financiera-asej"),
+    "CTRL-03": ("lcf", "ldfefm"),
+    "CTRL-04": ("lgcg", "conac-nor-01-05-001", "conac-nor-01-06-002"),
+    "CTRL-05": ("lgcg", "conac-nor-01-08-010", "conac-nor-01-07-001"),
+    "CTRL-06": ("lgcg", "conac-nor-01-06-001", "asej-calendario-obligaciones-estados-informes-asej"),
+    "CTRL-07": ("ldfefm", "lgcg", "conac-cldf-01-01-001", "conac-nor-01-08-011"),
+    "CTRL-08": ("lgcg", "lgra", "conac-nor-01-13-002"),
+    "CTRL-09": ("lgcg", "conac-nor-01-03-001", "asej-calendario-obligaciones-estados-informes-asej"),
+    "CTRL-10": ("lcf", "ldfefm", "bienestar-fais"),
+    "CTRL-11": ("lgcg", "conac-nor-01-05-001", "conac-nor-01-13-004"),
+    "CTRL-12": ("cff", "lgcg", "lgra", "conac-nor-01-08-008", "asej-lineamientos-entrega-recepcion-asej"),
+}
+
+CONTROL_EXTERNAL_NOTES: dict[str, str] = {
+    "CTRL-02": "Disposiciones locales de presupuesto Jalisco y Ley de Compras: verificar texto vigente en portal `congreso-jalisco` antes de citar articulo estatal literal.",
+    "CTRL-06": "Reglas internas de cajas chicas/caducidad de cheques y Ley de Compras Jalisco: verificar reglamento interno del ente o `congreso-jalisco`.",
+    "CTRL-07": "Autorizacion del Congreso de Jalisco y Constitucion local: verificar decreto especifico y texto vigente en `congreso-jalisco`.",
+    "CTRL-12": "Ley de Obra Publica para el Estado de Jalisco y sus Municipios: verificar precepto exacto vigente en `congreso-jalisco` antes de citar articulo estatal.",
+}
+
+
+def _load_knowledge_manifest(knowledge_root: Path | None = None) -> dict[str, dict[str, Any]]:
+    """Carga el mapa de fuentes verificadas desde knowledge/manifest.json."""
+    root = knowledge_root or Path(__file__).resolve().parents[3]
+    manifest_path = root / "knowledge" / "manifest.json"
+    if not manifest_path.exists():
+        return {}
+    try:
+        payload = json.loads(manifest_path.read_text(encoding="utf-8"))
+        sources = payload.get("sources", {})
+        return sources if isinstance(sources, dict) else {}
+    except (OSError, json.JSONDecodeError):
+        return {}
+
+
+def _resolve_sources_for_control(
+    control: str, manifest_sources: dict[str, dict[str, Any]]
+) -> list[dict[str, Any]]:
+    """Resuelve los source_id del control contra el manifiesto oficial verificado."""
+    resolved: list[dict[str, Any]] = []
+    for sid in CONTROL_OFFICIAL_SOURCES.get(control, ()):
+        meta = manifest_sources.get(sid)
+        if meta:
+            resolved.append(
+                {
+                    "source_id": sid,
+                    "title": meta.get("title", ""),
+                    "authority": meta.get("authority", ""),
+                    "url": meta.get("url", ""),
+                    "md_path": meta.get("md_path", ""),
+                    "sha256": meta.get("sha256", ""),
+                    "verified_local": True,
+                }
+            )
+        else:
+            resolved.append({"source_id": sid, "verified_local": False})
+    return resolved
+
 
 def to_dec(value: Any, default: str = "0.00") -> Decimal:
     """Convierte valores numericos o string a Decimal exacto."""
@@ -743,10 +803,16 @@ def check_ctrl_12_atipicos_sat_saneamiento(
             )
 
 
-def run_audit(data: dict[str, Any], params: dict[str, Any] | None = None, sat_69b_path: Path | None = None) -> dict[str, Any]:
+def run_audit(
+    data: dict[str, Any],
+    params: dict[str, Any] | None = None,
+    sat_69b_path: Path | None = None,
+    knowledge_root: Path | None = None,
+) -> dict[str, Any]:
     """Ejecuta los 12 controles deterministas sobre una exportacion GRP."""
     cfg = params or {}
     rfcs_69b = load_sat_69b(sat_69b_path, cfg)
+    manifest_sources = _load_knowledge_manifest(knowledge_root)
     findings: list[dict[str, Any]] = []
 
     check_ctrl_01_cuadre_momentos(data, findings)
@@ -763,8 +829,23 @@ def run_audit(data: dict[str, Any], params: dict[str, Any] | None = None, sat_69
     check_ctrl_12_atipicos_sat_saneamiento(data, cfg, rfcs_69b, findings)
 
     counts = {"CRITICA": 0, "ALTA": 0, "MEDIA": 0}
+    verified_by_id: dict[str, dict[str, Any]] = {}
+    external_notes: list[dict[str, str]] = []
+    seen_notes: set[str] = set()
+
     for f in findings:
         counts[f["severity"]] = counts.get(f["severity"], 0) + 1
+        ctrl = f["control"]
+        resolved = _resolve_sources_for_control(ctrl, manifest_sources)
+        f["official_sources"] = resolved
+        for src in resolved:
+            if src.get("verified_local"):
+                verified_by_id[src["source_id"]] = src
+        if ctrl in CONTROL_EXTERNAL_NOTES and ctrl not in seen_notes:
+            seen_notes.add(ctrl)
+            external_notes.append({"control": ctrl, "note": CONTROL_EXTERNAL_NOTES[ctrl]})
+
+    verified_sources = [verified_by_id[sid] for sid in sorted(verified_by_id)]
 
     return {
         "ente": data.get("ente", "NO_ESPECIFICADO"),
@@ -773,6 +854,8 @@ def run_audit(data: dict[str, Any], params: dict[str, Any] | None = None, sat_69
         "total_findings": len(findings),
         "severity_counts": counts,
         "findings": findings,
+        "verified_sources": verified_sources,
+        "external_verification_notes": external_notes,
     }
 
 
@@ -794,14 +877,47 @@ def render_markdown(report: dict[str, Any]) -> str:
 
     lines.extend(
         [
-            "| Control | Severidad | Partida/Cuenta | Monto/Dif. | Evidencia | Fundamento |",
-            "| :--- | :--- | :--- | ---: | :--- | :--- |",
+            "| Control | Severidad | Partida/Cuenta | Monto/Dif. | Evidencia | Fundamento | Fuentes (`source_id`) |",
+            "| :--- | :--- | :--- | ---: | :--- | :--- | :--- |",
         ]
     )
     for f in report["findings"]:
+        src_tags = ", ".join(
+            f"`{s['source_id']}`" for s in f.get("official_sources", []) if s.get("source_id")
+        ) or "N/D"
         lines.append(
-            f"| {f['control']} | {f['severity']} | {f['target']} | {f['amount']} | {f['evidence']} | {f['law_ref']} |"
+            f"| {f['control']} | {f['severity']} | {f['target']} | {f['amount']} | {f['evidence']} | {f['law_ref']} | {src_tags} |"
         )
+
+    verified_sources = report.get("verified_sources", [])
+    if verified_sources:
+        lines.extend(
+            [
+                "",
+                "## Fuentes Oficiales Verificadas del Dictamen",
+                "",
+                "| `source_id` | Instrumento Oficial | Autoridad | URL Oficial | Archivo MD / SHA256 |",
+                "| :--- | :--- | :--- | :--- | :--- |",
+            ]
+        )
+        for s in verified_sources:
+            sha_short = str(s.get("sha256", ""))[:12] or "N/D"
+            lines.append(
+                f"| `{s['source_id']}` | {s.get('title', '')} | {s.get('authority', '')} | {s.get('url', '')} | `{s.get('md_path', '')}` (`{sha_short}`) |"
+            )
+        lines.extend(
+            [
+                "",
+                "Para extraer cita literal exacta de un precepto: `python scripts/query_normativa.py --source <source_id> --article <N>`.",
+            ]
+        )
+
+    ext_notes = report.get("external_verification_notes", [])
+    if ext_notes:
+        lines.extend(["", "## Notas de Verificación Estatal / Reglamentaria Adicional", ""])
+        for item in ext_notes:
+            lines.append(f"- **{item['control']}:** {item['note']}")
+
     return "\n".join(lines)
 
 

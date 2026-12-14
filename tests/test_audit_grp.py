@@ -52,6 +52,22 @@ class TestAuditGrp(unittest.TestCase):
         self.assertEqual(len(ctrl05), 1)
         self.assertEqual(Decimal(ctrl05[0]["amount"]), Decimal("0.01"))
 
+    def test_findings_include_verified_official_sources(self) -> None:
+        report = audit_grp.run_audit(self.bad_data, params=self.params)
+        self.assertTrue(report["findings"])
+        self.assertTrue(report["verified_sources"])
+        for finding in report["findings"]:
+            sources = finding.get("official_sources", [])
+            self.assertTrue(sources, f"Faltan official_sources en {finding['control']}")
+            verified = [s for s in sources if s.get("verified_local")]
+            self.assertTrue(verified, f"Sin fuente local verificada para {finding['control']}")
+            self.assertTrue(str(verified[0].get("url", "")).startswith("http"))
+            self.assertTrue(str(verified[0].get("sha256", "")))
+
+        md = audit_grp.render_markdown(report)
+        self.assertIn("Fuentes Oficiales Verificadas del Dictamen", md)
+        self.assertIn("https://", md)
+
 
 if __name__ == "__main__":
     unittest.main()

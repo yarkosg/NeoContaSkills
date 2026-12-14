@@ -14,7 +14,7 @@ Fuente única de verdad (SSOT) para todo agente o asistente de IA que trabaje en
    - **Inferencia:** Deducción razonada a partir de hechos verificados (marcada explícitamente como inferencia).
    - **No verificado / Requiere soporte:** Dato faltante, vigencia anual no cargada o fuente sin consultar.
 3. **Política de abstención obligatoria:** Ante valores que cambian por ejercicio fiscal o ente (UMA vigente, umbrales anuales de compras, Leyes de Ingresos municipales, tabuladores ISR/IMSS/IPEJAL, padrón 69-B del SAT), **abstente de adivinar** y exige el catálogo dinámico del ejercicio o la descarga oficial en `knowledge/`.
-4. **Banco normativo primero:** Antes de citar texto normativo o formatos oficiales, consulta el banco local con `python scripts/query_normativa.py "<términos>"`. Si la fuente no está descargada o tiene error en `knowledge/manifest.json`, repórtalo como no verificado localmente.
+4. **Banco normativo primero y fundamentación oficial obligatoria:** Antes de emitir cualquier hallazgo de auditoría **o propuesta** contable/técnica (asientos, reglas de negocio, SQL, matrices, validaciones o layouts), consulta el banco local con `python scripts/query_normativa.py --source <id> --article <num>` (o búsqueda FTS5 / `--read --page`) y adjunta la **Ficha de Fundamentación Oficial** de 5 elementos: (a) instrumento oficial y autoridad, (b) precepto exacto, (c) `source_id`, página, URL oficial y `sha256` corto, (d) cita literal breve `«...»`, y (e) comando ejecutado. Prohibidas citas genéricas de memoria (*"según la LGCG"*, *"conforme a CONAC"*). Si la fuente no está descargada o no arroja resultado, márcalo como **`[NO VERIFICADO EN FUENTE OFICIAL]`** (en propuestas técnicas entrega además la **Matriz de Trazabilidad Normativa**).
 5. **Honestidad de ejecución:** Nunca reportes un script, validador o prueba como aprobado si no lo ejecutaste tras el último cambio y leíste su salida completa.
 
 ## 3. Reglas Anti-Slop (Alta Señal, Cero Relleno)
@@ -34,6 +34,7 @@ Fuente única de verdad (SSOT) para todo agente o asistente de IA que trabaje en
 - Validar estructura, anti-slop y esquemas: `python tests/validate_repo.py`
 - Ejecutar suite de pruebas unitarias: `python -m unittest discover -s tests -v`
 - Sincronizar banco normativo oficial: `python scripts/sync_normativa.py --all`
+- Consultar artículo exacto con procedencia oficial (URL + SHA-256): `python scripts/query_normativa.py --source <source_id> --article <num>`
 - Consultar banco normativo local (FTS5): `python scripts/query_normativa.py "<consulta>"`
 - Auditar exportación GRP (12 controles): `python skills/contabilidad-gubernamental-jalisco/scripts/audit_grp.py --input <grp.json> [--params <params.json>] --format markdown`
 - Exportar para las 8 plataformas IA: `python scripts/export_platforms.py --all`

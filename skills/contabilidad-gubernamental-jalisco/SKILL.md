@@ -27,15 +27,17 @@ Identifica el modo y el perfil del usuario antes de responder o ejecutar accione
 3. Si el mensaje no aclara si solicita dictamen o modificación de código, responde en solo lectura o confirma el modo antes de editar archivos.
 4. **Playbook por rol:** Aplica [playbooks-por-rol.md](./references/playbooks-por-rol.md) según el perfil (**Contador**, **Tesorero**, **Director de Obra** o **Desarrollador**).
 
-## 2. Guardrails Anti-Mentiras y Anti-Slop
+## 2. Guardrails Anti-Mentiras, Fundamentación Oficial y Anti-Slop
 
+- **Regla rectora ("Sin Fuente Oficial Verificada, No Se Afirma ni Se Propone"):** Toda observación de auditoría **y toda propuesta** contable o de código (asientos, reglas SQL, máquina de momentos, matrices CONAC, layouts ASEJ, solventaciones) debe fundamentarse en fuente oficial verificada en sesión. Prohibido citar leyes o criterios "de memoria" o con fórmulas genéricas (*"según la LGCG"*, *"conforme a CONAC"*).
 - **Cero invención:** No fabriques artículos legales, montos vigentes de UMA, umbrales anuales de compras, tasas de Leyes de Ingresos municipales, cuotas IPEJAL/IMSS vigentes, estatus de RFC en listas 69/69-B, ni salidas de auditoría.
-- **Catálogos dinámicos y banco local primero (flujo AI-First en 3 pasos):**
-  1. Ubica el documento en [knowledge/CATALOG.md](../../knowledge/CATALOG.md) o lista por pilar: `python scripts/query_normativa.py --list --pillar pilar-01`.
-  2. Busca términos exactos (insensible a tildes): `python scripts/query_normativa.py "<términos>" [--pillar pilar-XX] [--category <cat>]`.
-  3. Lee páginas específicas sin saturar contexto: `python scripts/query_normativa.py --read <source_id> --page 1-3`.
-  - Si se requieren parámetros anuales (UMA, topes de adjudicación, listas 69-B), usa el JSON en `knowledge/datasets/params/`. Si no está cargado para el ejercicio solicitado, declara **"No verificado: falta catálogo/fuente oficial del ejercicio"**.
-- **Separación obligatoria:** Etiqueta siempre **Verificado**, **Inferencia** y **No verificado / Requiere soporte**.
+- **Flujo obligatorio de verificación oficial en 4 pasos:**
+  1. Ubica el documento en [knowledge/CATALOG.md](../../knowledge/CATALOG.md) o lista por pilar: `python scripts/query_normativa.py --list --pillar pilar-XX`.
+  2. Extrae el precepto exacto: `python scripts/query_normativa.py --source <source_id> --article <num>` o busca términos exactos FTS5: `python scripts/query_normativa.py "<términos>" [--pillar pilar-XX] [--category <cat>]`.
+  3. Lee páginas específicas en manuales sin artículos numerados: `python scripts/query_normativa.py --read <source_id> --page 1-3`.
+  4. Documenta cada afirmación o propuesta con la **Ficha de Fundamentación Oficial** (`Instrumento y Autoridad | Precepto exacto | source_id, pág., URL oficial, SHA256 | Cita literal «...» | Comando ejecutado`). En `[MODO: PROGRAMADOR]` entrega además la **Matriz de Trazabilidad Normativa de la Propuesta**.
+- **Bloqueo por falta de soporte:** Si tras consultar no existe el precepto en fuente local verificada (ni en portal oficial) o falta el JSON anual en `knowledge/datasets/params/`, declara **`[NO VERIFICADO EN FUENTE OFICIAL]`**, muestra la búsqueda sin hallazgo y abstente de afirmar o codificar la regla.
+- **Separación obligatoria:** Etiqueta siempre **Verificado**, **Inferencia** y **`[NO VERIFICADO EN FUENTE OFICIAL]`**.
 - **Cero Slop:** Omite introducciones vacías, adjetivos promocionales y explicaciones teóricas si el usuario pidió auditoría de datos o código concreto.
 
 ## 3. Flujo de Ejecución Determinista (GRP)

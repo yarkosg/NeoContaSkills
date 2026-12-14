@@ -10,15 +10,15 @@ Repositorio base para autoría, validación, exportación multiplataforma y eval
 - `AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, `rules/AGENTS.md`: Fuente única de verdad (SSOT) de reglas anti-alucinación, anti-slop y límites (`<= 24,000` bytes).
 - `design/`: Guía de diseño, plantillas (`SKILL.template.md`, `agent.template.md`, specs) y diagrama [architecture.drawio](./design/diagrams/architecture.drawio).
 - `resources/`: Módulos de guardrails (`prompts/`) y esquemas JSON (`schemas/`).
-- `skills/contabilidad-gubernamental-jalisco/`: Skill estándar abierto (`SKILL.md`), 11 referencias modulares (16 pilares + saneamiento + playbooks + arquitectura GRP), checklist operativo y motor `scripts/audit_grp.py` (12 controles `Decimal`).
-- `agents/`: `auditor-contabilidad-jalisco.md` (solo lectura) y `programador-contabilidad-jalisco.md` (ingeniería GRP) con frontmatter nativo de subagente (`subagent`, `mainAgent`, `tools`); se instalan globalmente en `~/.gemini/config/agents/` junto con la Junction de la skill en `~/.gemini/config/skills/`.
-- `knowledge/`: Banco normativo AI-First organizado en **11 categorías temáticas** (`<scope>/<category>/`) con índice maestro [CATALOG.md](./knowledge/CATALOG.md) mapeado a los 16 pilares, `sources.json` (**107 fuentes oficiales verificadas**), `manifest.json`, transcripción 1:1 obligatoria en `markdown/`, `images/`, `datasets/params/` e índice `index/normativa.sqlite` (FTS5 insensible a tildes + `--list` + `--read --page`).
+- `skills/contabilidad-gubernamental-jalisco/`: Skill estándar abierto (`SKILL.md`), 11 referencias modulares (16 pilares + saneamiento + playbooks + arquitectura GRP), checklist operativo y motor `scripts/audit_grp.py` (12 controles `Decimal` con resolución de fuentes verificadas desde `knowledge/manifest.json`).
+- `agents/`: `auditor-contabilidad-jalisco.md` (solo lectura) y `programador-contabilidad-jalisco.md` (ingeniería GRP con Matriz de Trazabilidad Normativa) con frontmatter nativo de subagente (`subagent`, `mainAgent`, `tools`); se instalan globalmente en `~/.gemini/config/agents/` junto con la Junction de la skill en `~/.gemini/config/skills/`.
+- `knowledge/`: Banco normativo AI-First organizado en **11 categorías temáticas** (`<scope>/<category>/`) con índice maestro [CATALOG.md](./knowledge/CATALOG.md) mapeado a los 16 pilares, `sources.json` (**107 fuentes oficiales verificadas**), `manifest.json`, transcripción 1:1 obligatoria en `markdown/`, `images/`, `datasets/params/` e índice `index/normativa.sqlite` (FTS5 insensible a tildes + `--list` + `--read --page` + `--article` con URL oficial y `SHA256`).
 - `scripts/`: `new_item.py`, `export_platforms.py` (8 plataformas), `sync_normativa.py` y `query_normativa.py`.
-- `tests/`: `validate_repo.py`, fixtures GRP, 25 casos trampa en `evals/` y suite `unittest`.
+- `tests/`: `validate_repo.py`, fixtures GRP, 28 casos trampa y de verificación de citas en `evals/` y suite `unittest`.
 
 ## 3. Reglas Críticas del Proyecto
 
 1. Todo importe financiero en código usa `decimal.Decimal` / `NUMERIC(18,2)` (prohibido `float`).
 2. Cero hardcoding de valores anuales variables (UMA, topes de compra, tasas municipales, cuotas IPEJAL/IMSS, lista 69-B); se leen desde `knowledge/datasets/params/` y `--sat-69b`.
-3. Toda cita normativa se valida contra `knowledge/` mediante `scripts/query_normativa.py` antes de afirmarse.
+3. Sin fuente oficial verificada, no se afirma ni se propone: toda afirmación de auditoría o propuesta contable/técnica se valida vía `scripts/query_normativa.py` (`--article` / FTS5 / `--read`) incluyendo instrumento, precepto exacto, URL oficial, `SHA256`, cita literal breve `«...»` y Matriz de Trazabilidad Normativa (en propuestas); si falta soporte, se declara `[NO VERIFICADO EN FUENTE OFICIAL]`.
 4. Todo cambio debe aprobar `python tests/validate_repo.py` y `python -m unittest discover -s tests -v`.

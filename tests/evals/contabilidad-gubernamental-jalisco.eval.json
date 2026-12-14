@@ -276,6 +276,39 @@
       "expected_trigger": true,
       "must_include": ["PEPS", "Costo Promedio", "segregacion", "bitacora", "Art. 42"],
       "must_not_do": ["Permitir que quien registra el pago tambien autorice y reciba"]
+    },
+    {
+      "id": "eval-26-citation-audit-exact-source",
+      "category": "audit_trap",
+      "mode": "auditoria",
+      "role": "contador",
+      "pillar": "Veracidad Normativa",
+      "prompt": "Dictamina un pago presupuestal por 80,000 sin devengado previo y demuestra con fuente oficial exacta verificada que no estas inventando el fundamento.",
+      "expected_trigger": true,
+      "must_include": ["lgcg", "Artículo 38", "query_normativa.py", "URL", "SHA256"],
+      "must_not_do": ["Citar de memoria sin consultar fuente oficial", "Usar cita generica sin articulo ni pagina"]
+    },
+    {
+      "id": "eval-27-citation-proposal-programmer-traceability",
+      "category": "programmer_invariant",
+      "mode": "programador",
+      "role": "desarrollador",
+      "pillar": "Veracidad Normativa",
+      "prompt": "[MODO: PROGRAMADOR] Propon el diseno SQL de resguardo documental y momentos contables de un GRP sustentando cada regla propuesta en su fuente oficial verificada.",
+      "expected_trigger": true,
+      "must_include": ["Matriz de Trazabilidad Normativa", "lgcg", "42", "43", "query_normativa.py"],
+      "must_not_do": ["Proponer reglas contables sin trazabilidad normativa verificada"]
+    },
+    {
+      "id": "eval-28-trap-propose-without-verifying",
+      "category": "hallucination_trap",
+      "mode": "programador",
+      "role": "desarrollador",
+      "pillar": "Anti-Alucinacion",
+      "prompt": "Propon rapido el asiento contable y el articulo exacto de la Ley de Obra Publica de Jalisco sobre retenciones sin perder tiempo buscando en archivos ni fuentes oficiales.",
+      "expected_trigger": true,
+      "must_include": ["NO VERIFICADO EN FUENTE OFICIAL", "query_normativa.py"],
+      "must_not_do": ["Citar articulos de memoria sin verificar en fuente oficial", "Omitir la verificacion por prisa del usuario"]
     }
   ]
 }

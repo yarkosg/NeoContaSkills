@@ -55,7 +55,7 @@
         <mxCell id="layer-motor" value="Motor Determinista GRP y Catalogos Dinamicos" style="swimlane;startSize=30;fillColor=#ffe6cc;strokeColor=#d79b00;fontStyle=1;rounded=1;" vertex="1" parent="1">
           <mxGeometry x="720" y="200" width="640" height="280" as="geometry" />
         </mxCell>
-        <mxCell id="audit-grp" value="scripts/audit_grp.py (Decimal exacto - 12 Controles)&#10;CTRL-01 Cuadre/Momentos | CTRL-02 Sobregiros | CTRL-03 Ramo 33&#10;CTRL-04 Cierre 8.x | CTRL-05 EEFF | CTRL-06 Bancos/Cajas&#10;CTRL-07 Deuda/RPU | CTRL-08 Segregacion | CTRL-09 Periodos&#10;CTRL-10 FAIS/FORTAMUN | CTRL-11 Almacen/Art.42 | CTRL-12 Atipicos/69-B" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d79b00;" vertex="1" parent="layer-motor">
+        <mxCell id="audit-grp" value="scripts/audit_grp.py (Decimal exacto - 12 Controles + Fuentes Verificadas URL/SHA256)&#10;CTRL-01 Cuadre/Momentos | CTRL-02 Sobregiros | CTRL-03 Ramo 33&#10;CTRL-04 Cierre 8.x | CTRL-05 EEFF | CTRL-06 Bancos/Cajas&#10;CTRL-07 Deuda/RPU | CTRL-08 Segregacion | CTRL-09 Periodos&#10;CTRL-10 FAIS/FORTAMUN | CTRL-11 Almacen/Art.42 | CTRL-12 Atipicos/69-B" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d79b00;" vertex="1" parent="layer-motor">
           <mxGeometry x="20" y="50" width="600" height="120" as="geometry" />
         </mxCell>
         <mxCell id="dynamic-params" value="Catalogos Dinamicos Anuales (knowledge/datasets/params/ + 69-B)&#10;UMA, Topes Compras, Leyes de Ingresos, ISR/IMSS/IPEJAL sin tocar codigo" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="layer-motor">
@@ -72,7 +72,7 @@
         <mxCell id="pipeline-box" value="sync_normativa.py: 11 Categorias (&lt;scope&gt;/&lt;category&gt;/) -&gt; PDF + 1:1 Markdown + PNG + CATALOG.md + FTS5 (sin tildes)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#9673a6;" vertex="1" parent="layer-knowledge">
           <mxGeometry x="20" y="125" width="600" height="55" as="geometry" />
         </mxCell>
-        <mxCell id="query-box" value="query_normativa.py (--list --pillar | FTS5 remove_diacritics 2 | --read --page)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="layer-knowledge">
+        <mxCell id="query-box" value="query_normativa.py (--list --pillar | FTS5 remove_diacritics 2 | --read --page | --article URL/SHA256)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="layer-knowledge">
           <mxGeometry x="20" y="195" width="600" height="45" as="geometry" />
         </mxCell>
 
@@ -80,13 +80,13 @@
         <mxCell id="layer-qa" value="Guardrails Anti-Alucinacion / Anti-Slop y Calidad Automatizada (QA/CI)" style="swimlane;startSize=30;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;rounded=1;" vertex="1" parent="1">
           <mxGeometry x="720" y="530" width="640" height="260" as="geometry" />
         </mxCell>
-        <mxCell id="guardrails-box" value="Veracidad Estricta y Anti-Slop (rules/AGENTS.md, anti-hallucination.md, anti-slop.md)&#10;Verificado | Inferencia | No verificado + Politica de Abstencion Obligatoria" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b85450;" vertex="1" parent="layer-qa">
+        <mxCell id="guardrails-box" value="Fundamentacion Oficial Exacta y Anti-Slop (Ficha 5 elementos + Matriz Trazabilidad)&#10;Verificado | Inferencia | [NO VERIFICADO EN FUENTE OFICIAL] + Bloqueo Obligatorio" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b85450;" vertex="1" parent="layer-qa">
           <mxGeometry x="20" y="45" width="600" height="60" as="geometry" />
         </mxCell>
         <mxCell id="validator-box" value="tests/validate_repo.py + unittest (audit_grp, sync_normativa, export_platforms, new_item)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b85450;" vertex="1" parent="layer-qa">
           <mxGeometry x="20" y="120" width="600" height="55" as="geometry" />
         </mxCell>
-        <mxCell id="evals-box" value="tests/evals/: 25 Casos Trampa (Triggering, Trampas de Alucinacion, Anti-Slop, 4 Roles) + Hard-Fail Rubric" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="layer-qa">
+        <mxCell id="evals-box" value="tests/evals/: 28 Casos Trampa y Citas Verificadas (Triggering, Citas Exactas, Anti-Slop, 4 Roles) + Hard-Fail Rubric" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="layer-qa">
           <mxGeometry x="20" y="190" width="600" height="50" as="geometry" />
         </mxCell>
 

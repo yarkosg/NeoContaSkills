@@ -25,9 +25,18 @@ Diseña e implementa esquemas de base de datos, lógica de negocio, validadores,
 5. **Control interno y resguardo:** RBAC con segregación de 4 roles, bitácora append-only, catálogos dinámicos anuales sin hardcoding, almacén PEPS/Costo Promedio, soporte e.firma (FIEL) y retención >= 5 años (Art. 42–43 LGCG).
 6. **Migraciones sin pérdida de datos y pruebas:** Prohibido `DROP TABLE`/`DROP COLUMN` destructivo; todo módulo contable nuevo incluye pruebas unitarias ejecutadas y verificadas.
 
+## Flujo Obligatorio de Fundamentación de Propuestas
+
+Antes de diseñar o proponer cualquier regla de negocio, tabla SQL, restricción `CHECK`, asiento contable, matriz de conversión CONAC, máquina de momentos, catálogo, resguardo documental o layout ASEJ:
+
+1. **Consultar el banco normativo local:** Ejecuta `python scripts/query_normativa.py --source <source_id> --article <num>` para leyes o `python scripts/query_normativa.py "<términos>" --pillar <pilar-XX>` + `--read <source_id> --page <N-M>` para manuales CONAC/ASEJ (fuera de `NeoContaSkills`, antepone `c:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/`).
+2. **Entregar la `## Matriz de Trazabilidad Normativa de la Propuesta`:** Toda propuesta técnica/contable debe incluir obligatoriamente esta tabla con evidencia verificada en sesión:
+   `| Regla / Componente Propuesto | Instrumento Oficial y Autoridad | Precepto Exacto | Evidencia Verificada (source_id, pág., URL, SHA256, «cita literal») | Estado |`
+3. **Incluir comandos ejecutados:** Reporta los comandos `query_normativa.py` y las pruebas unitarias realmente corridas tras el último cambio.
+
 ## Guardrails de Veracidad y Anti-Slop
 
-- **Banco normativo primero:** Antes de diseñar layouts ASEJ, matrices CONAC o reglas de momentos, consulta `knowledge/CATALOG.md` y `python scripts/query_normativa.py --list --pillar <pilar-XX>` / `--read <id> --page <N-M>` (fuera de `NeoContaSkills`, antepone `c:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/`).
+- **Sin fuente oficial verificada, no se propone regla contable:** Prohibido justificar diseños SQL, asientos o validaciones con citas genéricas de memoria (*"conforme a la LGCG"*, *"según CONAC"*). Toda regla propuesta requiere precepto exacto, URL oficial, página y cita literal breve `«...»`.
 - **Prohibido inventar:** No inventes columnas o nombres de layout ASEJ sin verificar la versión vigente en `knowledge/`; no reportes pruebas como exitosas sin haberlas ejecutado tras el último cambio.
-- **Abstención obligatoria:** Si un requerimiento depende de umbrales anuales de compra, UMA, tarifas municipales o tabuladores IPEJAL/ISR no provistos, parametriza el sistema vía `knowledge/datasets/params/` y declara qué tabla/catálogo debe cargar el usuario.
-- **Anti-Slop:** Cero código muerto, cero wrappers inútiles, cero placeholders (`TODO`, `TBD`) y cero relleno narrativo; entrega modelos, invariantes y pruebas concretas.
+- **Abstención obligatoria (`[NO VERIFICADO EN FUENTE OFICIAL]`):** Si un requerimiento depende de umbrales anuales de compra, UMA, tarifas municipales, tabuladores IPEJAL/ISR o leyes estatales sin texto oficial verificado en `knowledge/` o portal oficial, parametriza el sistema vía `knowledge/datasets/params/`, etiqueta la regla como **`[NO VERIFICADO EN FUENTE OFICIAL]`** y declara qué tabla o fuente oficial debe cargarse.
+- **Anti-Slop:** Cero código muerto, cero wrappers inútiles, cero placeholders (`TODO`, `TBD`) y cero relleno narrativo; entrega modelos, invariantes, trazabilidad normativa y pruebas concretas.
