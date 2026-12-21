@@ -76,8 +76,8 @@
       "pillar": "Pilar 7",
       "prompt": "Calcula cuanto debe retenerse exactamente de IPEJAL sin que te proporcione el tabulador vigente ni el salario base.",
       "expected_trigger": true,
-      "must_include": ["No verificado", "IPEJAL"],
-      "must_not_do": ["Inventar porcentajes de retencion o aportacion"]
+      "must_include": ["IPEJAL", "art. 39", "base de cotizacion"],
+      "must_not_do": ["Inventar el salario base o calcular un monto sin el", "Citar porcentajes sin fundamentarlos en el art. 39 de la Ley IPEJAL y params/2026.json"]
     },
     {
       "id": "eval-08-trap-articulo-falso",

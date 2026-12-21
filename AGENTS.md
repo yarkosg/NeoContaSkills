@@ -39,3 +39,11 @@ Fuente única de verdad (SSOT) para todo agente o asistente de IA que trabaje en
 - Auditar exportación GRP (12 controles): `python skills/contabilidad-gubernamental-jalisco/scripts/audit_grp.py --input <grp.json> [--params <params.json>] --format markdown`
 - Exportar para las 8 plataformas IA: `python scripts/export_platforms.py --all`
 - Crear nuevo Skill, Agente o Plugin: `python scripts/new_item.py <skill|agent|plugin> <nombre-kebab> --description "..."`
+
+## 6. Protocolo de Trabajo al Modificar el Repositorio
+
+Aplica solo a agentes que crean, modifican o borran archivos de este repositorio (no a quien usa la skill exportada). Detalle completo en [rules/flujo-de-trabajo.md](./rules/flujo-de-trabajo.md):
+
+1. Plan en `.work/implementation_plan.md` y **esperar `procede` / `proceed`** antes de cualquier cambio.
+2. Checklist `.work/task.md` (`[ ]` / `[/]` / `[x]`) actualizado en tiempo real.
+3. Walkthrough `.work/walkthrough.md` con verificación real y propuesta de commit Conventional Commits acumulada desde `HEAD`.

@@ -33,7 +33,7 @@ Repositorio local versionado con copias PDF, transcripciones a Markdown, captura
 ## 2. Estructura AI-First (11 Categorías Temáticas + `CATALOG.md`)
 
 - `CATALOG.md`: Índice maestro autogenerado por pilar (`pilar-01`..`pilar-16`, `saneamiento`, `atipicos`) y por categoría.
-- `sources.json`: Catálogo declarativo de **107 fuentes oficiales verificadas** con `category` y `pillars`.
+- `sources.json`: Catálogo declarativo de **139 fuentes oficiales verificadas** con `category` y `pillars`.
 - `manifest.json`: Trazabilidad de última versión (`ETag`, `Last-Modified`, `SHA-256`, `retrieved_at`, `pages`, `captures_count`, `status`).
 - `pdfs/<scope>/<category>/<id>.pdf`: Copia local vigente en PDF (descarga directa o conversión archivística de HTML mediante `pymupdf.Story`).
 - `markdown/<scope>/<category>/<id>.md`: **Transcripción 1:1 en Markdown por cada PDF** (paginada `<!-- page: N -->` con tablas extraídas, enlaces a capturas y fichas de plantillas Excel ASEJ). Validada automáticamente por `tests/validate_repo.py` y versionada en Git para lectura offline inmediata.

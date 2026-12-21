@@ -1,68 +1,276 @@
 # NeoContaSkills
 
-Estructura profesional para **diseño, recursos, desarrollo, empaquetado, exportación multiplataforma y pruebas** de Skills y Agentes de IA, con controles transversales **anti-alucinaciones / anti-mentiras** y **anti-slop**.
+[![Validate NeoContaSkills](https://github.com/yarkosg/NeoContaSkills/actions/workflows/validate.yml/badge.svg)](https://github.com/yarkosg/NeoContaSkills/actions/workflows/validate.yml)
+![Python 3.12](https://img.shields.io/badge/python-3.12-blue)
+![Plataformas](https://img.shields.io/badge/plataformas_IA-8-informational)
+![Fuentes oficiales](https://img.shields.io/badge/fuentes_oficiales-139-success)
 
-Incluye el Skill y Agentes dual-mode de **Contabilidad Gubernamental en México con enfoque en Jalisco** (municipios, OPDs como organismos de agua, DIF municipales, fideicomisos públicos y entes estatales).
+Skill y agentes de IA para **contabilidad gubernamental en México con enfoque en Jalisco** (municipios, OPDs como organismos de agua, DIF municipales, institutos, fideicomisos públicos y entes estatales), construidos sobre un banco normativo local verificable y un motor de auditoría determinista.
 
-## 1. Compatibilidad Multiplataforma (8 Entornos desde 1 Fuente de Verdad)
+El repositorio es además una base reutilizable para diseñar, probar, empaquetar y exportar Skills y Agentes a 8 plataformas de IA desde una sola fuente de verdad.
 
-| Plataforma | Soporte en `NeoContaSkills` |
+---
+
+## Contenido
+
+1. [Qué resuelve](#1-qué-resuelve)
+2. [Principio rector: sin fuente oficial, no se afirma](#2-principio-rector-sin-fuente-oficial-no-se-afirma)
+3. [Componentes](#3-componentes)
+4. [Requisitos e instalación](#4-requisitos-e-instalación)
+5. [Uso](#5-uso)
+6. [Plataformas compatibles](#6-plataformas-compatibles)
+7. [Cobertura normativa](#7-cobertura-normativa)
+8. [Estructura del repositorio](#8-estructura-del-repositorio)
+9. [Calidad y pruebas](#9-calidad-y-pruebas)
+10. [Limitaciones conocidas](#10-limitaciones-conocidas)
+11. [Contribuir](#11-contribuir)
+12. [Aviso](#12-aviso)
+
+---
+
+## 1. Qué resuelve
+
+| Necesidad | Cómo la atiende |
 | :--- | :--- |
-| **Antigravity** | `.agents/skills.json`, `.agents/plugins.json`, `AGENTS.md`, `agents/*.md` e instalación global en `~/.gemini/config/{skills,agents}` |
-| **Gemini / Gemini CLI / Cuenta Web** | `GEMINI.md` + `scripts/export_platforms.py --target gemini` (ZIP para `gemini.google.com` Skills, Gems `<= 10` archivos y `.gemini/skills/`) |
-| **Claude Code** | `CLAUDE.md` + `scripts/export_platforms.py --target claude-code` (`.claude/skills/` y `.claude/agents/`) |
-| **Claude (Web / Projects)** | `scripts/export_platforms.py --target claude` |
-| **ChatGPT (Custom GPT / Projects)** | `scripts/export_platforms.py --target chatgpt` (instrucciones compactas validadas `<= 8,000` caracteres) |
-| **Codex (OpenAI CLI)** | `AGENTS.md` + `.agents/skills/` vía `export_platforms.py --target codex` |
-| **Hermes** | Estándar Agent Skills (`SKILL.md` + `AGENTS.md` + `scripts/` + `references/`) |
-| **OpenClaw** | Bloque `metadata.openclaw` (`requires.bins`) en `SKILL.md` + `export_platforms.py --target openclaw` |
+| Auditar cuenta pública, pólizas o exportaciones de un GRP | Agente **auditor** en solo lectura + motor `audit_grp.py` con 12 controles en aritmética `Decimal` |
+| Diseñar o corregir un sistema contable armonizado | Agente **programador** con Matriz de Trazabilidad Normativa por cada regla propuesta |
+| Citar la ley o el criterio CONAC exacto | Banco normativo local con transcripción 1:1, búsqueda FTS5 y extracción por artículo o página |
+| Usar la misma skill en distintas herramientas de IA | Exportador a 8 plataformas desde un solo `SKILL.md` |
 
-## 2. Cobertura Contable-Normativa (16 Pilares + Saneamiento + Atípicos)
+Perfiles atendidos por los playbooks: **Contador**, **Tesorero**, **Director de Obra** y **Desarrollador**.
 
-- **Doble Modo:** **Modo Auditoría Contable** ([auditor-contabilidad-jalisco.md](./agents/auditor-contabilidad-jalisco.md)) en solo lectura + **Modo Programador Contable** ([programador-contabilidad-jalisco.md](./agents/programador-contabilidad-jalisco.md)).
-- **Playbooks por Rol:** **Contador**, **Tesorero**, **Director de Obra** y **Desarrollador**.
-- **Dominio completo:** LGCG, CONAC (5 niveles, clasificadores, momentos, matrices `A-1/A-2/B-1/B-2`, guías), LDF (Formatos 1–7), LCF (Ramo 28 y Ramo 33 FAIS/FORTAMUN), ASEJ (SIEA/layouts/pliegos), Hacienda/Presupuesto/Obra Pública (5 al millar)/Compras Jalisco, SAT (CFDI 4.0, 69/69-B, ISR/Nómina), Patrimonio/Almacén (`1.1.5` PEPS/Promedio), SEvAC/Art. 8 LTAIPEJM, Deuda Pública/RPU/Juicios, Tesorería/Conciliación, Nómina/IPEJAL, Control Interno/Entrega-Recepción, PbR/MIR/SED, LGRA, Art. 42–43 LGCG (`>= 5` años), e.firma/multi-ejercicio, saneamiento de contabilidades heredadas y operaciones atípicas.
+## 2. Principio rector: sin fuente oficial, no se afirma
 
-## 3. Comandos Rápidos
+Toda observación de auditoría y toda propuesta contable o de código debe apoyarse en una fuente oficial consultada en la sesión. Cada afirmación se documenta con una **Ficha de Fundamentación Oficial**:
+
+| Instrumento y autoridad | Precepto exacto | `source_id`, página, URL oficial, `SHA256` | Cita literal «...» | Comando ejecutado |
+| :--- | :--- | :--- | :--- | :--- |
+
+Si el precepto no aparece en el banco local ni en el portal oficial, o falta el parámetro anual en `knowledge/datasets/params/`, la skill y el motor responden **`[NO VERIFICADO EN FUENTE OFICIAL]`** y se abstienen de afirmar o codificar la regla. Las respuestas separan siempre **Verificado**, **Inferencia** y **No verificado**.
+
+Reglas complementarias:
+
+- Importes financieros siempre en `decimal.Decimal` / `NUMERIC(18,2)`; `float` está prohibido.
+- Ningún valor anual variable (UMA, topes de compra, tasas municipales, cuotas IPEJAL/IMSS, lista 69-B) se escribe en código: se lee de `knowledge/datasets/params/<ejercicio>.json` o de `--sat-69b`.
+- Las reglas completas están en [AGENTS.md](./AGENTS.md) y [rules/AGENTS.md](./rules/AGENTS.md).
+
+## 3. Componentes
+
+### Skill
+
+[`skills/contabilidad-gubernamental-jalisco/`](./skills/contabilidad-gubernamental-jalisco/SKILL.md) — selector de modo, guardrails, 11 referencias modulares (16 pilares, saneamiento, operaciones atípicas, playbooks por rol y arquitectura GRP), checklist de auditoría y el motor `scripts/audit_grp.py`.
+
+### Agentes
+
+| Agente | Modo | Alcance |
+| :--- | :--- | :--- |
+| [auditor-contabilidad-jalisco](./agents/auditor-contabilidad-jalisco.md) | `[MODO: AUDITORÍA]` | Dictamen, observaciones ASEJ/CONAC, cuenta pública, CFDI, Ramo 33, deuda, nómina. Nunca modifica código ni pólizas. |
+| [programador-contabilidad-jalisco](./agents/programador-contabilidad-jalisco.md) | `[MODO: PROGRAMADOR]` | SQL, matrices de conversión, máquina de momentos contables, RBAC, bloqueo de periodos, multi-ejercicio, almacén PEPS/Costo Promedio, e.firma. |
+
+### Motor de auditoría GRP (`audit_grp.py`)
+
+| Control | Revisa |
+| :--- | :--- |
+| CTRL-01 | Secuencia de momentos contables y cuadre presupuestal-contable |
+| CTRL-02 | Sobregiros presupuestales por fuente y COG |
+| CTRL-03 | Segregación bancaria de Ramo 33 y control de rendimientos |
+| CTRL-04 | Cancelación de cuentas 8.1/8.2, traspaso de resultado y apertura |
+| CTRL-05 | Consistencia cruzada entre estados financieros |
+| CTRL-06 | Conciliación bancaria y fondos revolventes |
+| CTRL-07 | Deuda pública, RPU SHCP, autorización del Congreso y cuentas de orden |
+| CTRL-08 | Segregación de funciones incompatibles y bitácora inmutable |
+| CTRL-09 | Bloqueo de periodos cerrados y claves vigentes del ejercicio |
+| CTRL-10 | Topes FAIS, destino FORTAMUN y plazos de convenios |
+| CTRL-11 | Almacén 1.1.5, conservación documental (6 años, CONAC Archivo Contable) y aislamiento multi-ejercicio |
+| CTRL-12 | CFDI cancelado/69-B, anticipos, viáticos, ayudas sociales y cuentas puente heredadas |
+
+Cada hallazgo se liga a las fuentes de `knowledge/manifest.json` que lo sustentan. Con `--strict` el proceso termina con código 1 si hay hallazgos de severidad CRÍTICA o ALTA, lo que permite usarlo en CI.
+
+### Banco normativo (`knowledge/`)
+
+- **139 fuentes oficiales** registradas en [`knowledge/sources.json`](./knowledge/sources.json): 87 federales, 30 de Jalisco, 18 de SEvAC y 4 del SAT.
+- Transcripción 1:1 a Markdown en `knowledge/markdown/`, organizada en 11 categorías temáticas.
+- Índice maestro por pilar en [`knowledge/CATALOG.md`](./knowledge/CATALOG.md) (autogenerado).
+- Índice SQLite FTS5 insensible a tildes, con extracción por artículo y lectura por página.
+- Parámetros anuales con fuente y fecha de consulta en `knowledge/datasets/params/`.
+
+Los PDF, las capturas PNG y el índice SQLite no se versionan: se regeneran con `sync_normativa.py`.
+
+## 4. Requisitos e instalación
+
+- Python 3.12 (la CI usa 3.12).
+- [PyMuPDF](https://pypi.org/project/PyMuPDF/) para el pipeline normativo (descarga, transcripción y capturas). El motor de auditoría y el exportador usan solo la biblioteca estándar.
 
 ```bash
-# 1. Validar estructura, anti-slop, placeholders y esquemas JSON
-python tests/validate_repo.py
+git clone https://github.com/yarkosg/NeoContaSkills.git
+cd NeoContaSkills
+python -m pip install pymupdf
 
-# 2. Ejecutar todas las pruebas unitarias
-python -m unittest discover -s tests -v
-
-# 3. Sincronizar las 107 fuentes oficiales (PDF + transcripcion 1:1 Markdown + capturas PNG + SQLite FTS5)
+# Descarga fuentes oficiales, transcribe, captura y construye el índice FTS5
 python scripts/sync_normativa.py --all
-
-# 4. Consultar el banco normativo AI-First (indice CATALOG.md, --list por pilar, FTS5 sin tildes, lectura por pagina)
-python scripts/query_normativa.py --list --pillar pilar-01
-python scripts/query_normativa.py "depreciacion" --pillar pilar-03
-python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
-
-# 5. Ejecutar motor determinista de auditoria GRP (12 controles en aritmetica Decimal)
-python skills/contabilidad-gubernamental-jalisco/scripts/audit_grp.py --input tests/fixtures/grp_valid.json --params tests/fixtures/params_test_2026.json
-
-# 6. Exportar paquetes listos para las 8 plataformas IA en ./dist
-python scripts/export_platforms.py --all
-
-# 7. Crear un nuevo Skill, Agente o Plugin desde plantilla
-python scripts/new_item.py skill mi-nuevo-skill --description "Describe que hace y cuando activarlo."
 ```
 
-Instalación en Cuenta de Gemini Web (`gemini.google.com` → *Customize → Skills → Upload*):
+Opciones útiles de `sync_normativa.py`: `--scope {federal,jalisco,sat,sevac}`, `--id <source_id>`, `--check-only` (detecta cambios sin sobrescribir), `--force` y `--rebuild-index`.
+
+Si usas la skill desde otro directorio de trabajo, define `NEOCONTA_ROOT` con la ruta local del repositorio para que los scripts encuentren `knowledge/`.
+
+## 5. Uso
+
+### Consultar la normatividad
+
+```bash
+# Listar documentos de un pilar o categoría
+python scripts/query_normativa.py --list --pillar pilar-01
+
+# Buscar términos (FTS5, insensible a tildes)
+python scripts/query_normativa.py "depreciacion" --pillar pilar-03
+
+# Extraer un artículo exacto
+python scripts/query_normativa.py --source lgcg --article 42 --full
+
+# Leer páginas de un manual sin artículos numerados
+python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
+```
+
+`--strict` devuelve código 2 si la consulta no arroja resultados; `--format json` facilita el consumo desde otros agentes.
+
+### Auditar una exportación GRP
+
+```bash
+python skills/contabilidad-gubernamental-jalisco/scripts/audit_grp.py \
+  --input tests/fixtures/grp_valid.json \
+  --params knowledge/datasets/params/2026.json \
+  --format markdown
+```
+
+| Opción | Uso |
+| :--- | :--- |
+| `--input` | JSON exportado del GRP (esquema en `resources/schemas/grp-audit-input.schema.json`) |
+| `--params` | Parámetros del ejercicio (esquema en `resources/schemas/fiscal-params.schema.json`) |
+| `--sat-69b` | CSV con RFCs de la lista del Art. 69-B CFF |
+| `--format` | `markdown` o `json` |
+| `--strict` | Código de salida 1 ante hallazgos CRÍTICA o ALTA |
+
+Para un ejercicio nuevo, copia `knowledge/datasets/params/template-ejercicio.json` y llena cada valor con su fuente oficial. Un valor sin fuente se deja vacío: el motor lo reportará como no verificado en lugar de suponerlo.
+
+### Exportar a plataformas de IA
+
+```bash
+python scripts/export_platforms.py --all                 # las 8 plataformas en ./dist
+python scripts/export_platforms.py --target claude-code --output .
+```
+
+### Crear un nuevo Skill, Agente o Plugin
+
+```bash
+python scripts/new_item.py skill mi-nuevo-skill --description "Qué hace y cuándo activarlo."
+```
+
+Las plantillas y la guía de diseño están en [`design/`](./design/README.md).
+
+## 6. Plataformas compatibles
+
+| Plataforma | Mecanismo |
+| :--- | :--- |
+| **Antigravity** | `.agents/skills.json`, `.agents/plugins.json`, `AGENTS.md`, `agents/*.md`; instalación global en `~/.gemini/config/{skills,agents}` |
+| **Gemini (web, Gems y CLI)** | `GEMINI.md` + `--target gemini`: ZIP para *Customize → Skills*, Gems de hasta 10 archivos y `.gemini/skills/` |
+| **Claude Code** | `CLAUDE.md` + `--target claude-code` (`.claude/skills/` y `.claude/agents/`) |
+| **Claude (web / Projects)** | `--target claude` |
+| **ChatGPT (Custom GPT / Projects)** | `--target chatgpt`; instrucciones compactas validadas a 8,000 caracteres o menos |
+| **Codex (OpenAI CLI)** | `AGENTS.md` + `.agents/skills/` vía `--target codex` |
+| **Hermes** | Estándar Agent Skills (`SKILL.md`, `AGENTS.md`, `scripts/`, `references/`) |
+| **OpenClaw** | `metadata.openclaw` en `SKILL.md` + `--target openclaw` |
+
+<details>
+<summary><strong>Gemini web</strong></summary>
 
 ```bash
 python scripts/export_platforms.py --target gemini
-# Subir: dist/gemini/account-skill/contabilidad-gubernamental-jalisco-gemini.zip
-# Ver guia completa (Cuenta Web, Gems y Gemini CLI) en dist/gemini/INSTALL-GEMINI.md
 ```
 
-Instalación global en Antigravity (Windows PowerShell, manteniendo SSOT en este repositorio para la skill):
+Sube `dist/gemini/account-skill/contabilidad-gubernamental-jalisco-gemini.zip` en `gemini.google.com` → *Customize → Skills → Upload*. La guía completa (cuenta web, Gems y CLI) se genera en `dist/gemini/INSTALL-GEMINI.md`.
+
+</details>
+
+<details>
+<summary><strong>Antigravity (instalación global en Windows)</strong></summary>
+
+La Junction mantiene la skill apuntando a este repositorio, así que no hay copias que sincronizar:
 
 ```powershell
 New-Item -ItemType Junction -Path "$env:USERPROFILE\.gemini\config\skills\contabilidad-gubernamental-jalisco" -Target "$PWD\skills\contabilidad-gubernamental-jalisco"
 Copy-Item -Force "$PWD\agents\auditor-contabilidad-jalisco.md", "$PWD\agents\programador-contabilidad-jalisco.md" "$env:USERPROFILE\.gemini\config\agents\"
 ```
 
-Revisa [PROJECT_CONTEXT.md](./PROJECT_CONTEXT.md) para el mapa detallado de archivos y arquitectura.
+</details>
+
+## 7. Cobertura normativa
+
+16 pilares más saneamiento de contabilidades heredadas y operaciones atípicas:
+
+- **Federal:** LGCG; CONAC (plan de cuentas, clasificadores, momentos contables, matrices de conversión, guías); LDF (Formatos 1–7); LCF (Ramo 28 y Ramo 33 FAIS/FORTAMUN); LGRA; SNF.
+- **Jalisco:** ASEJ (SIEA, layouts, pliegos, entrega-recepción); Hacienda Municipal; Presupuesto, Contabilidad y Gasto Público; Obra Pública; Compras; IPEJAL; Transparencia (Art. 8 LTAIPEJM).
+- **Fiscal:** CFF (69/69-B), LISR, LIVA, CFDI 4.0, ISR por salarios.
+- **Operación:** patrimonio y almacén (1.1.5, PEPS/Costo Promedio), tesorería y conciliación, deuda pública y RPU, juicios y contingencias, control interno, PbR/MIR/SED, SEvAC, e.firma y multi-ejercicio.
+
+El detalle por pilar, con sus `source_id`, está en [`knowledge/CATALOG.md`](./knowledge/CATALOG.md).
+
+## 8. Estructura del repositorio
+
+```text
+NeoContaSkills/
+├── AGENTS.md, CLAUDE.md, GEMINI.md   # Reglas SSOT y adaptadores por plataforma
+├── rules/
+│   ├── AGENTS.md                     # Reglas anti-alucinación y anti-slop
+│   └── flujo-de-trabajo.md           # Protocolo plan → procede → task → walkthrough
+├── .agents/                          # Descubrimiento nativo (skills.json, plugins.json)
+├── agents/                           # Agentes auditor y programador
+├── skills/contabilidad-gubernamental-jalisco/
+│   ├── SKILL.md
+│   ├── references/                   # 11 referencias modulares
+│   ├── resources/                    # Checklist de auditoría
+│   └── scripts/audit_grp.py          # Motor de 12 controles
+├── knowledge/                        # Banco normativo (sources, manifest, CATALOG, markdown, params)
+├── resources/                        # Prompts de guardrails y esquemas JSON
+├── design/                           # Plantillas y diagrama de arquitectura
+├── plugins/
+├── scripts/                          # sync, query, export y new_item
+└── tests/                            # Validador, pruebas unitarias, fixtures y evals
+```
+
+El mapa detallado de archivos y decisiones de arquitectura está en [PROJECT_CONTEXT.md](./PROJECT_CONTEXT.md).
+
+## 9. Calidad y pruebas
+
+```bash
+python tests/validate_repo.py              # estructura, anti-slop, placeholders y esquemas JSON
+python -m unittest discover -s tests -v    # pruebas unitarias
+```
+
+- `validate_repo.py` rechaza marcadores pendientes, rutas locales de usuario, lenguaje promocional en descripciones, reglas de más de 24,000 bytes y `SKILL.md` de más de 300 líneas.
+- Las pruebas cubren el motor de auditoría, el exportador, el pipeline normativo y el validador.
+- [`tests/evals/`](./tests/evals/README.md) contiene 28 casos de evaluación, incluidos casos trampa que exigen abstenerse y casos de verificación de citas.
+- La CI de GitHub Actions ejecuta validación, pruebas y exportación a las 8 plataformas en cada push y pull request a `main`.
+
+## 10. Limitaciones conocidas
+
+Estos puntos dependen del ente auditado o descansan en una lectura que conviene revisar. Cuando falta el dato, el motor y la skill responden `[NO VERIFICADO EN FUENTE OFICIAL]` en lugar de suponer un valor:
+
+| Tema | Situación |
+| :--- | :--- |
+| Plazo de comprobación de viáticos (días naturales), caducidad interna de cheques y depósitos sin identificar | Son políticas de cada ente, no de una ley general. Se cargan en el archivo de parámetros del ente auditado; mientras falten, los controles CTRL-06 y CTRL-12 se abstienen. Como referencia, `params/2026.json` documenta los plazos legales del cheque (LGTOC arts. 181 y 192), el del Ejecutivo estatal (3 días hábiles) y el de la ASEJ para su propio personal (5 días hábiles preferentes, numeral 31 de su Manual de Viáticos de 2024). |
+| Tasas IPEJAL | La tabla del art. 39 de la Ley del IPEJAL termina en 2017 y no se ha reformado; se aplica su último renglón (11.5 % trabajador, 20.5 % patronal), que IPEJAL confirma en su Informe de Actividades 2021. Es una inferencia fundada: no hay publicación de IPEJAL que repita la cifra para 2026. |
+| Manual de Viáticos de la ASEJ 2024 | El PDF es imagen escaneada y no entra al índice FTS5; el numeral citado se leyó de la imagen de la página. |
+| Vigencia de documentos CONAC | CONAC publica actualizaciones sin calendario fijo. Ejecuta `python scripts/sync_normativa.py --all --check-only` antes de una auditoría (al 20/12/2026 las 128 copias documentales coinciden con su fuente). |
+
+## 11. Contribuir
+
+1. Crea la pieza con `scripts/new_item.py` a partir de las plantillas de `design/templates/`.
+2. Respeta las reglas de [AGENTS.md](./AGENTS.md): fundamentación oficial, `Decimal` para importes y cero valores anuales en código.
+3. Para agregar una fuente, regístrala en `knowledge/sources.json` con URL oficial, ámbito, categoría y pilares, y ejecuta `sync_normativa.py --id <source_id>`.
+4. Si trabajas con un agente (Claude Code, Codex, Antigravity), sigue [rules/flujo-de-trabajo.md](./rules/flujo-de-trabajo.md): plan aprobado con `procede`, checklist y walkthrough con propuesta de commit.
+5. Antes de abrir un pull request, `validate_repo.py` y la suite de pruebas deben pasar.
+
+## 12. Aviso
+
+Esta herramienta apoya el trabajo de contadores, auditores y desarrolladores; no sustituye el dictamen de un profesional ni la interpretación oficial de la ASEJ, CONAC, SHCP o el SAT. Verifica siempre la versión vigente de cada instrumento en su fuente oficial antes de emitir una opinión o registrar una operación.

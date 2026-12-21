@@ -1,6 +1,6 @@
 # GEMINI.md — Adaptador Nativo para Gemini y Gemini CLI
 
-Este repositorio utiliza `AGENTS.md` como fuente única de verdad (SSOT). Lee y aplica íntegramente `AGENTS.md` y `rules/AGENTS.md` antes de ejecutar cualquier tarea.
+Este repositorio utiliza `AGENTS.md` como fuente única de verdad (SSOT). Lee y aplica íntegramente `AGENTS.md`, `rules/AGENTS.md` y `rules/flujo-de-trabajo.md` antes de ejecutar cualquier tarea.
 
 ## Descubrimiento en Gemini / Antigravity
 
@@ -17,3 +17,4 @@ Este repositorio utiliza `AGENTS.md` como fuente única de verdad (SSOT). Lee y 
 1. No inventes artículos legales, URLs, montos anuales vigentes (UMA, topes de adjudicación, cuotas IPEJAL/IMSS, listas 69-B) ni resultados de pruebas.
 2. Consulta el banco normativo local mediante `python scripts/query_normativa.py "<consulta>"`.
 3. Ejecuta `python tests/validate_repo.py` y `python -m unittest discover -s tests -v` tras cualquier cambio.
+4. Antes de modificar archivos, sigue el ciclo de `rules/flujo-de-trabajo.md` (`implementation_plan.md` → `procede` → `task.md` → `walkthrough.md`), guardando los artefactos en `.work/` cuando se trabaje fuera de Antigravity.

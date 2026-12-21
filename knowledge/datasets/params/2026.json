@@ -28,10 +28,17 @@
       "nota": "Base maxima de cotizacion: 39 veces la UMA elevada al mes"
     },
     "tasas_ipejal": {
-      "fuente": "Ley IPEJAL art. 39, tabla de cuotas",
+      "fuente": "Ley del Instituto de Pensiones del Estado de Jalisco, art. 39 (texto del Congreso del Estado, version 09/09/2026, paginas 9-10)",
       "archivo": "knowledge/markdown/jalisco/03-leyes-estatales-jalisco/jal-ley-ipejal.md",
-      "nota": "La tabla del texto vigente llega solo hasta 2017 (trabajador 11.5%; patronal 11.5% regular + 3.0% vivienda + 6.0% adicional; total 32.0%). El texto no indica la tasa de 2026, por eso permanece null hasta confirmarla con IPEJAL.",
-      "verificacion_2026": "Buscadores y portal de IPEJAL (pensiones.jalisco.gob.mx) no publican tabla posterior a 2017 en texto accesible; se mantiene null hasta contar con acuerdo del Consejo Directivo o dictamen oficial."
+      "regla": "Ultimo renglon de la tabla del art. 39 (2017): trabajador 11.5%; entidad patronal 11.5% regular + 3.0% vivienda + 6.0% adicional = 20.5%; total 32.0%",
+      "confirmacion_ipejal": {
+        "documento": "IPEJAL, Informe General de Actividades 2021, pagina 6",
+        "url": "https://transparencia.info.jalisco.gob.mx/sites/default/files/Informe%20General%20de%20Actividades%20IPEJAL%202021.pdf",
+        "cita": "la aportacion desde el ano 2017 fue del 32.0% sobre el sueldo base de cotizacion, misma que continuo vigente en el ejercicio 2021. Del total, la aportacion patronal represento el 20.5%, mientras que el servidor publico afiliado aporto el equivalente a 11.5%.",
+        "consultado": "2026-12-20"
+      },
+      "tipo": "Inferencia fundada",
+      "nota": "La tabla del art. 39 no se ha reformado desde 2017 (la tabla de reformas solo registra la adicion del parrafo sexto por el Decreto 28439/LXII/21, sobre la base de cotizacion) y no preve otro escalon, por lo que rige el ultimo renglon; IPEJAL confirma esa lectura para 2021. No existe publicacion de IPEJAL que repita la cifra para 2026."
     },
     "cheque_plazos_legales": {
       "fuente": "Ley General de Títulos y Operaciones de Crédito, arts. 181 y 192 (reforma DOF 26-03-2024)",
@@ -58,13 +65,23 @@
       "fuente": "Manual para la Comprobacion del Gasto de los Viaticos y sus Anexos a cargo de las Dependencias de la Administracion Publica del Estado de Jalisco, Acuerdo PF/AS/059/2019 (Periodico Oficial 13/06/2019), numeral 50",
       "regla": "Comprobar o reintegrar en un maximo de tres dias habiles posteriores al termino de cada comision",
       "ambito": "Dependencias de la Administracion Publica Centralizada del Estado; municipios y OPD aplican su propio manual (otros manuales estatales citan 5 dias habiles, p. ej. entes con manual propio)",
-      "nota": "Texto leido por OCR de la copia oficial; confirmar la cifra contra el PDF antes de uso externo."
+      "nota": "Texto del manual estatal leido por OCR de la copia oficial. Cada ente aplica su propio manual: Ejecutivo estatal 3 dias habiles (num. 50), ASEJ 5 dias habiles preferentes (num. 31). viaticos_plazo_max_dias (dias naturales) sigue en null en este archivo general y se llena en el archivo de parametros del ente auditado.",
+      "asej_personal_propio": {
+        "fuente": "Manual de Viaticos de la Auditoria Superior del Estado de Jalisco, Periodico Oficial El Estado de Jalisco, 23/03/2024, num. 4, secc. VII, pags. 10-22",
+        "url": "https://www.asej.gob.mx/transparencia_asej/sites/default/files/ART8_FRAC_IV/MANUAL%20DE%20VIATICOS%20ASEJ.pdf",
+        "sha256": "5fa3222309add802a8e2307c8d9c38142553ad9170c9acee94f6434be1238399",
+        "numeral": "31",
+        "cita": "Una vez concluida la comision asignada, preferiblemente en el plazo de 05 cinco dias habiles, el personal comisionado debera realizar la comprobacion de los gastos de viaticos",
+        "ambito": "Solo personal de la ASEJ; no obliga a los entes fiscalizados. El plazo es preferente, no perentorio; el numeral 34 trata como pagos en exceso la falta de comprobacion en los plazos del Manual.",
+        "lectura": "Las paginas del manual son imagen escaneada; el texto se leyo de la imagen de la pagina 18 del Periodico Oficial (pagina 11 del PDF) el 2026-12-20."
+      }
     },
     "retencion_archivo": {
       "cff": "Codigo Fiscal de la Federacion, art. 30: contabilidad y documentacion se conservan cinco anos contados desde la fecha de presentacion de la declaracion o desde que debieron presentarse (aplica a obligaciones fiscales).",
       "lgcg": "LGCG, art. 43: los entes publicos conservan documentos comprobatorios, justificativos y libros principales conforme a los lineamientos que emita el CONAC; no fija un numero de anos en la ley.",
       "ley_archivos_jalisco": "Ley de Archivos del Estado de Jalisco: los plazos de conservacion los fija el catalogo de disposicion documental de cada sujeto obligado (maximo 25 anos de uso/consulta); los expedientes de baja documental y transferencia secundaria se conservan minimo 10 anos (art. 65).",
-      "nota": "Por eso retencion_archivo_min_anios queda en null: no existe un minimo unico para todos los entes; el engine debe abstenerse y remitir al catalogo de disposicion documental del ente."
+      "nota": "retencion_archivo_min_anios = 6 por la disposicion de CONAC. El plazo fiscal del CFF (5 anos) es independiente y menor; el catalogo de disposicion documental del ente puede fijar plazos mayores, nunca menores.",
+      "conac": "CONAC, Acuerdo por el que se emiten las Disposiciones Generales para el Archivo Contable Gubernamental (DOF 11/12/2023), numeral IV, pagina 2 (source_id conac-nor-01-12-002): el periodo de guarda y custodia de la documentacion contable es de 6 anos, contados a partir del ano siguiente al cierre del ejercicio. Excepciones: inmuebles y bienes muebles e intangibles hasta su baja; documentacion en procedimientos u observaciones pendientes, desde que quede firme la resolucion o se solvente; cuentas por cobrar o por pagar, segun la normativa del acto que les da origen."
     },
     "mici": {
       "fuente": "https://www.asf.gob.mx/uploads/176_Marco_Integrado_de_Control/Marco_Integrado_de_Cont_Int.pdf",
@@ -85,14 +102,20 @@
   "deposito_sin_identificar_max_dias": null,
   "fais_tope_indirectos_pct": "0.03",
   "fais_tope_desarrollo_institucional_pct": "0.02",
-  "retencion_archivo_min_anios": null,
+  "retencion_archivo_min_anios": 6,
   "tasas_ipejal": {
-    "fuente_tabulador": null,
-    "cuota_trabajador_pct": null,
-    "aportacion_patronal_pct": null
+    "fuente_tabulador": "Ley IPEJAL art. 39, ultimo renglon (2017) de la tabla, confirmado por IPEJAL en su Informe General de Actividades 2021",
+    "cuota_trabajador_pct": "0.115",
+    "aportacion_patronal_pct": "0.205",
+    "aportacion_patronal_desglose": {
+      "regular_pct": "0.115",
+      "vivienda_pct": "0.03",
+      "adicional_pct": "0.06"
+    },
+    "total_pct": "0.32"
   },
   "lista_69b_rfcs": [],
-  "_nota": "Solo contiene valores leidos de fuente oficial. Siguen en null: viaticos_plazo_max_dias (en dias naturales, depende de cada ente), cheque_caducidad_dias, deposito_sin_identificar_max_dias, tasas IPEJAL 2026, retencion_archivo_min_anios.",
+  "_nota": "Solo contiene valores leidos de fuente oficial. Siguen en null porque dependen de la normativa interna de cada ente: viaticos_plazo_max_dias (dias naturales), cheque_caducidad_dias (plazo interno de cancelacion contable; los plazos legales de presentacion y prescripcion estan en cheque_plazos_legales) y deposito_sin_identificar_max_dias. Se cargan en el archivo de parametros del ente auditado, copiado de template-ejercicio.json.",
   "ipejal_base_cotizacion_max_umas_mensuales": 39,
   "viaticos_plazo_comprobacion_dias_habiles": 3
 }

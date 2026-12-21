@@ -15,6 +15,9 @@ venv/
 # Paquetes exportados multiplataforma (regenerables con scripts/export_platforms.py)
 dist/
 
+# Artefactos de trabajo de agentes (plan, checklist y walkthrough; ver rules/flujo-de-trabajo.md)
+.work/
+
 # Logs y temporales
 *.log
 tmp/

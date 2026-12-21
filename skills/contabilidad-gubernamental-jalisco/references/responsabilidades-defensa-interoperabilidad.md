@@ -16,7 +16,7 @@
 ## 2. Pilar 16 — Interoperabilidad Técnica, Resguardo Digital y Seguridad
 
 ### 2.1 Conservación Documental Obligatoria (Art. 42 y 43 LGCG)
-- Toda la documentación **comprobatoria** (CFDI XML/PDF, recibos fiscales, pólizas bancarias) y **justificativa** (contratos, actas, bitácoras, resguardos, padrones) debe conservarse organizada y disponible por un mínimo de **5 años** contados a partir de la aprobación o cierre correspondiente, **extendiéndose automáticamente** mientras existan auditorías abiertas, procedimientos de responsabilidad o deuda pública/contratos plurianuales vigentes.
+- Toda la documentación **comprobatoria** (CFDI XML/PDF, recibos fiscales, pólizas bancarias) y **justificativa** (contratos, actas, bitácoras, resguardos, padrones) debe conservarse organizada y disponible durante el periodo de guarda de **6 años** que fijan las Disposiciones Generales para el Archivo Contable Gubernamental de CONAC (DOF 11/12/2023, numeral IV, `conac-nor-01-12-002`), contado a partir del año siguiente al cierre del ejercicio en que se generó. Excepciones del mismo numeral: la documentación de inmuebles y de bienes muebles e intangibles se conserva hasta su baja; la aportada en procedimientos, denuncias u observaciones pendientes cuenta su plazo desde que queda firme la resolución o se solventa la observación; las cuentas por cobrar o por pagar siguen la normativa del acto que les da origen. Para efectos fiscales, el CFF art. 30 fija por separado cinco años.
 
 ### 2.2 Firma Electrónica y Sellos Digitales
 - **e.firma (FIEL) del Tesorero / Director Administrativo / Contador:** Uso en autorizaciones críticas de cierres mensuales, cuenta pública, entrega-recepción y sellado de reportes ante ASEJ/SAT.

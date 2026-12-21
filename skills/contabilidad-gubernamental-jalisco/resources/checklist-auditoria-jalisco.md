@@ -33,7 +33,7 @@ Usa este checklist en **Modo Auditoría Contable** adaptándolo al tipo de ente 
 - [ ] PbR y SED: MIR vinculada a presupuesto y reporte de metas físico-financieras (Art. 54 y 79 LGCG).
 - [ ] Cumplimiento trimestral SEvAC y publicación Art. 8 LTAIPEJM.
 - [ ] Segregación de funciones (4 roles) y bitácora inmutable de pólizas y catálogos.
-- [ ] Resguardo documental físico/XML por mínimo 5 años (Art. 42–43 LGCG) o mayor si hay auditoría/deuda vigente.
+- [ ] Resguardo documental físico/XML por el periodo de guarda de 6 años (CONAC, Disposiciones Generales para el Archivo Contable Gubernamental, num. IV; Art. 42–43 LGCG), hasta la baja en el caso de bienes, o mayor si hay auditoría/deuda vigente.
 
 ## Bloque E — Transición, Saneamiento y Operaciones Atípicas
 - [ ] Cuentas puente o saldos heredados (`> 365` días) cuentan con dictamen técnico-jurídico y acuerdo de Cabildo/Junta de Gobierno.

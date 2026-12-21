@@ -31,7 +31,7 @@ CONTROL_OFFICIAL_SOURCES: dict[str, tuple[str, ...]] = {
     "CTRL-08": ("lgcg", "lgra", "conac-nor-01-13-002"),
     "CTRL-09": ("lgcg", "conac-nor-01-03-001", "asej-calendario-obligaciones-estados-informes-asej"),
     "CTRL-10": ("lcf", "ldfefm", "bienestar-fais"),
-    "CTRL-11": ("lgcg", "conac-nor-01-05-001", "conac-nor-01-13-004"),
+    "CTRL-11": ("lgcg", "conac-nor-01-05-001", "conac-nor-01-13-004", "conac-nor-01-12-002"),
     "CTRL-12": ("cff", "lgcg", "lgra", "conac-nor-01-08-008", "asej-lineamientos-entrega-recepcion-asej"),
 }
 
@@ -693,7 +693,7 @@ def check_ctrl_10_fondos_convenios(data: dict[str, Any], params: dict[str, Any],
 def check_ctrl_11_almacen_resguardo_multiejercicio(
     data: dict[str, Any], params: dict[str, Any], findings: list[dict[str, Any]]
 ) -> None:
-    """CTRL-11: Almacen 1.1.5, conservacion Art. 42-43 LGCG (>=5 anos) y aislamiento multi-ejercicio."""
+    """CTRL-11: Almacen 1.1.5, conservacion Art. 42-43 LGCG y CONAC Archivo Contable (6 anos) y aislamiento multi-ejercicio."""
     _ret = require_param(params, "retencion_archivo_min_anios", "CTRL-11", findings, "anios minimos de conservacion documental")
     min_ret = int(_ret) if _ret is not None else None
     ejercicio_libro = int(data.get("ejercicio", 0))
@@ -729,7 +729,7 @@ def check_ctrl_11_almacen_resguardo_multiejercicio(
                 f"Retencion {did}",
                 ZERO,
                 f"Plazo de retencion ({anios} anos) inferior al minimo legal ({min_ret} anos).",
-                "LGCG Art. 42 y 43",
+                "LGCG Art. 43; CONAC Disposiciones Generales para el Archivo Contable Gubernamental, num. IV",
             )
         if bool(doc.get("marcado_purga", False)) and bool(doc.get("auditoria_o_deuda_vigente", False)):
             add_finding(

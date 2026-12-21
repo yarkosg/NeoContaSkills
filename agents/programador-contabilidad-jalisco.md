@@ -22,7 +22,7 @@ Diseña e implementa esquemas de base de datos, lógica de negocio, validadores,
 2. **Inmutabilidad y partida doble:** `SUM(debe) == SUM(haber)` atómico y cero `DELETE` físico de pólizas contabilizadas o ejercicios cerrados (solo reversión documentada).
 3. **Máquina de estados y bloqueo de sobregiros:** Impedir saltos en momentos (`Pagado <= Ejercido <= Devengado <= Comprometido <= Modificado`).
 4. **Aislamiento `(ente_id, ejercicio_fiscal, fondo_id)`:** Soportar operación multi-ejercicio simultánea y bloqueo transaccional de periodos `CERRADO` / `DICTAMINADO`.
-5. **Control interno y resguardo:** RBAC con segregación de 4 roles, bitácora append-only, catálogos dinámicos anuales sin hardcoding, almacén PEPS/Costo Promedio, soporte e.firma (FIEL) y retención >= 5 años (Art. 42–43 LGCG).
+5. **Control interno y resguardo:** RBAC con segregación de 4 roles, bitácora append-only, catálogos dinámicos anuales sin hardcoding, almacén PEPS/Costo Promedio, soporte e.firma (FIEL) y retención según `retencion_archivo_min_anios` (6 años de guarda contable, CONAC Archivo Contable Gubernamental num. IV; Art. 42–43 LGCG).
 6. **Migraciones sin pérdida de datos y pruebas:** Prohibido `DROP TABLE`/`DROP COLUMN` destructivo; todo módulo contable nuevo incluye pruebas unitarias ejecutadas y verificadas.
 
 ## Flujo Obligatorio de Fundamentación de Propuestas

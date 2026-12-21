@@ -33,7 +33,7 @@ Reglas obligatorias al diseñar, programar, migrar o probar un sistema de Contab
 - **Bitácora inmutable (Append-Only):** Registrar `usuario_id`, `rol`, `timestamp_utc`, `accion`, `entidad`, `registro_id`, `payload_antes`, `payload_despues` y hash de integridad sin permisos `UPDATE/DELETE` para el usuario aplicacional.
 - **Almacenes (`1.1.5`):** Kárdex con método explícito (`COSTO_PROMEDIO` o `PEPS`), bloqueo de existencias negativas y conciliación automática contra cuenta contable `1.1.5`.
 - **Resguardo Digital (Art. 42–43 LGCG) y Firma Electrónica:**
-  - Almacenar UUID, XML CFDI 4.0, PDF y justificantes con cálculo de hash `SHA-256`, bandera de retención mínima `>= 5` años (bloqueando borrado si existe auditoría o deuda vigente) y registro de sello/firma `e.firma` (FIEL) en cortes de cierre y autorización de pólizas críticas.
+  - Almacenar UUID, XML CFDI 4.0, PDF y justificantes con cálculo de hash `SHA-256`, bandera de retención mínima leída de `retencion_archivo_min_anios` (6 años de guarda contable según las Disposiciones Generales para el Archivo Contable Gubernamental de CONAC, DOF 11/12/2023, `conac-nor-01-12-002`; bloqueando borrado si existe auditoría o deuda vigente) y registro de sello/firma `e.firma` (FIEL) en cortes de cierre y autorización de pólizas críticas.
 - **Migraciones sin pérdida de datos:** Cero `DROP TABLE` / `DROP COLUMN` sobre datos operativos; migraciones incrementales, transaccionales e idempotentes.
 
 ## 4. Pruebas Obligatorias por Cada Módulo Contable
