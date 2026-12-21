@@ -14,7 +14,7 @@ pages: 4
 # CONAC: h) Lineamientos para la construcción y diseño de indicadores de desempeño mediante la Metodología de Marco Lógico
 
 - **Fuente oficial:** https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_15_002.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/federal/07-portales-y-lineamientos/conac-nor-01-15-002.pdf`
+- **Copia PDF local:** `pdfs/federal/07-portales-y-lineamientos/conac-nor-01-15-002.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

@@ -1,6 +1,6 @@
 # Catalogo Maestro AI-First del Banco Normativo (`knowledge/`)
 
-> **Fuentes registradas:** 107 | **Ultima actualizacion:** 2026-12-13T22:23:32Z
+> **Fuentes registradas:** 139 | **Ultima actualizacion:** 2026-12-21T05:28:05Z
 > Archivo autogenerado por `scripts/sync_normativa.py`. No editar manualmente.
 
 ## Flujo Rapido de Consulta para IA / Skill / Agente
@@ -21,28 +21,28 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 
 | Pilar | Fuentes | Documentos Clave (`source_id`) | Consulta Rapida |
 | :--- | ---: | :--- | :--- |
-| **Pilar 1 — Marco Federal (LGCG, CONAC, LDF, LCF)** | 69 | `lgcg`, `ldfefm`, `lcf`, `conac-nor-01-01-003` (+65) | `query_normativa.py --list --pillar pilar-01` |
-| **Pilar 2 — Marco Local Jalisco (Fiscalizacion, ASEJ, Hacienda, Obra, Compras)** | 14 | `asej-formato-presupuesto-egresos-2026-asej-v4`, `asej-formato-37-i-flujocontable-avances-estatal-asej`, `asej-instructivo-presupuesto-municipal-asej`, `asej-presupuesto-municipal-base-gestion-financiera-asej` (+10) | `query_normativa.py --list --pillar pilar-02` |
+| **Pilar 1 — Marco Federal (LGCG, CONAC, LDF, LCF)** | 72 | `lgcg`, `ldfefm`, `lcf`, `conac-nor-01-01-003` (+68) | `query_normativa.py --list --pillar pilar-01` |
+| **Pilar 2 — Marco Local Jalisco (Fiscalizacion, ASEJ, Hacienda, Obra, Compras)** | 36 | `asej-formato-presupuesto-egresos-2026-asej-v4`, `asej-formato-37-i-flujocontable-avances-estatal-asej`, `asej-instructivo-presupuesto-municipal-asej`, `asej-presupuesto-municipal-base-gestion-financiera-asej` (+32) | `query_normativa.py --list --pillar pilar-02` |
 | **Pilar 3 — Fiscal SAT, Control Patrimonial y SEvAC** | 33 | `cff`, `lisr`, `liva`, `conac-nor-01-01-003` (+29) | `query_normativa.py --list --pillar pilar-03` |
 | **Pilar 4 — Auditoria Logica GRP, Matrices, EEFF y Cierre** | 25 | `lgcg`, `conac-nor-01-18-001`, `conac-nor-01-01-005`, `conac-nor-01-06-002` (+21) | `query_normativa.py --list --pillar pilar-04` |
-| **Pilar 5 — Deuda Publica, RPU y Contingencias** | 12 | `ldfefm`, `conac-nor-01-18-001`, `conac-nor-01-06-001`, `conac-nor-01-08-005` (+8) | `query_normativa.py --list --pillar pilar-05` |
+| **Pilar 5 — Deuda Publica, RPU y Contingencias** | 18 | `ldfefm`, `conac-nor-01-18-001`, `conac-nor-01-06-001`, `conac-nor-01-08-005` (+14) | `query_normativa.py --list --pillar pilar-05` |
 | **Pilar 6 — Tesoreria, Bancos y Reintegros** | 8 | `lcf`, `conac-nor-01-18-001`, `conac-nor-01-06-001`, `conac-nor-01-08-007` (+4) | `query_normativa.py --list --pillar pilar-06` |
-| **Pilar 7 — Nomina, Seguridad Social e IPEJAL** | 4 | `lisr`, `conac-nor-01-14-019`, `sat-portal`, `ipejal-portal` | `query_normativa.py --list --pillar pilar-07` |
-| **Pilar 8 — Control Interno, Bitacora y Entrega-Recepcion** | 5 | `lgra`, `conac-nor-01-13-002`, `conac-nor-01-12-002`, `asej-lineamientos-entrega-recepcion-asej` (+1) | `query_normativa.py --list --pillar pilar-08` |
-| **Pilar 9 — Tipos de Ente en Jalisco (Municipios, OPDs, Fideicomisos)** | 12 | `conac-nor-01-10-001`, `conac-nor-01-10-002`, `conac-nor-01-04-004`, `conac-nor-01-04-007` (+8) | `query_normativa.py --list --pillar pilar-09` |
-| **Pilar 10 — Periodos Contables y Versionado de Catalogos** | 12 | `conac-nor-01-03-001`, `conac-nor-01-02-001`, `conac-nor-01-02-002`, `conac-nor-01-02-003` (+8) | `query_normativa.py --list --pillar pilar-10` |
-| **Pilar 11 — PbR, MIR y Evaluacion del Desempeno (SED)** | 9 | `lgcg`, `conac-nor-01-09-004`, `conac-nor-01-02-003`, `conac-nor-01-02-004` (+5) | `query_normativa.py --list --pillar pilar-11` |
-| **Pilar 12 — Reglas de Fondos (FAIS, FORTAMUN) y Convenios** | 18 | `ldfefm`, `lcf`, `conac-nor-01-02-007`, `conac-nor-01-14-019` (+14) | `query_normativa.py --list --pillar pilar-12` |
+| **Pilar 7 — Nomina, Seguridad Social e IPEJAL** | 10 | `lisr`, `conac-nor-01-14-019`, `sat-portal`, `ipejal-portal` (+6) | `query_normativa.py --list --pillar pilar-07` |
+| **Pilar 8 — Control Interno, Bitacora y Entrega-Recepcion** | 8 | `lgra`, `conac-nor-01-13-002`, `conac-nor-01-12-002`, `asej-lineamientos-entrega-recepcion-asej` (+4) | `query_normativa.py --list --pillar pilar-08` |
+| **Pilar 9 — Tipos de Ente en Jalisco (Municipios, OPDs, Fideicomisos)** | 19 | `conac-nor-01-10-001`, `conac-nor-01-10-002`, `conac-nor-01-04-004`, `conac-nor-01-04-007` (+15) | `query_normativa.py --list --pillar pilar-09` |
+| **Pilar 10 — Periodos Contables y Versionado de Catalogos** | 14 | `conac-nor-01-03-001`, `conac-nor-01-02-001`, `conac-nor-01-02-002`, `conac-nor-01-02-003` (+10) | `query_normativa.py --list --pillar pilar-10` |
+| **Pilar 11 — PbR, MIR y Evaluacion del Desempeno (SED)** | 10 | `lgcg`, `conac-nor-01-09-004`, `conac-nor-01-02-003`, `conac-nor-01-02-004` (+6) | `query_normativa.py --list --pillar pilar-11` |
+| **Pilar 12 — Reglas de Fondos (FAIS, FORTAMUN) y Convenios** | 22 | `ldfefm`, `lcf`, `conac-nor-01-02-007`, `conac-nor-01-14-019` (+18) | `query_normativa.py --list --pillar pilar-12` |
 | **Pilar 13 — Bienes Inmuebles, Catastro, Dominio y Bajas** | 8 | `conac-nor-01-08-004`, `conac-nor-01-04-006`, `conac-nor-01-04-005`, `conac-nor-01-13-003` (+4) | `query_normativa.py --list --pillar pilar-13` |
 | **Pilar 14 — Almacenes, Inventarios y Costeo** | 3 | `conac-nor-01-04-006`, `conac-nor-01-13-003`, `conac-nor-01-13-004` | `query_normativa.py --list --pillar pilar-14` |
-| **Pilar 15 — Responsabilidades (LGRA) y Pliegos ASEJ** | 6 | `lgra`, `asej-calendario-obligaciones-estados-informes-asej`, `asej-instructivo-siea-rendicion-cuentas-asej`, `asej-paaya-2026-asej` (+2) | `query_normativa.py --list --pillar pilar-15` |
-| **Pilar 16 — Resguardo Digital (Art. 42-43 LGCG), e.firma y Multi-Ejercicio** | 7 | `lgcg`, `cff`, `conac-nor-01-13-002`, `conac-nor-01-12-002` (+3) | `query_normativa.py --list --pillar pilar-16` |
+| **Pilar 15 — Responsabilidades (LGRA) y Pliegos ASEJ** | 13 | `lgra`, `asej-calendario-obligaciones-estados-informes-asej`, `asej-instructivo-siea-rendicion-cuentas-asej`, `asej-paaya-2026-asej` (+9) | `query_normativa.py --list --pillar pilar-15` |
+| **Pilar 16 — Resguardo Digital (Art. 42-43 LGCG), e.firma y Multi-Ejercicio** | 14 | `lgcg`, `cff`, `conac-nor-01-13-002`, `conac-nor-01-12-002` (+10) | `query_normativa.py --list --pillar pilar-16` |
 | **Saneamiento Heredado y Transicion Trienal** | 4 | `conac-nor-01-05-001`, `conac-nor-01-08-003`, `conac-nor-01-08-008`, `asej-lineamientos-entrega-recepcion-asej` | `query_normativa.py --list --pillar saneamiento` |
 | **Operaciones Atipicas (Anticipos, Viaticos, Ayudas, Arrendamientos)** | 4 | `cff`, `conac-nor-01-06-002`, `conac-nor-01-06-001`, `conac-nor-01-14-006` | `query_normativa.py --list --pillar atipicos` |
 
 ## 2. Inventario Completo por Categoria Tematica
 
-### `federal/01-leyes-federales` (4)
+### `federal/01-leyes-federales` (16)
 
 | ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
 | :--- | :--- | :--- | ---: | ---: | :--- |
@@ -50,6 +50,18 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `ldfefm` | Ley de Disciplina Financiera de las Entidades Federativas y los Municipios | pilar-01, pilar-05, pilar-12 | 34 | 10 | [ldfefm.md](./markdown/federal/01-leyes-federales/ldfefm.md) |
 | `lcf` | Ley de Coordinacion Fiscal | pilar-01, pilar-06, pilar-12 | 98 | 10 | [lcf.md](./markdown/federal/01-leyes-federales/lcf.md) |
 | `lgra` | Ley General de Responsabilidades Administrativas | pilar-08, pilar-15 | 79 | 10 | [lgra.md](./markdown/federal/01-leyes-federales/lgra.md) |
+| `cpeum` | Constitucion Politica de los Estados Unidos Mexicanos (arts. 6, 73, 74, 79, 115, 116, 134) | pilar-01, pilar-02, pilar-15 | 416 | 0 | [cpeum.md](./markdown/federal/01-leyes-federales/cpeum.md) |
+| `lfrcf` | Ley de Fiscalizacion y Rendicion de Cuentas de la Federacion (ASF) | pilar-01, pilar-02, pilar-15 | 49 | 0 | [lfrcf.md](./markdown/federal/01-leyes-federales/lfrcf.md) |
+| `lfprh` | Ley Federal de Presupuesto y Responsabilidad Hacendaria | pilar-01, pilar-11, pilar-12 | 125 | 0 | [lfprh.md](./markdown/federal/01-leyes-federales/lfprh.md) |
+| `lgtaip` | Ley General de Transparencia y Acceso a la Informacion Publica | pilar-09, pilar-10 | 64 | 0 | [lgtaip.md](./markdown/federal/01-leyes-federales/lgtaip.md) |
+| `lgsna` | Ley General del Sistema Nacional Anticorrupcion | pilar-15, pilar-16 | 27 | 0 | [lgsna.md](./markdown/federal/01-leyes-federales/lgsna.md) |
+| `lga` | Ley General de Archivos | pilar-08, pilar-16 | 43 | 0 | [lga.md](./markdown/federal/01-leyes-federales/lga.md) |
+| `lft` | Ley Federal del Trabajo | pilar-07 | 457 | 0 | [lft.md](./markdown/federal/01-leyes-federales/lft.md) |
+| `lss` | Ley del Seguro Social | pilar-07 | 181 | 0 | [lss.md](./markdown/federal/01-leyes-federales/lss.md) |
+| `laassp` | Ley de Adquisiciones, Arrendamientos y Servicios del Sector Publico | pilar-02, pilar-12 | 53 | 0 | [laassp.md](./markdown/federal/01-leyes-federales/laassp.md) |
+| `lopsrm` | Ley de Obras Publicas y Servicios Relacionados con las Mismas | pilar-02, pilar-12 | 93 | 0 | [lopsrm.md](./markdown/federal/01-leyes-federales/lopsrm.md) |
+| `lifnvt` | Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores | pilar-07 | 93 | 0 | [lifnvt.md](./markdown/federal/01-leyes-federales/lifnvt.md) |
+| `lgtoc` | Ley General de Títulos y Operaciones de Crédito (cheques: arts. 181 a 192) | pilar-07 | 118 | 0 | [lgtoc.md](./markdown/federal/01-leyes-federales/lgtoc.md) |
 
 ### `federal/02-marco-conceptual-y-postulados` (3)
 
@@ -150,6 +162,13 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `inegi-uma` | INEGI — Unidad de Medida y Actualizacion (UMA) | pilar-02, pilar-03, pilar-10 | 1 | 0 | [inegi-uma.md](./markdown/federal/07-portales-y-lineamientos/inegi-uma.md) |
 | `bienestar-fais` | Secretaria de Bienestar — Lineamientos FAIS (FISE / FISMDF) | pilar-01, pilar-12 | 3 | 0 | [bienestar-fais.md](./markdown/federal/07-portales-y-lineamientos/bienestar-fais.md) |
 
+### `federal/08-fiscalizacion-y-control` (2)
+
+| ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
+| :--- | :--- | :--- | ---: | ---: | :--- |
+| `snf-npasnf` | Normas Profesionales de Auditoría del Sistema Nacional de Fiscalización (NPASNF, niveles 1 a 3, edición 2014) | pilar-15, pilar-16 | 213 | 0 | [snf-npasnf.md](./markdown/federal/08-fiscalizacion-y-control/snf-npasnf.md) |
+| `asf-mici` | Marco Integrado de Control Interno para el Sector Público (MICI), SNF - publicado por la ASF | pilar-15, pilar-16 | 51 | 0 | [asf-mici.md](./markdown/federal/08-fiscalizacion-y-control/asf-mici.md) |
+
 ### `jalisco/01-asej-formatos-y-lineamientos` (8)
 
 | ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
@@ -171,6 +190,29 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `congreso-jalisco` | Congreso del Estado de Jalisco — Leyes Vigentes Estatales y Municipales | pilar-02, pilar-05, pilar-08, pilar-09, pilar-15 | 1 | 1 | [congreso-jalisco.md](./markdown/jalisco/02-portales-estatales-e-ipejal/congreso-jalisco.md) |
 | `info-jalisco` | Info Jalisco — Normatividad Estatal y Transparencia | pilar-02, pilar-03, pilar-09 | 7 | 1 | [info-jalisco.md](./markdown/jalisco/02-portales-estatales-e-ipejal/info-jalisco.md) |
 | `ipejal-portal` | Instituto de Pensiones del Estado de Jalisco (IPEJAL) | pilar-02, pilar-07, pilar-09 | 9 | 4 | [ipejal-portal.md](./markdown/jalisco/02-portales-estatales-e-ipejal/ipejal-portal.md) |
+
+### `jalisco/03-leyes-estatales-jalisco` (18)
+
+| ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
+| :--- | :--- | :--- | ---: | ---: | :--- |
+| `jal-constitucion` | Constitución Política del Estado de Jalisco | pilar-02, pilar-15 | 93 | 0 | [jal-constitucion.md](./markdown/jalisco/03-leyes-estatales-jalisco/jal-constitucion.md) |
+| `jal-ley-archivos` | Ley de Archivos del Estado de Jalisco y sus Municipios | pilar-02, pilar-08, pilar-16 | 41 | 0 | [jal-ley-archivos.md](./markdown/jalisco/03-leyes-estatales-jalisco/jal-ley-archivos.md) |
+| `jal-ley-compras` | Ley de Compras Gubernamentales, Enajenaciones y Contratación de Servicios del Estado de Jalisco y sus Municipios | pilar-02, pilar-09 | 58 | 0 | [jal-ley-compras.md](./markdown/jalisco/03-leyes-estatales-jalisco/jal-ley-compras.md) |
+| `jal-ley-coordinacion-fiscal` | Ley de Coordinación Fiscal del Estado de Jalisco y sus Municipios | pilar-02, pilar-05 | 20 | 0 | [jal-ley-coordinacion-fiscal.md](./markdown/jalisco/03-leyes-estatales-jalisco/jal-ley-coordinacion-fiscal.md) |
+| `jal-ley-deuda-disciplina` | Ley de Deuda Pública y Disciplina Financiera del Estado de Jalisco y sus Municipios | pilar-02, pilar-05, pilar-12 | 25 | 0 | [jal-ley-deuda-disciplina.md](./markdown/jalisco/03-leyes-estatales-jalisco/jal-ley-deuda-disciplina.md) |
+| `jal-ley-entrega-recepcion` | Ley de Entrega Recepción del Estado de Jalisco y sus Municipios | pilar-02, pilar-08 | 8 | 0 | [jal-ley-entrega-recepcion.md](./markdown/jalisco/03-leyes-estatales-jalisco/jal-ley-entrega-recepcion.md) |
+| `jal-ley-fiscalizacion-asej` | Ley de Fiscalización Superior y Rendición de Cuentas del Estado de Jalisco y sus Municipios | pilar-02, pilar-15, pilar-16 | 39 | 0 | [jal-ley-fiscalizacion-asej.md](./markdown/jalisco/03-leyes-estatales-jalisco/jal-ley-fiscalizacion-asej.md) |
+| `jal-ley-hacienda-municipal` | Ley de Hacienda Municipal del Estado de Jalisco | pilar-02, pilar-05 | 82 | 0 | [jal-ley-hacienda-municipal.md](./markdown/jalisco/03-leyes-estatales-jalisco/jal-ley-hacienda-municipal.md) |
+| `jal-ley-obra-publica` | Ley de Obra Pública del Estado de Jalisco y sus Municipios | pilar-02, pilar-09 | 82 | 0 | [jal-ley-obra-publica.md](./markdown/jalisco/03-leyes-estatales-jalisco/jal-ley-obra-publica.md) |
+| `jal-ley-responsabilidades-politicas` | Ley de Responsabilidades Políticas y Administrativas del Estado de Jalisco | pilar-02, pilar-16 | 29 | 0 | [jal-ley-responsabilidades-politicas.md](./markdown/jalisco/03-leyes-estatales-jalisco/jal-ley-responsabilidades-politicas.md) |
+| `jal-ley-transparencia` | Ley de Transparencia y Acceso a la Información Pública del Estado de Jalisco y sus Municipios | pilar-02, pilar-10 | 88 | 0 | [jal-ley-transparencia.md](./markdown/jalisco/03-leyes-estatales-jalisco/jal-ley-transparencia.md) |
+| `jal-ley-gobierno-admin-municipal` | Ley del Gobierno y la Administración Pública Municipal del Estado de Jalisco | pilar-02, pilar-05 | 67 | 0 | [jal-ley-gobierno-admin-municipal.md](./markdown/jalisco/03-leyes-estatales-jalisco/jal-ley-gobierno-admin-municipal.md) |
+| `jal-ley-ipejal` | Ley del Instituto de Pensiones del Estado de Jalisco | pilar-02, pilar-07 | 48 | 0 | [jal-ley-ipejal.md](./markdown/jalisco/03-leyes-estatales-jalisco/jal-ley-ipejal.md) |
+| `jal-ley-presupuesto-contabilidad-gasto` | Ley del Presupuesto, Contabilidad y Gasto Público del Estado de Jalisco | pilar-02, pilar-05, pilar-09 | 37 | 0 | [jal-ley-presupuesto-contabilidad-gasto.md](./markdown/jalisco/03-leyes-estatales-jalisco/jal-ley-presupuesto-contabilidad-gasto.md) |
+| `jal-ley-servidores-publicos` | Ley para los Servidores Públicos del Estado de Jalisco y sus Municipios | pilar-02, pilar-07 | 61 | 0 | [jal-ley-servidores-publicos.md](./markdown/jalisco/03-leyes-estatales-jalisco/jal-ley-servidores-publicos.md) |
+| `jal-reglamento-compras` | Reglamento de la Ley de Compras Gubernamentales, Enajenación y Contratación de Servicios del Estado de Jalisco y sus Municipios | pilar-02, pilar-09 | 47 | 0 | [jal-reglamento-compras.md](./markdown/jalisco/03-leyes-estatales-jalisco/jal-reglamento-compras.md) |
+| `jal-reglamento-obra-publica` | Reglamento de la Ley de Obra Pública del Estado de Jalisco y sus Municipios | pilar-02, pilar-09 | 52 | 0 | [jal-reglamento-obra-publica.md](./markdown/jalisco/03-leyes-estatales-jalisco/jal-reglamento-obra-publica.md) |
+| `jal-reglamento-presupuesto` | Reglamento de la Ley del Presupuesto, Contabilidad y Gasto Público | pilar-02, pilar-05, pilar-09 | 8 | 0 | [jal-reglamento-presupuesto.md](./markdown/jalisco/03-leyes-estatales-jalisco/jal-reglamento-presupuesto.md) |
 
 ### `sat/01-leyes-fiscales-y-portal` (4)
 

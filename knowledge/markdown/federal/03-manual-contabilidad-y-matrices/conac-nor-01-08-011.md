@@ -14,7 +14,7 @@ pages: 1
 # CONAC: h) Informe sobre Pasivos Contingentes
 
 - **Fuente oficial:** https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_08_011.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/federal/03-manual-contabilidad-y-matrices/conac-nor-01-08-011.pdf`
+- **Copia PDF local:** `pdfs/federal/03-manual-contabilidad-y-matrices/conac-nor-01-08-011.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

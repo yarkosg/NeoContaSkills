@@ -14,7 +14,7 @@ pages: 5
 # CONAC: e) Estado de Flujos de Efectivo
 
 - **Fuente oficial:** https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_08_007.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/federal/03-manual-contabilidad-y-matrices/conac-nor-01-08-007.pdf`
+- **Copia PDF local:** `pdfs/federal/03-manual-contabilidad-y-matrices/conac-nor-01-08-007.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

@@ -14,7 +14,7 @@ pages: 7
 # Info Jalisco — Normatividad Estatal y Transparencia
 
 - **Fuente oficial:** https://info.jalisco.gob.mx/
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/jalisco/02-portales-estatales-e-ipejal/info-jalisco.pdf`
+- **Copia PDF local:** `pdfs/jalisco/02-portales-estatales-e-ipejal/info-jalisco.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

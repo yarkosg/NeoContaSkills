@@ -14,7 +14,7 @@ pages: 2
 # CONAC: I. Objetivos y Consideraciones Generales
 
 - **Fuente oficial:** https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_08_012.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/federal/03-manual-contabilidad-y-matrices/conac-nor-01-08-012.pdf`
+- **Copia PDF local:** `pdfs/federal/03-manual-contabilidad-y-matrices/conac-nor-01-08-012.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

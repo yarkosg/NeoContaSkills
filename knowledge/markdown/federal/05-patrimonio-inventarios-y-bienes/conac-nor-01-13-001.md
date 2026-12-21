@@ -14,7 +14,7 @@ pages: 6
 # CONAC: b) Lineamientos para el Registro Auxiliar Sujeto a Inventario de Bienes Arqueológicos, Artísticos e Históricos Bajo Custodia de los Entes Públicos
 
 - **Fuente oficial:** https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_13_001.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/federal/05-patrimonio-inventarios-y-bienes/conac-nor-01-13-001.pdf`
+- **Copia PDF local:** `pdfs/federal/05-patrimonio-inventarios-y-bienes/conac-nor-01-13-001.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

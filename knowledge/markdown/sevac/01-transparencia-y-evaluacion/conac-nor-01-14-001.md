@@ -14,7 +14,7 @@ pages: 4
 # CONAC: a) Norma para armonizar la presentación de la información adicional a la iniciativa de la Ley de Ingresos
 
 - **Fuente oficial:** https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_14_001.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/sevac/01-transparencia-y-evaluacion/conac-nor-01-14-001.pdf`
+- **Copia PDF local:** `pdfs/sevac/01-transparencia-y-evaluacion/conac-nor-01-14-001.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

@@ -14,7 +14,7 @@ pages: 150
 # CONAC: Capítulo VI Guías Contabilizadoras
 
 - **Fuente oficial:** https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_06_001.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/federal/03-manual-contabilidad-y-matrices/conac-nor-01-06-001.pdf`
+- **Copia PDF local:** `pdfs/federal/03-manual-contabilidad-y-matrices/conac-nor-01-06-001.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

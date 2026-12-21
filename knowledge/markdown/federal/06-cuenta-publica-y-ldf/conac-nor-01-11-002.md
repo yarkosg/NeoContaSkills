@@ -14,7 +14,7 @@ pages: 8
 # CONAC: Acuerdo por el que se armoniza la estructura de las cuentas públicas
 
 - **Fuente oficial:** https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_11_002.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/federal/06-cuenta-publica-y-ldf/conac-nor-01-11-002.pdf`
+- **Copia PDF local:** `pdfs/federal/06-cuenta-publica-y-ldf/conac-nor-01-11-002.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

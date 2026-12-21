@@ -14,7 +14,7 @@ pages: 2
 # CONAC: e) Norma para establecer la estructura de información de la relación de las cuentas bancarias productivas específicas que se presentan en la cuenta pública, en las cuales se depositen los recursos federales transferidos
 
 - **Fuente oficial:** https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_14_010.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/sevac/01-transparencia-y-evaluacion/conac-nor-01-14-010.pdf`
+- **Copia PDF local:** `pdfs/sevac/01-transparencia-y-evaluacion/conac-nor-01-14-010.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

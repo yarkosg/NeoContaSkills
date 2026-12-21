@@ -14,7 +14,7 @@ pages: 1
 # Servicio de Administracion Tributaria (CFDI 4.0, 69-B, Nomina)
 
 - **Fuente oficial:** https://www.sat.gob.mx/
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/sat/01-leyes-fiscales-y-portal/sat-portal.pdf`
+- **Copia PDF local:** `pdfs/sat/01-leyes-fiscales-y-portal/sat-portal.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

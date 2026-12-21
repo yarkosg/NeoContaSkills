@@ -87,6 +87,13 @@ class _AnchorAndTextParser(HTMLParser):
                 self._a_text.append(clean)
 
 
+def display_path(path: Path) -> str:
+    """Ruta portable (relativa a knowledge/) para fichas Markdown; evita rutas absolutas de la maquina local."""
+    posix = path.as_posix()
+    idx = posix.rfind("knowledge/")
+    return posix[idx:] if idx >= 0 else path.name
+
+
 def utc_now_iso() -> str:
     return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
@@ -255,7 +262,7 @@ def process_pdf_to_md_and_images(
         f"- **Fuente oficial:** {source['url']}",
         f"- **Categoria:** `{source['scope']}/{cat}`",
         f"- **Pilares:** `{pillars_str}`",
-        f"- **Copia PDF local:** `{pdf_path.as_posix()}`",
+        f"- **Copia PDF local:** `{display_path(pdf_path)}`",
         "",
     ]
 
@@ -375,7 +382,7 @@ def process_binary_to_md(
         f"- **Fuente oficial:** {source['url']}",
         f"- **Categoria:** `{source['scope']}/{cat}`",
         f"- **Pilares:** `{pillars_str}`",
-        f"- **Archivo oficial local:** `{bin_path.as_posix()}`",
+        f"- **Archivo oficial local:** `{display_path(bin_path)}`",
         f"- **Formato:** `{bin_path.suffix.lower()}` ({size_bytes} bytes)",
         "",
         "<!-- page: 1 -->",

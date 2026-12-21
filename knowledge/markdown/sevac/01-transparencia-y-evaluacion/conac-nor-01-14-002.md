@@ -14,7 +14,7 @@ pages: 5
 # CONAC: b) Norma para armonizar la presentación de la información adicional del Proyecto del Presupuesto de Egresos
 
 - **Fuente oficial:** https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_14_002.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/sevac/01-transparencia-y-evaluacion/conac-nor-01-14-002.pdf`
+- **Copia PDF local:** `pdfs/sevac/01-transparencia-y-evaluacion/conac-nor-01-14-002.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

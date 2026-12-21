@@ -14,7 +14,7 @@ pages: 5
 # CONAC: e ) Norma para establecer la estructura de la información que las entidades federativas deberán presentar relativa a las aportaciones federales en materia de salud y los formatos de presentación
 
 - **Fuente oficial:** https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_14_013.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/sevac/01-transparencia-y-evaluacion/conac-nor-01-14-013.pdf`
+- **Copia PDF local:** `pdfs/sevac/01-transparencia-y-evaluacion/conac-nor-01-14-013.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

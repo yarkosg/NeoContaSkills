@@ -14,7 +14,7 @@ pages: 28
 # CONAC: Marco Metodológico Sobre la Forma y Términos en que Deberá Orientarse el Desarrollo del Análisis de los Componentes de las Finanzas Públicas con Relación a los Objetivos y Prioridades que, en la Materia, Establezca la Planeación del Desarrollo, para su Integración en la Cuenta Pública
 
 - **Fuente oficial:** https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_11_001.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/federal/07-portales-y-lineamientos/conac-nor-01-11-001.pdf`
+- **Copia PDF local:** `pdfs/federal/07-portales-y-lineamientos/conac-nor-01-11-001.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

@@ -14,7 +14,7 @@ pages: 9
 # CONAC: Formato de conciliación entre los ingresos presupuestarios y contables, así como entre los egresos presupuestarios y los gastos contables
 
 - **Fuente oficial:** https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_04_008.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/federal/03-manual-contabilidad-y-matrices/conac-nor-01-04-008.pdf`
+- **Copia PDF local:** `pdfs/federal/03-manual-contabilidad-y-matrices/conac-nor-01-04-008.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

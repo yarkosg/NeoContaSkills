@@ -14,7 +14,7 @@ pages: 24
 # Sistema Nacional de Coordinacion Fiscal (SNCF)
 
 - **Fuente oficial:** https://www.sncf.gob.mx/
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/federal/07-portales-y-lineamientos/sncf-portal.pdf`
+- **Copia PDF local:** `pdfs/federal/07-portales-y-lineamientos/sncf-portal.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

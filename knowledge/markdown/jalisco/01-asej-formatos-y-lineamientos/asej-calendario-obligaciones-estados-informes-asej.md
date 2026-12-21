@@ -14,7 +14,7 @@ pages: 1
 # ASEJ: Calendario de Obligaciones y Catálogo de Estados e Informes Financieros (F1-F23)
 
 - **Fuente oficial:** https://www.asej.gob.mx/capacitacion/sites/default/files/2023-08/Estados%20e%20informes%20con%20calendario.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/jalisco/01-asej-formatos-y-lineamientos/asej-calendario-obligaciones-estados-informes-asej.pdf`
+- **Copia PDF local:** `pdfs/jalisco/01-asej-formatos-y-lineamientos/asej-calendario-obligaciones-estados-informes-asej.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

@@ -14,7 +14,7 @@ pages: 38
 # CONAC: Clasificación Económica de los Ingresos, de los Gastos y del Financiamiento de los Entes Públicos
 
 - **Fuente oficial:** https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_12_001.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/federal/04-clasificadores-y-momentos/conac-nor-01-12-001.pdf`
+- **Copia PDF local:** `pdfs/federal/04-clasificadores-y-momentos/conac-nor-01-12-001.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

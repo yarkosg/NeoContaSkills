@@ -14,7 +14,7 @@ pages: 42
 # CONAC: Manual de Contabilidad Gubernamental del Sistema Simplificado General (SSG) para los Municipios con población de entre cinco mil a veinticinco mil habitantes
 
 - **Fuente oficial:** https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_10_002.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/federal/03-manual-contabilidad-y-matrices/conac-nor-01-10-002.pdf`
+- **Copia PDF local:** `pdfs/federal/03-manual-contabilidad-y-matrices/conac-nor-01-10-002.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

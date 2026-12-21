@@ -14,7 +14,7 @@ pages: 12
 # CONAC: b) Lineamientos dirigidos a asegurar que el Sistema de Contabilidad Gubernamental facilite el Registro y Control de los Inventarios de los Bienes Muebles e Inmuebles de los Entes Públicos
 
 - **Fuente oficial:** https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_13_004.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/federal/05-patrimonio-inventarios-y-bienes/conac-nor-01-13-004.pdf`
+- **Copia PDF local:** `pdfs/federal/05-patrimonio-inventarios-y-bienes/conac-nor-01-13-004.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

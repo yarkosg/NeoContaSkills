@@ -14,7 +14,7 @@ pages: 12
 # ASEJ: Presupuesto Municipal: Base de la gestión financiera
 
 - **Fuente oficial:** https://www.asej.gob.mx/capacitacion/sites/default/files/2024-12/Presupuesto.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/jalisco/01-asej-formatos-y-lineamientos/asej-presupuesto-municipal-base-gestion-financiera-asej.pdf`
+- **Copia PDF local:** `pdfs/jalisco/01-asej-formatos-y-lineamientos/asej-presupuesto-municipal-base-gestion-financiera-asej.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

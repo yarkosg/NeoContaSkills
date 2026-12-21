@@ -14,7 +14,7 @@ pages: 5
 # CONAC: g) Clasificador por Fuentes de Financiamiento
 
 - **Fuente oficial:** https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_02_007.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/federal/04-clasificadores-y-momentos/conac-nor-01-02-007.pdf`
+- **Copia PDF local:** `pdfs/federal/04-clasificadores-y-momentos/conac-nor-01-02-007.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

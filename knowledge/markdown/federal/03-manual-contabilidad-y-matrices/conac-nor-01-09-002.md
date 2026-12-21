@@ -14,7 +14,7 @@ pages: 10
 # CONAC: b) Estado Analítico del Ejercicio del Presupuesto de Egresos** incluye endeudamiento neto e intereses de la deuda
 
 - **Fuente oficial:** https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_09_002.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/federal/03-manual-contabilidad-y-matrices/conac-nor-01-09-002.pdf`
+- **Copia PDF local:** `pdfs/federal/03-manual-contabilidad-y-matrices/conac-nor-01-09-002.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

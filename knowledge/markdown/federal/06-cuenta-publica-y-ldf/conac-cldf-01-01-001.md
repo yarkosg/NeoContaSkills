@@ -14,7 +14,7 @@ pages: 34
 # CONAC: Criterios para la elaboración y presentación homogénea de la información financiera y de los formatos a que hace referencia la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios
 
 - **Fuente oficial:** https://www.conac.gob.mx/work/models/CONAC/normatividad/CLDF_01_01_001.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/federal/06-cuenta-publica-y-ldf/conac-cldf-01-01-001.pdf`
+- **Copia PDF local:** `pdfs/federal/06-cuenta-publica-y-ldf/conac-cldf-01-01-001.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

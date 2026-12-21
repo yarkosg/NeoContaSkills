@@ -14,7 +14,7 @@ pages: 11
 # CONAC: a) Lineamientos Mínimos relativos al Diseño e Integración del Registro en los Libros Diario, Mayor e Inventarios y Balances (Registro Electrónico)
 
 - **Fuente oficial:** https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_13_002.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/federal/04-clasificadores-y-momentos/conac-nor-01-13-002.pdf`
+- **Copia PDF local:** `pdfs/federal/04-clasificadores-y-momentos/conac-nor-01-13-002.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

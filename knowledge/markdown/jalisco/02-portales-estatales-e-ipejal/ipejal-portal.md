@@ -14,7 +14,7 @@ pages: 9
 # Instituto de Pensiones del Estado de Jalisco (IPEJAL)
 
 - **Fuente oficial:** https://pensiones.jalisco.gob.mx/
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/jalisco/02-portales-estatales-e-ipejal/ipejal-portal.pdf`
+- **Copia PDF local:** `pdfs/jalisco/02-portales-estatales-e-ipejal/ipejal-portal.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

@@ -14,7 +14,7 @@ pages: 14
 # Portal Principal del Consejo Nacional de Armonizacion Contable (CONAC)
 
 - **Fuente oficial:** https://www.conac.gob.mx/
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/federal/07-portales-y-lineamientos/conac-portal.pdf`
+- **Copia PDF local:** `pdfs/federal/07-portales-y-lineamientos/conac-portal.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

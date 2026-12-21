@@ -14,7 +14,7 @@ pages: 57
 # Ley General de Contabilidad Gubernamental
 
 - **Fuente oficial:** https://www.diputados.gob.mx/LeyesBiblio/pdf/LGCG.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/federal/01-leyes-federales/lgcg.pdf`
+- **Copia PDF local:** `pdfs/federal/01-leyes-federales/lgcg.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

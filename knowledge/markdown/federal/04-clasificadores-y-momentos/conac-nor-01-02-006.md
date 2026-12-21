@@ -14,7 +14,7 @@ pages: 60
 # CONAC: f) Clasificador por Objeto del Gasto
 
 - **Fuente oficial:** https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_02_006.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/federal/04-clasificadores-y-momentos/conac-nor-01-02-006.pdf`
+- **Copia PDF local:** `pdfs/federal/04-clasificadores-y-momentos/conac-nor-01-02-006.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

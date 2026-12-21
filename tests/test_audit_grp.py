@@ -93,6 +93,28 @@ class TestAuditGrp(unittest.TestCase):
         ctrl09_ok = [f for f in report_ok["findings"] if f["control"] == "CTRL-09"]
         self.assertEqual(ctrl09_ok, [])
 
+    def test_missing_params_abstain_without_invented_defaults(self) -> None:
+        """Sin parametro oficial anual, el motor se abstiene y no usa valores por defecto."""
+        params = dict(self.params)
+        for key in (
+            "cheque_caducidad_dias",
+            "deposito_sin_identificar_max_dias",
+            "fais_tope_indirectos_pct",
+            "fais_tope_desarrollo_institucional_pct",
+            "retencion_archivo_min_anios",
+            "viaticos_plazo_max_dias",
+        ):
+            params[key] = None
+        report = audit_grp.run_audit(self.bad_data, params=params)
+        info = [f for f in report["findings"] if f["severity"] == "INFORMATIVA"]
+        self.assertEqual(len(info), 6)
+        for f in info:
+            self.assertIn("[NO VERIFICADO EN FUENTE OFICIAL]", f["evidence"])
+        omitted = {"cheques en transito con", "depositos sin identificar con", "exceden tope", "excede tope", "plazo de retencion", "gasto por comprobar con"}
+        for f in report["findings"]:
+            if f["severity"] != "INFORMATIVA":
+                self.assertFalse(any(o in f["evidence"].lower() for o in omitted), f["evidence"])
+
     def test_manifest_resolution_via_neoconta_root_env(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp) / "neoconta"

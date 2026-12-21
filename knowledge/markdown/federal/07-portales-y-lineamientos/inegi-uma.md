@@ -14,7 +14,7 @@ pages: 1
 # INEGI — Unidad de Medida y Actualizacion (UMA)
 
 - **Fuente oficial:** https://www.inegi.org.mx/temas/uma/
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/federal/07-portales-y-lineamientos/inegi-uma.pdf`
+- **Copia PDF local:** `pdfs/federal/07-portales-y-lineamientos/inegi-uma.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

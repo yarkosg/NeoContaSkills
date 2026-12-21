@@ -1,0 +1,98 @@
+{
+  "ejercicio": 2026,
+  "ente_tipo": "general",
+  "fuente_oficial_verificada": {
+    "uma_diaria": {
+      "valor": 117.31,
+      "mensual": 3566.22,
+      "anual": 42794.64,
+      "fuente": "INEGI, publicada en el DOF el 09/01/2026 (vigente desde el 01/02/2026)",
+      "url": "https://www.inegi.org.mx/temas/uma/",
+      "consultado": "2026-12-20",
+      "url_dof": "https://dof.gob.mx/nota_detalle.php?codigo=5778072&fecha=09/01/2026",
+      "url_inegi_comunicado": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/uma/uma2026.pdf"
+    },
+    "fais_tope_indirectos_pct": {
+      "fuente": "DOF 24/02/2026, Acuerdo por el que se emiten los Lineamientos del FAIS (Secretaría de Bienestar)",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5780779&fecha=24/02/2026",
+      "numeral": "2.11 Gastos Indirectos: hasta 3% de los recursos del FAIS"
+    },
+    "fais_tope_desarrollo_institucional_pct": {
+      "fuente": "DOF 24/02/2026, Acuerdo por el que se emiten los Lineamientos del FAIS (Secretaría de Bienestar)",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5780779&fecha=24/02/2026",
+      "numeral": "2.12 PRODIM: hasta 2% del FAISMUN, opcional"
+    },
+    "ipejal_base_cotizacion_max_umas_mensuales": {
+      "fuente": "Ley del Instituto de Pensiones del Estado de Jalisco, art. 39 (texto del Congreso del Estado en el repo)",
+      "archivo": "knowledge/markdown/jalisco/03-leyes-estatales-jalisco/jal-ley-ipejal.md",
+      "nota": "Base maxima de cotizacion: 39 veces la UMA elevada al mes"
+    },
+    "tasas_ipejal": {
+      "fuente": "Ley IPEJAL art. 39, tabla de cuotas",
+      "archivo": "knowledge/markdown/jalisco/03-leyes-estatales-jalisco/jal-ley-ipejal.md",
+      "nota": "La tabla del texto vigente llega solo hasta 2017 (trabajador 11.5%; patronal 11.5% regular + 3.0% vivienda + 6.0% adicional; total 32.0%). El texto no indica la tasa de 2026, por eso permanece null hasta confirmarla con IPEJAL.",
+      "verificacion_2026": "Buscadores y portal de IPEJAL (pensiones.jalisco.gob.mx) no publican tabla posterior a 2017 en texto accesible; se mantiene null hasta contar con acuerdo del Consejo Directivo o dictamen oficial."
+    },
+    "cheque_plazos_legales": {
+      "fuente": "Ley General de Títulos y Operaciones de Crédito, arts. 181 y 192 (reforma DOF 26-03-2024)",
+      "presentacion": "15 dias naturales (mismo lugar), un mes (otro lugar del pais), tres meses (extranjero pagadero en Mexico)",
+      "prescripcion_acciones": "seis meses (art. 192)",
+      "nota": "Son plazos legales de presentacion y prescripcion. El plazo interno de cancelacion contable (cheque_caducidad_dias) lo fijan las politicas de cada ente y permanece null."
+    },
+    "compras_jalisco_umbrales": {
+      "montos": {
+        "fuente": "Presupuesto de Egresos del Estado de Jalisco para el ejercicio fiscal 2026, art. 44 (Decreto 30122/LXIV/25, Periodico Oficial 23/12/2025, num. 28, secc. XLIV)",
+        "tabla": "De $0 a $75,000.00 fondo revolvente; de $75,000.01 a $7,500,000.00 licitacion sin concurrencia del Comite; de $7,500,001.00 en adelante licitacion con concurrencia del Comite (verificado sobre la imagen de la pagina 22 del Periodico Oficial)",
+        "nota": "Obra publica y servicios relacionados se rigen por los montos de la Ley de Obra Publica."
+      },
+      "adjudicacion_directa_pct": {
+        "fuente": "Ley de Compras Gubernamentales, Enajenaciones y Contratacion de Servicios del Estado de Jalisco y sus Municipios, art. 47 num. 3 y 4",
+        "regla": "La suma de las adjudicaciones directas no puede exceder 15% del monto de los capitulos 2000, 3000 y 5000 del Presupuesto de Egresos"
+      },
+      "garantia": {
+        "fuente": "Misma ley, art. 84 num. 5",
+        "regla": "Contratos superiores a 4,000 veces la UMA diaria exigen garantia; con la UMA 2026 ($117.31) equivalen a $469,240.00 (calculo propio)"
+      }
+    },
+    "viaticos_plazo_comprobacion_dias_habiles": {
+      "fuente": "Manual para la Comprobacion del Gasto de los Viaticos y sus Anexos a cargo de las Dependencias de la Administracion Publica del Estado de Jalisco, Acuerdo PF/AS/059/2019 (Periodico Oficial 13/06/2019), numeral 50",
+      "regla": "Comprobar o reintegrar en un maximo de tres dias habiles posteriores al termino de cada comision",
+      "ambito": "Dependencias de la Administracion Publica Centralizada del Estado; municipios y OPD aplican su propio manual (otros manuales estatales citan 5 dias habiles, p. ej. entes con manual propio)",
+      "nota": "Texto leido por OCR de la copia oficial; confirmar la cifra contra el PDF antes de uso externo."
+    },
+    "retencion_archivo": {
+      "cff": "Codigo Fiscal de la Federacion, art. 30: contabilidad y documentacion se conservan cinco anos contados desde la fecha de presentacion de la declaracion o desde que debieron presentarse (aplica a obligaciones fiscales).",
+      "lgcg": "LGCG, art. 43: los entes publicos conservan documentos comprobatorios, justificativos y libros principales conforme a los lineamientos que emita el CONAC; no fija un numero de anos en la ley.",
+      "ley_archivos_jalisco": "Ley de Archivos del Estado de Jalisco: los plazos de conservacion los fija el catalogo de disposicion documental de cada sujeto obligado (maximo 25 anos de uso/consulta); los expedientes de baja documental y transferencia secundaria se conservan minimo 10 anos (art. 65).",
+      "nota": "Por eso retencion_archivo_min_anios queda en null: no existe un minimo unico para todos los entes; el engine debe abstenerse y remitir al catalogo de disposicion documental del ente."
+    },
+    "mici": {
+      "fuente": "https://www.asf.gob.mx/uploads/176_Marco_Integrado_de_Control/Marco_Integrado_de_Cont_Int.pdf",
+      "nota": "MICI acordado en el seno del SNF; incorporado al catalogo como asf-mici (51 paginas). Es modelo general que cada ente adopta o adapta; no es norma de cumplimiento obligatorio por si mismo salvo que el ente o su ordenamiento local lo adopte."
+    }
+  },
+  "uma_diaria": 117.31,
+  "compras_jalisco_umbrales": {
+    "ambito": "Poder Ejecutivo del Estado y entes que aplican el decreto estatal; los municipios y las entidades (OPD, empresas, fideicomisos) pueden fijar montos propios o mas bajos segun su presupuesto y su Comite (art. 15 del Reglamento de la Ley de Compras)",
+    "fondo_revolvente_max": 75000.0,
+    "licitacion_sin_concurrencia_comite_max": 7500000.0,
+    "licitacion_con_concurrencia_comite_desde": 7500000.01,
+    "adjudicacion_directa_max_pct_presupuesto_adquisiciones": 0.15,
+    "garantia_cumplimiento_obligatoria_desde_umas": 4000
+  },
+  "viaticos_plazo_max_dias": null,
+  "cheque_caducidad_dias": null,
+  "deposito_sin_identificar_max_dias": null,
+  "fais_tope_indirectos_pct": "0.03",
+  "fais_tope_desarrollo_institucional_pct": "0.02",
+  "retencion_archivo_min_anios": null,
+  "tasas_ipejal": {
+    "fuente_tabulador": null,
+    "cuota_trabajador_pct": null,
+    "aportacion_patronal_pct": null
+  },
+  "lista_69b_rfcs": [],
+  "_nota": "Solo contiene valores leidos de fuente oficial. Siguen en null: viaticos_plazo_max_dias (en dias naturales, depende de cada ente), cheque_caducidad_dias, deposito_sin_identificar_max_dias, tasas IPEJAL 2026, retencion_archivo_min_anios.",
+  "ipejal_base_cotizacion_max_umas_mensuales": 39,
+  "viaticos_plazo_comprobacion_dias_habiles": 3
+}

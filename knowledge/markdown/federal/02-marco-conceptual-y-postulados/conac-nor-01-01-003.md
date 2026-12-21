@@ -14,7 +14,7 @@ pages: 5
 # CONAC: Reglas de Operación de los Consejos de Armonización Contable de las Entidades Federativas
 
 - **Fuente oficial:** https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_01_003.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/federal/02-marco-conceptual-y-postulados/conac-nor-01-01-003.pdf`
+- **Copia PDF local:** `pdfs/federal/02-marco-conceptual-y-postulados/conac-nor-01-01-003.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

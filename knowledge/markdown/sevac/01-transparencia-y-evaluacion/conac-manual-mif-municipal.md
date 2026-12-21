@@ -14,7 +14,7 @@ pages: 27
 # CONAC: Instructivo para el Uso del Módulo de Información Financiera Municipal (SEvAC)
 
 - **Fuente oficial:** https://www.conac.gob.mx/work/models/CONAC/SEvAC/micrositio/alcance/Manual_MIF_Municipal.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/sevac/01-transparencia-y-evaluacion/conac-manual-mif-municipal.pdf`
+- **Copia PDF local:** `pdfs/sevac/01-transparencia-y-evaluacion/conac-manual-mif-municipal.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

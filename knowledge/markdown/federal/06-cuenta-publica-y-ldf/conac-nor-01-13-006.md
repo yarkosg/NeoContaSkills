@@ -14,7 +14,7 @@ pages: 2
 # CONAC: Norma para establecer la estructura del formato de la relación de bienes que componen el patrimonio del ente público
 
 - **Fuente oficial:** https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_13_006.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/federal/06-cuenta-publica-y-ldf/conac-nor-01-13-006.pdf`
+- **Copia PDF local:** `pdfs/federal/06-cuenta-publica-y-ldf/conac-nor-01-13-006.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

@@ -14,7 +14,7 @@ pages: 34
 # Ley de Disciplina Financiera de las Entidades Federativas y los Municipios
 
 - **Fuente oficial:** https://www.diputados.gob.mx/LeyesBiblio/pdf/LDFEFM.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/federal/01-leyes-federales/ldfefm.pdf`
+- **Copia PDF local:** `pdfs/federal/01-leyes-federales/ldfefm.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

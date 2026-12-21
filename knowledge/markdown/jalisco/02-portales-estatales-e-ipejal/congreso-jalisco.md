@@ -14,7 +14,7 @@ pages: 1
 # Congreso del Estado de Jalisco — Leyes Vigentes Estatales y Municipales
 
 - **Fuente oficial:** https://congresoweb.congresojal.gob.mx/
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/jalisco/02-portales-estatales-e-ipejal/congreso-jalisco.pdf`
+- **Copia PDF local:** `pdfs/jalisco/02-portales-estatales-e-ipejal/congreso-jalisco.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

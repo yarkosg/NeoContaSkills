@@ -14,7 +14,7 @@ pages: 7
 # Diario Oficial de la Federacion (DOF)
 
 - **Fuente oficial:** https://dof.gob.mx/
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/federal/07-portales-y-lineamientos/dof-portal.pdf`
+- **Copia PDF local:** `pdfs/federal/07-portales-y-lineamientos/dof-portal.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

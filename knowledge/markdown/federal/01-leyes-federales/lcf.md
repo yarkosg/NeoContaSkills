@@ -14,7 +14,7 @@ pages: 98
 # Ley de Coordinacion Fiscal
 
 - **Fuente oficial:** https://www.diputados.gob.mx/LeyesBiblio/pdf/LCF.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/federal/01-leyes-federales/lcf.pdf`
+- **Copia PDF local:** `pdfs/federal/01-leyes-federales/lcf.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

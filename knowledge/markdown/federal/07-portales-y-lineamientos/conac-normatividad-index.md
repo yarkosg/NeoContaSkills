@@ -14,7 +14,7 @@ pages: 16
 # CONAC — Indice Web de Normatividad Vigente
 
 - **Fuente oficial:** https://www.conac.gob.mx/es/CONAC/Normatividad_Vigente
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/federal/07-portales-y-lineamientos/conac-normatividad-index.pdf`
+- **Copia PDF local:** `pdfs/federal/07-portales-y-lineamientos/conac-normatividad-index.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

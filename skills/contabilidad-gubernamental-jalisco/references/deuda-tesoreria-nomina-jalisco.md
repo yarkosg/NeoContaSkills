@@ -19,7 +19,7 @@
 ### 2.1 Conciliación Contable-Bancaria Mensual
 - Debe elaborarse mensualmente por cada cuenta bancaria y firmarse por Tesorero/Contador:
   `Saldo Contable + Cheques en Tránsito - Depósitos No Identificados - Comisiones Bancarias No Registradas + Rendimientos No Registrados = Saldo Estado de Cuenta`.
-- **Cheques en tránsito / caducos:** Investigar antigüedad > plazo de caducidad bancaria (generalmente 180 días); si no fueron cobrados o prescribieron, cancelar contablemente conforme a póliza documentada y reintegrar el recurso a disponibilidad o pasivo según corresponda.
+- **Cheques en tránsito / caducos:** Investigar antigüedad > plazo de caducidad bancaria (el plazo es parámetro anual `cheque_caducidad_dias` en `knowledge/datasets/params/`; sin fuente oficial cargada, `[NO VERIFICADO EN FUENTE OFICIAL]`); si no fueron cobrados o prescribieron, cancelar contablemente conforme a póliza documentada y reintegrar el recurso a disponibilidad o pasivo según corresponda.
 - **Depósitos no identificados:** Mantener subcuenta de control transitorio y depurar en <= 30 días mediante aclaración bancaria; prohibido dejarlos acumulados hasta el cierre anual.
 - **Comisiones y rendimientos:** Contabilizar en el mes en que ocurren; en cuentas Ramo 33, los rendimientos siguen estrictamente el destino o reintegro del fondo.
 

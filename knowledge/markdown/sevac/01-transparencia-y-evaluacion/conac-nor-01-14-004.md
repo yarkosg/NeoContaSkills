@@ -14,7 +14,7 @@ pages: 4
 # CONAC: d) Norma para establecer la estructura del Calendario de Ingresos base mensual
 
 - **Fuente oficial:** https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_14_004.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/sevac/01-transparencia-y-evaluacion/conac-nor-01-14-004.pdf`
+- **Copia PDF local:** `pdfs/sevac/01-transparencia-y-evaluacion/conac-nor-01-14-004.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

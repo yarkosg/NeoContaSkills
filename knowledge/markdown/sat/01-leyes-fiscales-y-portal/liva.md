@@ -14,7 +14,7 @@ pages: 128
 # Ley del Impuesto al Valor Agregado
 
 - **Fuente oficial:** https://www.diputados.gob.mx/LeyesBiblio/pdf/LIVA.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/sat/01-leyes-fiscales-y-portal/liva.pdf`
+- **Copia PDF local:** `pdfs/sat/01-leyes-fiscales-y-portal/liva.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

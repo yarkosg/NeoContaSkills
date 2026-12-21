@@ -14,7 +14,7 @@ pages: 3
 # CONAC: a) Norma para establecer la estructura de información de montos pagados por ayudas y subsidios
 
 - **Fuente oficial:** https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_14_006.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/sevac/01-transparencia-y-evaluacion/conac-nor-01-14-006.pdf`
+- **Copia PDF local:** `pdfs/sevac/01-transparencia-y-evaluacion/conac-nor-01-14-006.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

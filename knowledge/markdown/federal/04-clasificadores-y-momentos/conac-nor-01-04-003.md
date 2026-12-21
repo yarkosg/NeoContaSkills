@@ -14,7 +14,7 @@ pages: 8
 # CONAC: b) Normas y Metodología para la Determinación de los Momentos Contables de los Egresos
 
 - **Fuente oficial:** https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_04_003.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/federal/04-clasificadores-y-momentos/conac-nor-01-04-003.pdf`
+- **Copia PDF local:** `pdfs/federal/04-clasificadores-y-momentos/conac-nor-01-04-003.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

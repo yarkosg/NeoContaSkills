@@ -14,7 +14,7 @@ pages: 22
 # CONAC: c) Clasificación Funcional del Gasto
 
 - **Fuente oficial:** https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_02_003.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/federal/04-clasificadores-y-momentos/conac-nor-01-02-003.pdf`
+- **Copia PDF local:** `pdfs/federal/04-clasificadores-y-momentos/conac-nor-01-02-003.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

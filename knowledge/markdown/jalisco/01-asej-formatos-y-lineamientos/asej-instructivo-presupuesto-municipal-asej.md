@@ -14,7 +14,7 @@ pages: 25
 # ASEJ: Instructivo para el llenado de formatos del presupuesto municipal
 
 - **Fuente oficial:** https://www.asej.gob.mx/capacitacion/sites/default/files/2024-12/Instructivo%20presupuesto%20municipal.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/jalisco/01-asej-formatos-y-lineamientos/asej-instructivo-presupuesto-municipal-asej.pdf`
+- **Copia PDF local:** `pdfs/jalisco/01-asej-formatos-y-lineamientos/asej-instructivo-presupuesto-municipal-asej.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

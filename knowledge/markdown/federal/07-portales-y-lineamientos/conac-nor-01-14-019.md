@@ -14,7 +14,7 @@ pages: 3
 # CONAC: e) Lineamientos para el registro presupuestario y contable de los Recursos del Fondo de Aportaciones para la Nómina Educativa y Gasto Operativo
 
 - **Fuente oficial:** https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_14_019.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/federal/07-portales-y-lineamientos/conac-nor-01-14-019.pdf`
+- **Copia PDF local:** `pdfs/federal/07-portales-y-lineamientos/conac-nor-01-14-019.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

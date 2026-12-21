@@ -14,7 +14,7 @@ pages: 10
 # CONAC: d) Norma para establecer la estructura de la información que las entidades federativas deberán presentar respecto al Fondo de Aportaciones para la Educación Tecnológica y de Adultos, y los formatos de presentación
 
 - **Fuente oficial:** https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_14_017.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/sevac/01-transparencia-y-evaluacion/conac-nor-01-14-017.pdf`
+- **Copia PDF local:** `pdfs/sevac/01-transparencia-y-evaluacion/conac-nor-01-14-017.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

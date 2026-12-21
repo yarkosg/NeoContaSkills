@@ -14,7 +14,7 @@ pages: 2
 # CONAC: c) Norma para establecer la estructura de información del formato de programas con recursos federales por orden de gobierno
 
 - **Fuente oficial:** https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_14_009.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/sevac/01-transparencia-y-evaluacion/conac-nor-01-14-009.pdf`
+- **Copia PDF local:** `pdfs/sevac/01-transparencia-y-evaluacion/conac-nor-01-14-009.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

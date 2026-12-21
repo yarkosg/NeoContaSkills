@@ -14,7 +14,7 @@ pages: 11
 # ASEJ: Lineamientos para los Procesos de Entrega-Recepción ASEJ
 
 - **Fuente oficial:** https://www.asej.gob.mx/nivo-slider/demo/images/LINEAMIENTOS_ER_ASEJ.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/jalisco/01-asej-formatos-y-lineamientos/asej-lineamientos-entrega-recepcion-asej.pdf`
+- **Copia PDF local:** `pdfs/jalisco/01-asej-formatos-y-lineamientos/asej-lineamientos-entrega-recepcion-asej.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

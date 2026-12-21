@@ -14,7 +14,7 @@ pages: 20
 # CONAC: c) Lineamientos para la Elaboración del Catálogo de Bienes Inmuebles que Permita la Interrelación Automática con el Clasificador por Objeto del Gasto y la Lista de Cuentas
 
 - **Fuente oficial:** https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_13_005.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/federal/05-patrimonio-inventarios-y-bienes/conac-nor-01-13-005.pdf`
+- **Copia PDF local:** `pdfs/federal/05-patrimonio-inventarios-y-bienes/conac-nor-01-13-005.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

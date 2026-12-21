@@ -92,6 +92,33 @@ def _resolve_sources_for_control(
     return resolved
 
 
+NO_VERIFICADO = "[NO VERIFICADO EN FUENTE OFICIAL]"
+
+
+def require_param(
+    params: dict[str, Any],
+    key: str,
+    control: str,
+    findings: list[dict[str, Any]],
+    descripcion: str,
+) -> Any | None:
+    """Devuelve el parametro anual o None; si falta, registra abstencion (sin valores por defecto inventados)."""
+    value = params.get(key)
+    if value is None or (isinstance(value, str) and not value.strip()):
+        findings.append(
+            {
+                "control": control,
+                "severity": "INFORMATIVA",
+                "target": f"Parametro {key}",
+                "amount": "0.00",
+                "evidence": f"{NO_VERIFICADO}: falta '{key}' ({descripcion}) en knowledge/datasets/params/; el control parcial no se ejecuta.",
+                "law_ref": "Cargar el valor desde la fuente oficial del ejercicio",
+            }
+        )
+        return None
+    return value
+
+
 def to_dec(value: Any, default: str = "0.00") -> Decimal:
     """Convierte valores numericos o string a Decimal exacto."""
     if value is None or value == "":
@@ -407,8 +434,10 @@ def check_ctrl_05_consistencia_eeff(data: dict[str, Any], findings: list[dict[st
 
 def check_ctrl_06_conciliacion_cajas(data: dict[str, Any], params: dict[str, Any], findings: list[dict[str, Any]]) -> None:
     """CTRL-06: Conciliacion bancaria y control de fondos revolventes."""
-    max_cheque_dias = int(params.get("cheque_caducidad_dias") or 180)
-    max_dep_dias = int(params.get("deposito_sin_identificar_max_dias") or 30)
+    _chq = require_param(params, "cheque_caducidad_dias", "CTRL-06", findings, "dias de caducidad de cheques")
+    _dep = require_param(params, "deposito_sin_identificar_max_dias", "CTRL-06", findings, "plazo maximo para depositos sin identificar")
+    max_cheque_dias = int(_chq) if _chq is not None else None
+    max_dep_dias = int(_dep) if _dep is not None else None
 
     for c in data.get("conciliaciones_bancarias", []):
         num = c.get("cuenta", "SIN-CUENTA")
@@ -430,7 +459,7 @@ def check_ctrl_06_conciliacion_cajas(data: dict[str, Any], params: dict[str, Any
                 "Control Interno Tesoreria; ASEJ",
             )
         ant_chq = int(c.get("cheque_mas_antiguo_dias") or 0)
-        if chq_tr > ZERO and ant_chq > max_cheque_dias:
+        if max_cheque_dias is not None and chq_tr > ZERO and ant_chq > max_cheque_dias:
             add_finding(
                 findings,
                 "CTRL-06",
@@ -441,7 +470,7 @@ def check_ctrl_06_conciliacion_cajas(data: dict[str, Any], params: dict[str, Any
                 "Control Interno Tesoreria",
             )
         ant_dep = int(c.get("deposito_mas_antiguo_dias") or 0)
-        if dep_ni > ZERO and ant_dep > max_dep_dias:
+        if max_dep_dias is not None and dep_ni > ZERO and ant_dep > max_dep_dias:
             add_finding(
                 findings,
                 "CTRL-06",
@@ -590,8 +619,10 @@ def check_ctrl_09_periodos_catalogos(data: dict[str, Any], findings: list[dict[s
 
 def check_ctrl_10_fondos_convenios(data: dict[str, Any], params: dict[str, Any], findings: list[dict[str, Any]]) -> None:
     """CTRL-10: Topes FAIS (3%/2%), destino FORTAMUN Art. 37 LCF y plazos de convenios."""
-    tope_ind = Decimal(str(params.get("fais_tope_indirectos_pct") or "0.03"))
-    tope_di = Decimal(str(params.get("fais_tope_desarrollo_institucional_pct") or "0.02"))
+    _ti = require_param(params, "fais_tope_indirectos_pct", "CTRL-10", findings, "tope de gastos indirectos FAIS")
+    _td = require_param(params, "fais_tope_desarrollo_institucional_pct", "CTRL-10", findings, "tope de desarrollo institucional FAIS")
+    tope_ind = Decimal(str(_ti)) if _ti is not None else None
+    tope_di = Decimal(str(_td)) if _td is not None else None
 
     for f in data.get("fondos_especiales", []):
         tipo = str(f.get("fondo", "")).upper()
@@ -599,7 +630,7 @@ def check_ctrl_10_fondos_convenios(data: dict[str, Any], params: dict[str, Any],
         if tipo in {"FAIS", "FISMDF", "FISE"} and monto > ZERO:
             ind = to_dec(f.get("gastos_indirectos"))
             di = to_dec(f.get("desarrollo_institucional"))
-            if (ind / monto) > tope_ind:
+            if tope_ind is not None and (ind / monto) > tope_ind:
                 add_finding(
                     findings,
                     "CTRL-10",
@@ -609,7 +640,7 @@ def check_ctrl_10_fondos_convenios(data: dict[str, Any], params: dict[str, Any],
                     f"Indirectos ({ind:.2f}) exceden tope {(tope_ind * 100):.2f}% de {monto:.2f}.",
                     "Lineamientos FAIS (Bienestar); LCF",
                 )
-            if (di / monto) > tope_di:
+            if tope_di is not None and (di / monto) > tope_di:
                 add_finding(
                     findings,
                     "CTRL-10",
@@ -663,7 +694,8 @@ def check_ctrl_11_almacen_resguardo_multiejercicio(
     data: dict[str, Any], params: dict[str, Any], findings: list[dict[str, Any]]
 ) -> None:
     """CTRL-11: Almacen 1.1.5, conservacion Art. 42-43 LGCG (>=5 anos) y aislamiento multi-ejercicio."""
-    min_ret = int(params.get("retencion_archivo_min_anios") or 5)
+    _ret = require_param(params, "retencion_archivo_min_anios", "CTRL-11", findings, "anios minimos de conservacion documental")
+    min_ret = int(_ret) if _ret is not None else None
     ejercicio_libro = int(data.get("ejercicio", 0))
 
     for item in data.get("almacen", []):
@@ -689,7 +721,7 @@ def check_ctrl_11_almacen_resguardo_multiejercicio(
         if not bool(doc.get("tiene_soporte_xml_pdf", True)):
             add_finding(findings, "CTRL-11", "ALTA", f"Resguardo {did}", ZERO, "Falta soporte digital XML/PDF.", "LGCG Art. 42 y 43")
         anios = int(doc.get("anios_retencion") or 0)
-        if anios < min_ret:
+        if min_ret is not None and anios < min_ret:
             add_finding(
                 findings,
                 "CTRL-11",
@@ -731,7 +763,8 @@ def check_ctrl_12_atipicos_sat_saneamiento(
     data: dict[str, Any], params: dict[str, Any], rfcs_69b: set[str], findings: list[dict[str, Any]]
 ) -> None:
     """CTRL-12: CFDI cancelado/69-B, anticipos, viaticos, ayudas sociales y cuentas puente heredadas."""
-    plazo_viat = int(params.get("viaticos_plazo_max_dias") or 15)
+    _viat = require_param(params, "viaticos_plazo_max_dias", "CTRL-12", findings, "plazo maximo de comprobacion de viaticos")
+    plazo_viat = int(_viat) if _viat is not None else None
 
     for op in data.get("operaciones_fiscales", []):
         oid = op.get("referencia", "CFDI")
@@ -773,7 +806,7 @@ def check_ctrl_12_atipicos_sat_saneamiento(
                 f"Ex-servidor publico mantiene saldo por comprobar ({saldo:.2f}).",
                 "Entrega-Recepcion Jalisco; LGRA",
             )
-        elif saldo > ZERO and dias > plazo_viat:
+        elif plazo_viat is not None and saldo > ZERO and dias > plazo_viat:
             add_finding(
                 findings,
                 "CTRL-12",
@@ -841,7 +874,7 @@ def run_audit(
     check_ctrl_11_almacen_resguardo_multiejercicio(data, cfg, findings)
     check_ctrl_12_atipicos_sat_saneamiento(data, cfg, rfcs_69b, findings)
 
-    counts = {"CRITICA": 0, "ALTA": 0, "MEDIA": 0}
+    counts = {"CRITICA": 0, "ALTA": 0, "MEDIA": 0, "INFORMATIVA": 0}
     verified_by_id: dict[str, dict[str, Any]] = {}
     external_notes: list[dict[str, str]] = []
     seen_notes: set[str] = set()
@@ -881,7 +914,8 @@ def render_markdown(report: dict[str, Any]) -> str:
         f"- **Total hallazgos:** {report['total_findings']} "
         f"(CRITICA={report['severity_counts']['CRITICA']}, "
         f"ALTA={report['severity_counts']['ALTA']}, "
-        f"MEDIA={report['severity_counts']['MEDIA']})",
+        f"MEDIA={report['severity_counts']['MEDIA']}, "
+        f"INFORMATIVA={report['severity_counts']['INFORMATIVA']})",
         "",
     ]
     if not report["findings"]:

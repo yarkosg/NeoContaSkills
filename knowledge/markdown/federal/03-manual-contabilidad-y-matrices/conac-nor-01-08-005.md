@@ -14,7 +14,7 @@ pages: 3
 # CONAC: g) Estado Analítico de la Deuda y Otros Pasivos
 
 - **Fuente oficial:** https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_08_005.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/federal/03-manual-contabilidad-y-matrices/conac-nor-01-08-005.pdf`
+- **Copia PDF local:** `pdfs/federal/03-manual-contabilidad-y-matrices/conac-nor-01-08-005.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

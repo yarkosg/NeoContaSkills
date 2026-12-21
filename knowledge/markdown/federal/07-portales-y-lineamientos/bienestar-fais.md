@@ -14,7 +14,7 @@ pages: 3
 # Secretaria de Bienestar — Lineamientos FAIS (FISE / FISMDF)
 
 - **Fuente oficial:** https://www.gob.mx/bienestar
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/federal/07-portales-y-lineamientos/bienestar-fais.pdf`
+- **Copia PDF local:** `pdfs/federal/07-portales-y-lineamientos/bienestar-fais.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

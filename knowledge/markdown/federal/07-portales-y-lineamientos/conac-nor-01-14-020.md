@@ -14,7 +14,7 @@ pages: 5
 # CONAC: f) Lineamientos para el registro de los Recursos del Fondo de Aportaciones Múltiples para las operaciones derivadas del Programa de Mejoramiento de la Infraestructura Física Educativa (Programa Escuelas al CIEN).
 
 - **Fuente oficial:** https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_14_020.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/federal/07-portales-y-lineamientos/conac-nor-01-14-020.pdf`
+- **Copia PDF local:** `pdfs/federal/07-portales-y-lineamientos/conac-nor-01-14-020.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

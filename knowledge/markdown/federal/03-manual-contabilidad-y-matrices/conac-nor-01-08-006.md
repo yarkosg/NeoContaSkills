@@ -14,7 +14,7 @@ pages: 4
 # CONAC: d) Estado de Cambios en la Situación Financiera
 
 - **Fuente oficial:** https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_08_006.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/federal/03-manual-contabilidad-y-matrices/conac-nor-01-08-006.pdf`
+- **Copia PDF local:** `pdfs/federal/03-manual-contabilidad-y-matrices/conac-nor-01-08-006.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

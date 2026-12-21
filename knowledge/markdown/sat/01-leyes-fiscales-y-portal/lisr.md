@@ -14,7 +14,7 @@ pages: 343
 # Ley del Impuesto Sobre la Renta
 
 - **Fuente oficial:** https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/sat/01-leyes-fiscales-y-portal/lisr.pdf`
+- **Copia PDF local:** `pdfs/sat/01-leyes-fiscales-y-portal/lisr.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

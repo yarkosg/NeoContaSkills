@@ -14,7 +14,7 @@ pages: 9
 # CONAC: d) Lineamientos que deberán observar los entes públicos para registrar en las cuentas de activo los fideicomisos sin estructura orgánica y contratos análogos, incluyendo mandatos
 
 - **Fuente oficial:** https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_04_004.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/federal/05-patrimonio-inventarios-y-bienes/conac-nor-01-04-004.pdf`
+- **Copia PDF local:** `pdfs/federal/05-patrimonio-inventarios-y-bienes/conac-nor-01-04-004.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

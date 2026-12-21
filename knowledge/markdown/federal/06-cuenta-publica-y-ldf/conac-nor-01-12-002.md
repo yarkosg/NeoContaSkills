@@ -14,7 +14,7 @@ pages: 3
 # CONAC: Disposiciones Generales para el Archivo Contable Gubernamental
 
 - **Fuente oficial:** https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_12_002.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/federal/06-cuenta-publica-y-ldf/conac-nor-01-12-002.pdf`
+- **Copia PDF local:** `pdfs/federal/06-cuenta-publica-y-ldf/conac-nor-01-12-002.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

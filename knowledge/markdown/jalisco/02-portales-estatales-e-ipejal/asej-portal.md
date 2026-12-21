@@ -14,7 +14,7 @@ pages: 1
 # Auditoria Superior del Estado de Jalisco (ASEJ)
 
 - **Fuente oficial:** https://www.asej.gob.mx/
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/jalisco/02-portales-estatales-e-ipejal/asej-portal.pdf`
+- **Copia PDF local:** `pdfs/jalisco/02-portales-estatales-e-ipejal/asej-portal.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

@@ -54,6 +54,6 @@ Obra pública (por contrato vs administración directa y traspaso de `1.2.3.5/6`
 
 ## 5. Vigencia Verificada en Banco Local (`knowledge/`)
 
-- **LGCG:** última reforma DOF `14/05/2026` (`lgcg` / `conac-nor-01-17-001`).
+- **LGCG:** última reforma DOF `14/05/2026` (`lgcg`).
 - **LDFEFM:** última reforma DOF `10/05/2022` (`ldfefm`) y Criterios LDF `CLDF_01_01_001.pdf` (DOF `10/12/2025`).
 - **CONAC (`conac.gob.mx/es/CONAC/Normatividad_Vigente`):** catálogo completo de **79 documentos oficiales** (`77 NOR_*.pdf` + `CLDF_01_01_001.pdf` + `Manual_MIF_Municipal.pdf`), incluyendo reformas publicadas el **`08/12/2026`** en `NOR_01_18_001.pdf` (Manual CG), `NOR_01_01_006.pdf` (Antecedentes), `NOR_01_01_004.pdf` (Cap. I) y `NOR_01_07_001.pdf` (Matrices de Conversión). Cada PDF cuenta con transcripción 1:1 en `knowledge/markdown/`.

@@ -2064,6 +2064,630 @@
         "pilar-07",
         "pilar-09"
       ]
+    },
+    {
+      "id": "cpeum",
+      "title": "Constitucion Politica de los Estados Unidos Mexicanos (arts. 6, 73, 74, 79, 115, 116, 134)",
+      "scope": "federal",
+      "authority": "Camara de Diputados / Congreso de la Union",
+      "fetch_mode": "pdf",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf",
+      "seed_filename": "CPEUM_Vigente.pdf",
+      "topics": [
+        "constitucion",
+        "fiscalizacion",
+        "municipio",
+        "recursos-publicos-134"
+      ],
+      "enabled": true,
+      "category": "01-leyes-federales",
+      "pillars": [
+        "pilar-01",
+        "pilar-02",
+        "pilar-15"
+      ]
+    },
+    {
+      "id": "lfrcf",
+      "title": "Ley de Fiscalizacion y Rendicion de Cuentas de la Federacion (ASF)",
+      "scope": "federal",
+      "authority": "Camara de Diputados / Congreso de la Union",
+      "fetch_mode": "pdf",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFRCF.pdf",
+      "seed_filename": "LFRCF_Vigente.pdf",
+      "topics": [
+        "asf",
+        "fiscalizacion-superior",
+        "cuenta-publica"
+      ],
+      "enabled": true,
+      "category": "01-leyes-federales",
+      "pillars": [
+        "pilar-01",
+        "pilar-02",
+        "pilar-15"
+      ]
+    },
+    {
+      "id": "lfprh",
+      "title": "Ley Federal de Presupuesto y Responsabilidad Hacendaria",
+      "scope": "federal",
+      "authority": "Camara de Diputados / Congreso de la Union",
+      "fetch_mode": "pdf",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPRH.pdf",
+      "seed_filename": "LFPRH_Vigente.pdf",
+      "topics": [
+        "presupuesto",
+        "sed",
+        "reintegros"
+      ],
+      "enabled": true,
+      "category": "01-leyes-federales",
+      "pillars": [
+        "pilar-01",
+        "pilar-11",
+        "pilar-12"
+      ]
+    },
+    {
+      "id": "lgtaip",
+      "title": "Ley General de Transparencia y Acceso a la Informacion Publica",
+      "scope": "federal",
+      "authority": "Camara de Diputados / Congreso de la Union",
+      "fetch_mode": "pdf",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGTAIP.pdf",
+      "seed_filename": "LGTAIP_Vigente.pdf",
+      "topics": [
+        "transparencia",
+        "art-8"
+      ],
+      "enabled": true,
+      "category": "01-leyes-federales",
+      "pillars": [
+        "pilar-09",
+        "pilar-10"
+      ]
+    },
+    {
+      "id": "lgsna",
+      "title": "Ley General del Sistema Nacional Anticorrupcion",
+      "scope": "federal",
+      "authority": "Camara de Diputados / Congreso de la Union",
+      "fetch_mode": "pdf",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGSNA_200521.pdf",
+      "seed_filename": "LGSNA_Vigente_DOF_20-05-2021.pdf",
+      "topics": [
+        "anticorrupcion",
+        "sna"
+      ],
+      "enabled": true,
+      "category": "01-leyes-federales",
+      "pillars": [
+        "pilar-15",
+        "pilar-16"
+      ]
+    },
+    {
+      "id": "lga",
+      "title": "Ley General de Archivos",
+      "scope": "federal",
+      "authority": "Camara de Diputados / Congreso de la Union",
+      "fetch_mode": "pdf",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGA.pdf",
+      "seed_filename": "LGA_Vigente.pdf",
+      "topics": [
+        "archivos",
+        "resguardo",
+        "retencion"
+      ],
+      "enabled": true,
+      "category": "01-leyes-federales",
+      "pillars": [
+        "pilar-08",
+        "pilar-16"
+      ]
+    },
+    {
+      "id": "lft",
+      "title": "Ley Federal del Trabajo",
+      "scope": "federal",
+      "authority": "Camara de Diputados / Congreso de la Union",
+      "fetch_mode": "pdf",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf",
+      "seed_filename": "LFT_Vigente.pdf",
+      "topics": [
+        "nomina",
+        "laudos",
+        "prestaciones"
+      ],
+      "enabled": true,
+      "category": "01-leyes-federales",
+      "pillars": [
+        "pilar-07"
+      ]
+    },
+    {
+      "id": "lss",
+      "title": "Ley del Seguro Social",
+      "scope": "federal",
+      "authority": "Camara de Diputados / Congreso de la Union",
+      "fetch_mode": "pdf",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf",
+      "seed_filename": "LSS_Vigente.pdf",
+      "topics": [
+        "imss",
+        "cuotas",
+        "nomina"
+      ],
+      "enabled": true,
+      "category": "01-leyes-federales",
+      "pillars": [
+        "pilar-07"
+      ]
+    },
+    {
+      "id": "laassp",
+      "title": "Ley de Adquisiciones, Arrendamientos y Servicios del Sector Publico",
+      "scope": "federal",
+      "authority": "Camara de Diputados / Congreso de la Union",
+      "fetch_mode": "pdf",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LAASSP.pdf",
+      "seed_filename": "LAASSP_Vigente.pdf",
+      "topics": [
+        "compras",
+        "recursos-federales"
+      ],
+      "enabled": true,
+      "category": "01-leyes-federales",
+      "pillars": [
+        "pilar-02",
+        "pilar-12"
+      ]
+    },
+    {
+      "id": "lopsrm",
+      "title": "Ley de Obras Publicas y Servicios Relacionados con las Mismas",
+      "scope": "federal",
+      "authority": "Camara de Diputados / Congreso de la Union",
+      "fetch_mode": "pdf",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LOPSRM.pdf",
+      "seed_filename": "LOPSRM_Vigente.pdf",
+      "topics": [
+        "obra-publica",
+        "recursos-federales"
+      ],
+      "enabled": true,
+      "category": "01-leyes-federales",
+      "pillars": [
+        "pilar-02",
+        "pilar-12"
+      ]
+    },
+    {
+      "id": "lifnvt",
+      "title": "Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores",
+      "scope": "federal",
+      "authority": "Camara de Diputados / Congreso de la Union",
+      "fetch_mode": "pdf",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LIFNVT.pdf",
+      "seed_filename": "LIFNVT_Vigente.pdf",
+      "topics": [
+        "infonavit",
+        "nomina",
+        "aportaciones"
+      ],
+      "enabled": true,
+      "category": "01-leyes-federales",
+      "pillars": [
+        "pilar-07"
+      ]
+    },
+    {
+      "id": "jal-constitucion",
+      "title": "Constitución Política del Estado de Jalisco",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "pdf",
+      "url": "https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Constituci%C3%B3n/Documentos_PDF-Constituci%C3%B3n/Constituci%C3%B3n%20Pol%C3%ADtica%20del%20Estado%20de%20Jalisco-041226.pdf",
+      "seed_filename": "Constitucion_Politica_del_Estado_de_Jalisco.pdf",
+      "topics": [
+        "constitucion",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "03-leyes-estatales-jalisco",
+      "pillars": [
+        "pilar-02",
+        "pilar-15"
+      ]
+    },
+    {
+      "id": "jal-ley-archivos",
+      "title": "Ley de Archivos del Estado de Jalisco y sus Municipios",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "pdf",
+      "url": "https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Documentos_PDF-Leyes/Ley%20de%20Archivos%20del%20Estado%20de%20Jalisco%20y%20sus%20Municipios%20-101226.pdf",
+      "seed_filename": "Ley_de_Archivos_del_Estado_de_Jalisco_y_sus_Municipios.pdf",
+      "topics": [
+        "archivos",
+        "resguardo"
+      ],
+      "enabled": true,
+      "category": "03-leyes-estatales-jalisco",
+      "pillars": [
+        "pilar-02",
+        "pilar-08",
+        "pilar-16"
+      ]
+    },
+    {
+      "id": "jal-ley-compras",
+      "title": "Ley de Compras Gubernamentales, Enajenaciones y Contratación de Servicios del Estado de Jalisco y sus Municipios",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "pdf",
+      "url": "https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Documentos_PDF-Leyes/Ley%20de%20Compras%20Gubernamentales%2C%20Enajenaciones%20y%20Contrataci%C3%B3n%20de%20Servicios%20del%20Estado%20de%20Jalisco%20y%20sus%20Municipios-310826.pdf",
+      "seed_filename": "Ley_de_Compras_Gubernamentales_Enajenaciones_y_Contratacion_de_Servicios_del_Est.pdf",
+      "topics": [
+        "compras",
+        "adquisiciones"
+      ],
+      "enabled": true,
+      "category": "03-leyes-estatales-jalisco",
+      "pillars": [
+        "pilar-02",
+        "pilar-09"
+      ]
+    },
+    {
+      "id": "jal-ley-coordinacion-fiscal",
+      "title": "Ley de Coordinación Fiscal del Estado de Jalisco y sus Municipios",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "pdf",
+      "url": "https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Documentos_PDF-Leyes/Ley%20de%20Coordinaci%C3%B3n%20Fiscal%20del%20Estado%20de%20Jalisco%20y%20sus%20Municipios-130924.pdf",
+      "seed_filename": "Ley_de_Coordinacion_Fiscal_del_Estado_de_Jalisco_y_sus_Municipios.pdf",
+      "topics": [
+        "participaciones",
+        "coordinacion-fiscal"
+      ],
+      "enabled": true,
+      "category": "03-leyes-estatales-jalisco",
+      "pillars": [
+        "pilar-02",
+        "pilar-05"
+      ]
+    },
+    {
+      "id": "jal-ley-deuda-disciplina",
+      "title": "Ley de Deuda Pública y Disciplina Financiera del Estado de Jalisco y sus Municipios",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "pdf",
+      "url": "https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Documentos_PDF-Leyes/Ley%20de%20Deuda%20P%C3%BAblica%20y%20Disciplina%20Financiera%20del%20Estado%20de%20Jalisco%20y%20sus%20Municipios-290525.pdf",
+      "seed_filename": "Ley_de_Deuda_Publica_y_Disciplina_Financiera_del_Estado_de_Jalisco_y_sus_Municip.pdf",
+      "topics": [
+        "deuda",
+        "disciplina-financiera"
+      ],
+      "enabled": true,
+      "category": "03-leyes-estatales-jalisco",
+      "pillars": [
+        "pilar-02",
+        "pilar-05",
+        "pilar-12"
+      ]
+    },
+    {
+      "id": "jal-ley-entrega-recepcion",
+      "title": "Ley de Entrega Recepción del Estado de Jalisco y sus Municipios",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "pdf",
+      "url": "https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Documentos_PDF-Leyes/Ley%20de%20Entrega%20Recepci%C3%B3n%20del%20Estado%20de%20Jalisco%20y%20sus%20Municipios-160725.pdf",
+      "seed_filename": "Ley_de_Entrega_Recepcion_del_Estado_de_Jalisco_y_sus_Municipios.pdf",
+      "topics": [
+        "entrega-recepcion"
+      ],
+      "enabled": true,
+      "category": "03-leyes-estatales-jalisco",
+      "pillars": [
+        "pilar-02",
+        "pilar-08"
+      ]
+    },
+    {
+      "id": "jal-ley-fiscalizacion-asej",
+      "title": "Ley de Fiscalización Superior y Rendición de Cuentas del Estado de Jalisco y sus Municipios",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "pdf",
+      "url": "https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Documentos_PDF-Leyes/Ley%20de%20Fiscalizaci%C3%B3n%20Superior%20y%20Rendici%C3%B3n%20de%20Cuentas%20del%20Estado%20de%20Jalisco%20y%20sus%20Municipios-071026.pdf",
+      "seed_filename": "Ley_de_Fiscalizacion_Superior_y_Rendicion_de_Cuentas_del_Estado_de_Jalisco_y_sus.pdf",
+      "topics": [
+        "asej",
+        "fiscalizacion",
+        "cuenta-publica"
+      ],
+      "enabled": true,
+      "category": "03-leyes-estatales-jalisco",
+      "pillars": [
+        "pilar-02",
+        "pilar-15",
+        "pilar-16"
+      ]
+    },
+    {
+      "id": "jal-ley-hacienda-municipal",
+      "title": "Ley de Hacienda Municipal del Estado de Jalisco",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "pdf",
+      "url": "https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Documentos_PDF-Leyes/Ley%20de%20Hacienda%20Municipal%20del%20Estado%20de%20Jalisco%20-111125.pdf",
+      "seed_filename": "Ley_de_Hacienda_Municipal_del_Estado_de_Jalisco.pdf",
+      "topics": [
+        "hacienda-municipal",
+        "ingresos"
+      ],
+      "enabled": true,
+      "category": "03-leyes-estatales-jalisco",
+      "pillars": [
+        "pilar-02",
+        "pilar-05"
+      ]
+    },
+    {
+      "id": "jal-ley-obra-publica",
+      "title": "Ley de Obra Pública del Estado de Jalisco y sus Municipios",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "pdf",
+      "url": "https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Documentos_PDF-Leyes/Ley%20de%20Obra%20P%C3%BAblica%20del%20Estado%20de%20Jalisco%20y%20sus%20Municipios-050626.pdf",
+      "seed_filename": "Ley_de_Obra_Publica_del_Estado_de_Jalisco_y_sus_Municipios.pdf",
+      "topics": [
+        "obra-publica"
+      ],
+      "enabled": true,
+      "category": "03-leyes-estatales-jalisco",
+      "pillars": [
+        "pilar-02",
+        "pilar-09"
+      ]
+    },
+    {
+      "id": "jal-ley-responsabilidades-politicas",
+      "title": "Ley de Responsabilidades Políticas y Administrativas del Estado de Jalisco",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "pdf",
+      "url": "https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Documentos_PDF-Leyes/Ley%20de%20Responsabilidades%20Pol%C3%ADticas%20y%20Administrativas%20del%20Estado%20de%20Jalisco-170323.pdf",
+      "seed_filename": "Ley_de_Responsabilidades_Politicas_y_Administrativas_del_Estado_de_Jalisco.pdf",
+      "topics": [
+        "responsabilidades"
+      ],
+      "enabled": true,
+      "category": "03-leyes-estatales-jalisco",
+      "pillars": [
+        "pilar-02",
+        "pilar-16"
+      ]
+    },
+    {
+      "id": "jal-ley-transparencia",
+      "title": "Ley de Transparencia y Acceso a la Información Pública del Estado de Jalisco y sus Municipios",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "pdf",
+      "url": "https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Documentos_PDF-Leyes/Ley%20de%20Transparencia%20y%20Acceso%20a%20la%20Informaci%C3%B3n%20P%C3%BAblica%20del%20Estado%20de%20Jalisco%20y%20sus%20Municipios-081226.pdf",
+      "seed_filename": "Ley_de_Transparencia_y_Acceso_a_la_Informacion_Publica_del_Estado_de_Jalisco_y_s.pdf",
+      "topics": [
+        "transparencia"
+      ],
+      "enabled": true,
+      "category": "03-leyes-estatales-jalisco",
+      "pillars": [
+        "pilar-02",
+        "pilar-10"
+      ]
+    },
+    {
+      "id": "jal-ley-gobierno-admin-municipal",
+      "title": "Ley del Gobierno y la Administración Pública Municipal del Estado de Jalisco",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "pdf",
+      "url": "https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Documentos_PDF-Leyes/Ley%20del%20Gobierno%20y%20la%20Administraci%C3%B3n%20P%C3%BAblica%20Municipal%20del%20Estado%20de%20Jalisco-150426.pdf",
+      "seed_filename": "Ley_del_Gobierno_y_la_Administracion_Publica_Municipal_del_Estado_de_Jalisco.pdf",
+      "topics": [
+        "municipio",
+        "gobierno-municipal"
+      ],
+      "enabled": true,
+      "category": "03-leyes-estatales-jalisco",
+      "pillars": [
+        "pilar-02",
+        "pilar-05"
+      ]
+    },
+    {
+      "id": "jal-ley-ipejal",
+      "title": "Ley del Instituto de Pensiones del Estado de Jalisco",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "pdf",
+      "url": "https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Documentos_PDF-Leyes/Ley%20del%20Instituto%20de%20Pensiones%20del%20Estado%20de%20Jalisco-090926.pdf",
+      "seed_filename": "Ley_del_Instituto_de_Pensiones_del_Estado_de_Jalisco.pdf",
+      "topics": [
+        "ipejal",
+        "pensiones",
+        "nomina"
+      ],
+      "enabled": true,
+      "category": "03-leyes-estatales-jalisco",
+      "pillars": [
+        "pilar-02",
+        "pilar-07"
+      ]
+    },
+    {
+      "id": "jal-ley-presupuesto-contabilidad-gasto",
+      "title": "Ley del Presupuesto, Contabilidad y Gasto Público del Estado de Jalisco",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "pdf",
+      "url": "https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Documentos_PDF-Leyes/Ley%20del%20Presupuesto%2C%20Contabilidad%20%20y%20Gasto%20P%C3%BAblico%20del%20Estado%20de%20Jalisco-161024.pdf",
+      "seed_filename": "Ley_del_Presupuesto_Contabilidad_y_Gasto_Publico_del_Estado_de_Jalisco.pdf",
+      "topics": [
+        "presupuesto",
+        "contabilidad",
+        "gasto-publico"
+      ],
+      "enabled": true,
+      "category": "03-leyes-estatales-jalisco",
+      "pillars": [
+        "pilar-02",
+        "pilar-05",
+        "pilar-09"
+      ]
+    },
+    {
+      "id": "jal-ley-servidores-publicos",
+      "title": "Ley para los Servidores Públicos del Estado de Jalisco y sus Municipios",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "pdf",
+      "url": "https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Documentos_PDF-Leyes/Ley%20para%20los%20Servidores%20P%C3%BAblicos%20del%20Estado%20de%20Jalisco%20y%20sus%20Municipios-130623.pdf",
+      "seed_filename": "Ley_para_los_Servidores_Publicos_del_Estado_de_Jalisco_y_sus_Municipios.pdf",
+      "topics": [
+        "servidores-publicos",
+        "nomina"
+      ],
+      "enabled": true,
+      "category": "03-leyes-estatales-jalisco",
+      "pillars": [
+        "pilar-02",
+        "pilar-07"
+      ]
+    },
+    {
+      "id": "jal-reglamento-compras",
+      "title": "Reglamento de la Ley de Compras Gubernamentales, Enajenación y Contratación de Servicios del Estado de Jalisco y sus Municipios",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "pdf",
+      "url": "https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Documentos_PDF-Reglamentos/Reglamento%20de%20la%20Ley%20de%20Compras%20Gubernamentales%2C%20Enajenaci%C3%B3n%20y%20Contrataci%C3%B3n%20de%20Servicios%20del%20Estado%20de%20Jalisco%20.pdf",
+      "seed_filename": "Reglamento_de_la_Ley_de_Compras_Gubernamentales_Enajenacion_y_Contratacion_de_Se.pdf",
+      "topics": [
+        "compras",
+        "reglamento"
+      ],
+      "enabled": true,
+      "category": "03-leyes-estatales-jalisco",
+      "pillars": [
+        "pilar-02",
+        "pilar-09"
+      ]
+    },
+    {
+      "id": "jal-reglamento-obra-publica",
+      "title": "Reglamento de la Ley de Obra Pública del Estado de Jalisco y sus Municipios",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "pdf",
+      "url": "https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Documentos_PDF-Reglamentos/Reglamento%20de%20la%20Ley%20de%20Obra%20P%C3%BAblica%20del%20Estado%20de%20Jalisco%20y%20sus%20Municipios.pdf",
+      "seed_filename": "Reglamento_de_la_Ley_de_Obra_Publica_del_Estado_de_Jalisco_y_sus_Municipios.pdf",
+      "topics": [
+        "obra-publica",
+        "reglamento"
+      ],
+      "enabled": true,
+      "category": "03-leyes-estatales-jalisco",
+      "pillars": [
+        "pilar-02",
+        "pilar-09"
+      ]
+    },
+    {
+      "id": "jal-reglamento-presupuesto",
+      "title": "Reglamento de la Ley del Presupuesto, Contabilidad y Gasto Público",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "pdf",
+      "url": "https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Documentos_PDF-Reglamentos/Reglamento%20de%20la%20Ley%20del%20Presupuesto%2C%20Contabilidad%20y%20Gasto%20P%C3%BAblico.pdf",
+      "seed_filename": "Reglamento_de_la_Ley_del_Presupuesto_Contabilidad_y_Gasto_Publico.pdf",
+      "topics": [
+        "presupuesto",
+        "reglamento"
+      ],
+      "enabled": true,
+      "category": "03-leyes-estatales-jalisco",
+      "pillars": [
+        "pilar-02",
+        "pilar-05",
+        "pilar-09"
+      ]
+    },
+    {
+      "id": "snf-npasnf",
+      "title": "Normas Profesionales de Auditoría del Sistema Nacional de Fiscalización (NPASNF, niveles 1 a 3, edición 2014)",
+      "scope": "federal",
+      "authority": "Sistema Nacional de Fiscalización (SNF)",
+      "fetch_mode": "pdf",
+      "url": "http://www.snf.org.mx/Data/Sites/1/npasnf/normasprofesionales_www2014.pdf",
+      "seed_filename": "NPASNF_2014.pdf",
+      "topics": [
+        "snf",
+        "auditoria",
+        "normas-profesionales",
+        "asf"
+      ],
+      "enabled": true,
+      "category": "08-fiscalizacion-y-control",
+      "pillars": [
+        "pilar-15",
+        "pilar-16"
+      ]
+    },
+    {
+      "id": "lgtoc",
+      "title": "Ley General de Títulos y Operaciones de Crédito (cheques: arts. 181 a 192)",
+      "scope": "federal",
+      "authority": "Cámara de Diputados / Congreso de la Unión",
+      "fetch_mode": "pdf",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGTOC.pdf",
+      "seed_filename": "LGTOC.pdf",
+      "topics": [
+        "cheques",
+        "caducidad",
+        "tesoreria"
+      ],
+      "enabled": true,
+      "category": "01-leyes-federales",
+      "pillars": [
+        "pilar-07"
+      ]
+    },
+    {
+      "id": "asf-mici",
+      "title": "Marco Integrado de Control Interno para el Sector Público (MICI), SNF - publicado por la ASF",
+      "scope": "federal",
+      "authority": "Sistema Nacional de Fiscalización / Auditoría Superior de la Federación",
+      "fetch_mode": "pdf",
+      "url": "https://www.asf.gob.mx/uploads/176_Marco_Integrado_de_Control/Marco_Integrado_de_Cont_Int.pdf",
+      "seed_filename": "MICI.pdf",
+      "topics": [
+        "mici",
+        "control-interno",
+        "snf",
+        "asf"
+      ],
+      "enabled": true,
+      "category": "08-fiscalizacion-y-control",
+      "pillars": [
+        "pilar-15",
+        "pilar-16"
+      ]
     }
   ]
 }

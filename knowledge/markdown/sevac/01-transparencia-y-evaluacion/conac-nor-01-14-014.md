@@ -14,7 +14,7 @@ pages: 5
 # CONAC: f) Normas y modelo de estructura de información relativa a los Fondos de Ayuda Federal para la Seguridad Pública
 
 - **Fuente oficial:** https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_14_014.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/sevac/01-transparencia-y-evaluacion/conac-nor-01-14-014.pdf`
+- **Copia PDF local:** `pdfs/sevac/01-transparencia-y-evaluacion/conac-nor-01-14-014.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

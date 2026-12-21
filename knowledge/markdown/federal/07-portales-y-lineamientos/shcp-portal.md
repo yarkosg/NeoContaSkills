@@ -14,7 +14,7 @@ pages: 2
 # Secretaria de Hacienda y Credito Publico (LDF, RPU, SRFT)
 
 - **Fuente oficial:** https://www.gob.mx/shcp
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/federal/07-portales-y-lineamientos/shcp-portal.pdf`
+- **Copia PDF local:** `pdfs/federal/07-portales-y-lineamientos/shcp-portal.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

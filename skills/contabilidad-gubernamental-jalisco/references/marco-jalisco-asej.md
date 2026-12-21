@@ -47,4 +47,4 @@ El catálogo `knowledge/sources.json` integra los **8 documentos oficiales verif
 5. `Instructivo_SIEA_Rendicion_Cuentas_ASEJ.pdf`.
 6. `PAAyA_2026_ASEJ.pdf` (Programa Anual de Actividades y Auditorías 2026).
 7. `Lineamientos_Entrega_Recepcion_ASEJ.pdf`.
-8. Marco legal local de referencia: **LFSRCEJM** (reforma verificada `19/09/2026`, Decreto `30230/LXIV/26`).
+8. Marco legal local de referencia: **Ley de Fiscalización Superior y Rendición de Cuentas del Estado de Jalisco y sus Municipios** (última reforma: art. 4°, Decreto `30230/LXIV/26`, 19/09/2026; verificado en el texto oficial del Congreso del Estado, `knowledge/markdown/jalisco/03-leyes-estatales-jalisco/jal-ley-fiscalizacion-asej.md`). Antes de aplicarla, confirmar en el Congreso del Estado de Jalisco que no exista una reforma posterior.

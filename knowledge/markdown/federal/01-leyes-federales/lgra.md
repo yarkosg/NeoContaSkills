@@ -14,7 +14,7 @@ pages: 79
 # Ley General de Responsabilidades Administrativas
 
 - **Fuente oficial:** https://www.diputados.gob.mx/LeyesBiblio/pdf/LGRA.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/federal/01-leyes-federales/lgra.pdf`
+- **Copia PDF local:** `pdfs/federal/01-leyes-federales/lgra.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

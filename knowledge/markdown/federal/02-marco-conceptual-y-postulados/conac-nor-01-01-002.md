@@ -14,7 +14,7 @@ pages: 6
 # CONAC: Postulados básicos de Contabilidad Gubernamental
 
 - **Fuente oficial:** https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_01_002.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/federal/02-marco-conceptual-y-postulados/conac-nor-01-01-002.pdf`
+- **Copia PDF local:** `pdfs/federal/02-marco-conceptual-y-postulados/conac-nor-01-01-002.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

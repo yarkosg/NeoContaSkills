@@ -14,7 +14,7 @@ pages: 5
 # ITEI Jalisco — Obligaciones de Transparencia Art. 8 LTAIPEJM
 
 - **Fuente oficial:** https://www.itei.org.mx/v4/
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/sevac/01-transparencia-y-evaluacion/itei-jalisco.pdf`
+- **Copia PDF local:** `pdfs/sevac/01-transparencia-y-evaluacion/itei-jalisco.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

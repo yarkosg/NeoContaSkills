@@ -14,7 +14,7 @@ pages: 8
 # CONAC: a) Lineamientos para la elaboración del Catálogo de Bienes que permita la interrelación automática con el Clasificador por Objeto del Gasto y la Lista de Cuentas
 
 - **Fuente oficial:** https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_13_003.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/federal/05-patrimonio-inventarios-y-bienes/conac-nor-01-13-003.pdf`
+- **Copia PDF local:** `pdfs/federal/05-patrimonio-inventarios-y-bienes/conac-nor-01-13-003.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

@@ -14,7 +14,7 @@ pages: 12
 # CONAC: a) Clasificador por Rubros de Ingresos
 
 - **Fuente oficial:** https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_02_001.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/federal/04-clasificadores-y-momentos/conac-nor-01-02-001.pdf`
+- **Copia PDF local:** `pdfs/federal/04-clasificadores-y-momentos/conac-nor-01-02-001.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

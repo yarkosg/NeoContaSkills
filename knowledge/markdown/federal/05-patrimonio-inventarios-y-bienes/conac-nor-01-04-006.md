@@ -14,7 +14,7 @@ pages: 26
 # CONAC: Reglas de Registro y Valuación del Patrimonio
 
 - **Fuente oficial:** https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_04_006.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/federal/05-patrimonio-inventarios-y-bienes/conac-nor-01-04-006.pdf`
+- **Copia PDF local:** `pdfs/federal/05-patrimonio-inventarios-y-bienes/conac-nor-01-04-006.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

@@ -14,7 +14,7 @@ size_bytes: 49152
 # ASEJ: Flujo Contable de Ingresos y Egresos (Avances de Gestión Financiera)
 
 - **Fuente oficial:** https://www.asej.gob.mx/capacitacion/sites/default/files/2025-07/37_I_FlujoContable__0.xls
-- **Archivo oficial local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/datasets/oficiales/jalisco/01-asej-formatos-y-lineamientos/Formato_37_I_FlujoContable_Avances_Estatal_ASEJ.xls`
+- **Archivo oficial local:** `datasets/oficiales/jalisco/01-asej-formatos-y-lineamientos/Formato_37_I_FlujoContable_Avances_Estatal_ASEJ.xls`
 - **Formato:** `.xls` (49152 bytes)
 
 <!-- page: 1 -->

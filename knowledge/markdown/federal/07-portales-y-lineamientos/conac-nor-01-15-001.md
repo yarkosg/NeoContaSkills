@@ -14,7 +14,7 @@ pages: 54
 # CONAC: g) Lineamientos sobre los Indicadores para Medir los Avances Físicos y Financieros relacionados con los Recursos Públicos Federales
 
 - **Fuente oficial:** https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_15_001.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/federal/07-portales-y-lineamientos/conac-nor-01-15-001.pdf`
+- **Copia PDF local:** `pdfs/federal/07-portales-y-lineamientos/conac-nor-01-15-001.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

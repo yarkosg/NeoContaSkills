@@ -14,7 +14,7 @@ pages: 4
 # CONAC: Norma en materia de consolidación de Estados Financieros y demás información contable
 
 - **Fuente oficial:** https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_04_007.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/federal/06-cuenta-publica-y-ldf/conac-nor-01-04-007.pdf`
+- **Copia PDF local:** `pdfs/federal/06-cuenta-publica-y-ldf/conac-nor-01-04-007.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

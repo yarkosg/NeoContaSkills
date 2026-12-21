@@ -14,7 +14,7 @@ pages: 377
 # Codigo Fiscal de la Federacion
 
 - **Fuente oficial:** https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/sat/01-leyes-fiscales-y-portal/cff.pdf`
+- **Copia PDF local:** `pdfs/sat/01-leyes-fiscales-y-portal/cff.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

@@ -14,7 +14,7 @@ pages: 3
 # CONAC: Norma de información financiera para precisar los alcances del Acuerdo 1 aprobado por el Consejo Nacional de Armonización Contable, en reunión del 3 de mayo de 2013 y publicado el 16 de mayo de 2013
 
 - **Fuente oficial:** https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_16_002.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/federal/07-portales-y-lineamientos/conac-nor-01-16-002.pdf`
+- **Copia PDF local:** `pdfs/federal/07-portales-y-lineamientos/conac-nor-01-16-002.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

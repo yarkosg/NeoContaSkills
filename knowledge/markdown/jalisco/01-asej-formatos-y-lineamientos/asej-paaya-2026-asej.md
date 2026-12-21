@@ -14,7 +14,7 @@ pages: 22
 # ASEJ: Programa Anual de Actividades y Auditorías 2026
 
 - **Fuente oficial:** https://www.asej.gob.mx/transparencia_asej/sites/default/files/2026-02/PAAyA_2026.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/jalisco/01-asej-formatos-y-lineamientos/asej-paaya-2026-asej.pdf`
+- **Copia PDF local:** `pdfs/jalisco/01-asej-formatos-y-lineamientos/asej-paaya-2026-asej.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

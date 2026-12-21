@@ -14,7 +14,7 @@ pages: 1
 # CONAC: Normas para establecer la estructura de información del formato del ejercicio y destino de gasto federalizado y reintegros
 
 - **Fuente oficial:** https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_14_007.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/sevac/01-transparencia-y-evaluacion/conac-nor-01-14-007.pdf`
+- **Copia PDF local:** `pdfs/sevac/01-transparencia-y-evaluacion/conac-nor-01-14-007.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

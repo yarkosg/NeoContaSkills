@@ -14,7 +14,7 @@ pages: 21
 # ASEJ: Instructivo para la descarga, instalación y uso del SIEA Subsistema Rendición de Cuentas
 
 - **Fuente oficial:** https://www.asej.gob.mx/capacitacion/sites/default/files/2022-04/Instrucciones_de_Instalacion_SIEA_2022.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/jalisco/01-asej-formatos-y-lineamientos/asej-instructivo-siea-rendicion-cuentas-asej.pdf`
+- **Copia PDF local:** `pdfs/jalisco/01-asej-formatos-y-lineamientos/asej-instructivo-siea-rendicion-cuentas-asej.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

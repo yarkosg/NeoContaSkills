@@ -14,7 +14,7 @@ pages: 2
 # CONAC: d) Intereses de la Deuda
 
 - **Fuente oficial:** https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_09_007.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/federal/03-manual-contabilidad-y-matrices/conac-nor-01-09-007.pdf`
+- **Copia PDF local:** `pdfs/federal/03-manual-contabilidad-y-matrices/conac-nor-01-09-007.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1

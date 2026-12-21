@@ -14,7 +14,7 @@ pages: 918
 # CONAC: Manual de Contabilidad Gubernamental
 
 - **Fuente oficial:** https://www.conac.gob.mx/work/models/CONAC/normatividad/NOR_01_18_001.pdf
-- **Copia PDF local:** `C:/Users/yarko/OneDrive/Documentos/GitHub/NeoContaSkills/knowledge/pdfs/federal/03-manual-contabilidad-y-matrices/conac-nor-01-18-001.pdf`
+- **Copia PDF local:** `pdfs/federal/03-manual-contabilidad-y-matrices/conac-nor-01-18-001.pdf`
 
 <!-- page: 1 -->
 ## Pagina 1
