@@ -1,6 +1,6 @@
 # Catalogo Maestro AI-First del Banco Normativo (`knowledge/`)
 
-> **Fuentes registradas:** 1646 | **Ultima actualizacion:** 2026-12-23T03:12:06Z
+> **Fuentes registradas:** 1652 | **Ultima actualizacion:** 2026-12-23T03:12:06Z
 > Archivo autogenerado por `scripts/sync_normativa.py`. No editar manualmente.
 
 ## Flujo Rapido de Consulta para IA / Skill / Agente
@@ -22,21 +22,21 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | Pilar | Fuentes | Documentos Clave (`source_id`) | Consulta Rapida |
 | :--- | ---: | :--- | :--- |
 | **Pilar 1 — Marco Federal (LGCG, CONAC, LDF, LCF)** | 72 | `lgcg`, `ldfefm`, `lcf`, `conac-nor-01-01-003` (+68) | `query_normativa.py --list --pillar pilar-01` |
-| **Pilar 2 — Marco Local Jalisco (Fiscalizacion, ASEJ, Hacienda, Obra, Compras)** | 1157 | `asej-formato-presupuesto-egresos-2026-asej-v4`, `asej-formato-37-i-flujocontable-avances-estatal-asej`, `asej-instructivo-presupuesto-municipal-asej`, `asej-presupuesto-municipal-base-gestion-financiera-asej` (+1153) | `query_normativa.py --list --pillar pilar-02` |
+| **Pilar 2 — Marco Local Jalisco (Fiscalizacion, ASEJ, Hacienda, Obra, Compras)** | 1160 | `asej-formato-presupuesto-egresos-2026-asej-v4`, `asej-formato-37-i-flujocontable-avances-estatal-asej`, `asej-instructivo-presupuesto-municipal-asej`, `asej-presupuesto-municipal-base-gestion-financiera-asej` (+1156) | `query_normativa.py --list --pillar pilar-02` |
 | **Pilar 3 — Fiscal SAT, Control Patrimonial y SEvAC** | 84 | `cff`, `lisr`, `liva`, `conac-nor-01-01-003` (+80) | `query_normativa.py --list --pillar pilar-03` |
 | **Pilar 4 — Auditoria Logica GRP, Matrices, EEFF y Cierre** | 30 | `lgcg`, `conac-nor-01-18-001`, `conac-nor-01-01-005`, `conac-nor-01-06-002` (+26) | `query_normativa.py --list --pillar pilar-04` |
 | **Pilar 5 — Deuda Publica, RPU y Contingencias** | 451 | `ldfefm`, `conac-nor-01-18-001`, `conac-nor-01-06-001`, `conac-nor-01-08-005` (+447) | `query_normativa.py --list --pillar pilar-05` |
-| **Pilar 6 — Tesoreria, Bancos y Reintegros** | 741 | `lcf`, `conac-nor-01-18-001`, `conac-nor-01-06-001`, `conac-nor-01-08-007` (+737) | `query_normativa.py --list --pillar pilar-06` |
-| **Pilar 7 — Nomina, Seguridad Social e IPEJAL** | 134 | `lisr`, `conac-nor-01-14-019`, `sat-portal`, `ipejal-portal` (+130) | `query_normativa.py --list --pillar pilar-07` |
+| **Pilar 6 — Tesoreria, Bancos y Reintegros** | 742 | `lcf`, `conac-nor-01-18-001`, `conac-nor-01-06-001`, `conac-nor-01-08-007` (+738) | `query_normativa.py --list --pillar pilar-06` |
+| **Pilar 7 — Nomina, Seguridad Social e IPEJAL** | 135 | `lisr`, `conac-nor-01-14-019`, `sat-portal`, `ipejal-portal` (+131) | `query_normativa.py --list --pillar pilar-07` |
 | **Pilar 8 — Control Interno, Bitacora y Entrega-Recepcion** | 135 | `lgra`, `conac-nor-01-13-002`, `conac-nor-01-12-002`, `asej-lineamientos-entrega-recepcion-asej` (+131) | `query_normativa.py --list --pillar pilar-08` |
 | **Pilar 9 — Tipos de Ente en Jalisco (Municipios, OPDs, Fideicomisos)** | 140 | `conac-nor-01-10-001`, `conac-nor-01-10-002`, `conac-nor-01-04-004`, `conac-nor-01-04-007` (+136) | `query_normativa.py --list --pillar pilar-09` |
 | **Pilar 10 — Periodos Contables y Versionado de Catalogos** | 14 | `conac-nor-01-03-001`, `conac-nor-01-02-001`, `conac-nor-01-02-002`, `conac-nor-01-02-003` (+10) | `query_normativa.py --list --pillar pilar-10` |
-| **Pilar 11 — PbR, MIR y Evaluacion del Desempeno (SED)** | 41 | `lgcg`, `conac-nor-01-09-004`, `conac-nor-01-02-003`, `conac-nor-01-02-004` (+37) | `query_normativa.py --list --pillar pilar-11` |
+| **Pilar 11 — PbR, MIR y Evaluacion del Desempeno (SED)** | 42 | `lgcg`, `conac-nor-01-09-004`, `conac-nor-01-02-003`, `conac-nor-01-02-004` (+38) | `query_normativa.py --list --pillar pilar-11` |
 | **Pilar 12 — Reglas de Fondos (FAIS, FORTAMUN) y Convenios** | 52 | `ldfefm`, `lcf`, `conac-nor-01-02-007`, `conac-nor-01-14-019` (+48) | `query_normativa.py --list --pillar pilar-12` |
 | **Pilar 13 — Bienes Inmuebles, Catastro, Dominio y Bajas** | 274 | `conac-nor-01-08-004`, `conac-nor-01-04-006`, `conac-nor-01-04-005`, `conac-nor-01-13-003` (+270) | `query_normativa.py --list --pillar pilar-13` |
 | **Pilar 14 — Almacenes, Inventarios y Costeo** | 4 | `conac-nor-01-04-006`, `conac-nor-01-13-003`, `conac-nor-01-13-004`, `mun-ahualulco-de-mercado-almacen` | `query_normativa.py --list --pillar pilar-14` |
 | **Pilar 15 — Responsabilidades (LGRA) y Pliegos ASEJ** | 45 | `lgra`, `asej-calendario-obligaciones-estados-informes-asej`, `asej-instructivo-siea-rendicion-cuentas-asej`, `asej-paaya-2026-asej` (+41) | `query_normativa.py --list --pillar pilar-15` |
-| **Pilar 16 — Resguardo Digital (Art. 42-43 LGCG), e.firma y Multi-Ejercicio** | 48 | `lgcg`, `cff`, `conac-nor-01-13-002`, `conac-nor-01-12-002` (+44) | `query_normativa.py --list --pillar pilar-16` |
+| **Pilar 16 — Resguardo Digital (Art. 42-43 LGCG), e.firma y Multi-Ejercicio** | 50 | `lgcg`, `cff`, `conac-nor-01-13-002`, `conac-nor-01-12-002` (+46) | `query_normativa.py --list --pillar pilar-16` |
 | **Saneamiento Heredado y Transicion Trienal** | 4 | `conac-nor-01-05-001`, `conac-nor-01-08-003`, `conac-nor-01-08-008`, `asej-lineamientos-entrega-recepcion-asej` | `query_normativa.py --list --pillar saneamiento` |
 | **Operaciones Atipicas (Anticipos, Viaticos, Ayudas, Arrendamientos)** | 9 | `cff`, `conac-nor-01-06-002`, `conac-nor-01-06-001`, `conac-nor-01-14-006` (+5) | `query_normativa.py --list --pillar atipicos` |
 
@@ -710,7 +710,7 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-cuquio-justicia-civica` | III. Los bandos de policía y gobierno, reglamentos, decretos, acuerdos, circulares y demás (Municipio de Cuquío, Jalisco) | pilar-02, pilar-06 | 35 | 0 | [mun-cuquio-justicia-civica.md](./markdown/jalisco/municipio-cuquio/mun-cuquio-justicia-civica.md) |
 | `mun-cuquio-presupuesto-egresos` | Presupuesto de egresos 2026 (Municipio de Cuquío, Jalisco) | pilar-02, pilar-11 | 13 | 0 | [mun-cuquio-presupuesto-egresos.md](./markdown/jalisco/municipio-cuquio/mun-cuquio-presupuesto-egresos.md) |
 
-### `jalisco/municipio-degollado` (14)
+### `jalisco/municipio-degollado` (15)
 
 | ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
 | :--- | :--- | :--- | ---: | ---: | :--- |
@@ -728,6 +728,7 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-degollado-vehiculos` | MANUAL DE SERVICIOS DE VEHICULOS Y MANTENIMIENTO (Municipio de Degollado, Jalisco) | pilar-03 | 3 | 0 | [mun-degollado-vehiculos.md](./markdown/jalisco/municipio-degollado/mun-degollado-vehiculos.md) |
 | `mun-degollado-carrera-policial` | Reglamento del Servicio Profesional De Carrera para los Elementos Operativos de Degollado. (Municipio de Degollado, Jalisco) | pilar-07 | 27 | 0 | [mun-degollado-carrera-policial.md](./markdown/jalisco/municipio-degollado/mun-degollado-carrera-policial.md) |
 | `mun-degollado-organico` | Reglamento del gobierno y administración pública para el municipio de Degollado 2024-2027 (Municipio de Degollado, Jalisco) | pilar-09, pilar-08 | 65 | 0 | [mun-degollado-organico.md](./markdown/jalisco/municipio-degollado/mun-degollado-organico.md) |
+| `mun-degollado-archivo` | Cuadro de Clasificación Archivística 2024 – 2027. (Municipio de Degollado, Jalisco) | pilar-16 | 27 | 0 | [mun-degollado-archivo.md](./markdown/jalisco/municipio-degollado/mun-degollado-archivo.md) |
 
 ### `jalisco/municipio-ejutla` (11)
 
@@ -769,7 +770,7 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-el-arenal-entrega-recepcion` | REGLAMENTO DEL PROCEDIMIENTO ADMINISTRATIVO DE ENTREGA RECEPCIONN (Municipio de El Arenal, Jalisco) | pilar-08 | 14 | 0 | [mun-el-arenal-entrega-recepcion.md](./markdown/jalisco/municipio-el-arenal/mun-el-arenal-entrega-recepcion.md) |
 | `mun-el-arenal-archivo` | REGLAMENTO ARCHIVO MUNICIPAL - 24 HOJAS (Municipio de El Arenal, Jalisco) | pilar-16 | 24 | 0 | [mun-el-arenal-archivo.md](./markdown/jalisco/municipio-el-arenal/mun-el-arenal-archivo.md) |
 
-### `jalisco/municipio-el-grullo` (9)
+### `jalisco/municipio-el-grullo` (10)
 
 | ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
 | :--- | :--- | :--- | ---: | ---: | :--- |
@@ -782,6 +783,7 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-el-grullo-justicia-civica` | Reglamento de Justicia Civica de El Municipio de El Grullo, Jalisco (Municipio de El Grullo, Jalisco) | pilar-02, pilar-06 | 41 | 0 | [mun-el-grullo-justicia-civica.md](./markdown/jalisco/municipio-el-grullo/mun-el-grullo-justicia-civica.md) |
 | `mun-el-grullo-presupuesto-egresos` | Presupuesto de Egresos 2026 (Municipio de El Grullo, Jalisco) | pilar-02, pilar-11 | 9 | 0 | [mun-el-grullo-presupuesto-egresos.md](./markdown/jalisco/municipio-el-grullo/mun-el-grullo-presupuesto-egresos.md) |
 | `mun-el-grullo-adquisiciones` | Reglamento de Adquisiciones de Bienes y Servicios del Municipio de El Grullo, Jalisco (Municipio de El Grullo, Jalisco) | pilar-02 | 7 | 0 | [mun-el-grullo-adquisiciones.md](./markdown/jalisco/municipio-el-grullo/mun-el-grullo-adquisiciones.md) |
+| `mun-el-grullo-estacionamientos` | Reglamento de Estacionamientos del Municipio de El Grullo, Jalisco (Municipio de El Grullo, Jalisco) | pilar-02, pilar-06 | 19 | 0 | [mun-el-grullo-estacionamientos.md](./markdown/jalisco/municipio-el-grullo/mun-el-grullo-estacionamientos.md) |
 
 ### `jalisco/municipio-el-limon` (16)
 
@@ -1119,7 +1121,7 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-la-manzanilla-de-la-paz-contraloria` | REGLAMENTO INTERIOR DE LA CONTRALORIA 2018-2021 (Municipio de La Manzanilla de la Paz, Jalisco) | pilar-08, pilar-15 | 21 | 0 | [mun-la-manzanilla-de-la-paz-contraloria.md](./markdown/jalisco/municipio-la-manzanilla-de-la-paz/mun-la-manzanilla-de-la-paz-contraloria.md) |
 | `mun-la-manzanilla-de-la-paz-archivo` | REGLAMENTO DE ARCHIVO GENERAL 2018-2021 (Municipio de La Manzanilla de la Paz, Jalisco) | pilar-16 | 7 | 0 | [mun-la-manzanilla-de-la-paz-archivo.md](./markdown/jalisco/municipio-la-manzanilla-de-la-paz/mun-la-manzanilla-de-la-paz-archivo.md) |
 
-### `jalisco/municipio-lagos-de-moreno` (7)
+### `jalisco/municipio-lagos-de-moreno` (9)
 
 | ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
 | :--- | :--- | :--- | ---: | ---: | :--- |
@@ -1130,6 +1132,8 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-lagos-de-moreno-presupuesto-egresos` | Presupuesto de Egresos de Lagos de Moreno 2026 Presupuesto de Egresos de Lagos de Moreno 2026 (Municipio de Lagos de Moreno, Jalisco) | pilar-02, pilar-11 | 4 | 0 | [mun-lagos-de-moreno-presupuesto-egresos.md](./markdown/jalisco/municipio-lagos-de-moreno/mun-lagos-de-moreno-presupuesto-egresos.md) |
 | `mun-lagos-de-moreno-condiciones-trabajo` | Condiciones generales de trabajo para el gobierno municipal de Lagos de Moreno, Jal. - 24 Enero 2025 Convenio de modificación de las condiciones generales de trabajo para el gobierno munic (Municipio de Lagos de Moreno, Jalisco) | pilar-07 | 29 | 0 | [mun-lagos-de-moreno-condiciones-trabajo.md](./markdown/jalisco/municipio-lagos-de-moreno/mun-lagos-de-moreno-condiciones-trabajo.md) |
 | `mun-lagos-de-moreno-organico` | Reglamento de la Administración Pública Municipal de Lagos de Moreno – última reforma 02 mayo 2023 (Municipio de Lagos de Moreno, Jalisco) | pilar-09, pilar-08 | 107 | 0 | [mun-lagos-de-moreno-organico.md](./markdown/jalisco/municipio-lagos-de-moreno/mun-lagos-de-moreno-organico.md) |
+| `mun-lagos-de-moreno-adquisiciones` | Reglamento de Compras Gubernamentales, Enajenaciones y Contrataciones de Servicios del Municipio de Lagos de Moreno Jalisco. Reglamento de Compras Gubernamentales, Enajenaciones y Contrataciones de Servicios del Municipi (Municipio de Lagos de Moreno, Jalisco) | pilar-02 | 58 | 0 | [mun-lagos-de-moreno-adquisiciones.md](./markdown/jalisco/municipio-lagos-de-moreno/mun-lagos-de-moreno-adquisiciones.md) |
+| `mun-lagos-de-moreno-archivo` | Manual de Servicios - Dirección General de Archivo Municipal 2024-2027 Manual de Servicios - Dirección General de Archivo Municipal 2024-2027 (Municipio de Lagos de Moreno, Jalisco) | pilar-16 | 10 | 0 | [mun-lagos-de-moreno-archivo.md](./markdown/jalisco/municipio-lagos-de-moreno/mun-lagos-de-moreno-archivo.md) |
 
 ### `jalisco/municipio-magdalena` (12)
 
@@ -1887,7 +1891,7 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-tlajomulco-de-zuniga-interior-ayuntamiento` | Reglamento del Ayuntamiento del Municipio de Tlajomulco de Zúñiga, Jalisco. (Municipio de Tlajomulco de Zúñiga, Jalisco) | pilar-09 | 72 | 0 | [mun-tlajomulco-de-zuniga-interior-ayuntamiento.md](./markdown/jalisco/municipio-tlajomulco-de-zuniga/mun-tlajomulco-de-zuniga-interior-ayuntamiento.md) |
 | `mun-tlajomulco-de-zuniga-entrega-recepcion` | ReglamentoDelProcesoDeEntregaRecepcion 31Jul24 (Municipio de Tlajomulco de Zúñiga, Jalisco) | pilar-08 | 12 | 0 | [mun-tlajomulco-de-zuniga-entrega-recepcion.md](./markdown/jalisco/municipio-tlajomulco-de-zuniga/mun-tlajomulco-de-zuniga-entrega-recepcion.md) |
 | `mun-tlajomulco-de-zuniga-archivo` | Reglamento del Archivo General del Municipio de Tlajomulco de Zúñiga (Municipio de Tlajomulco de Zúñiga, Jalisco) | pilar-16 | 15 | 0 | [mun-tlajomulco-de-zuniga-archivo.md](./markdown/jalisco/municipio-tlajomulco-de-zuniga/mun-tlajomulco-de-zuniga-archivo.md) |
-| `mun-tlajomulco-de-zuniga-justicia-civica` | Bando de Policía y Buen Gobierno del Municipio de Tlajomulco de Zúñiga, Jalisco (Municipio de Tlajomulco de Zúñiga, Jalisco) | pilar-02, pilar-06 | 22 | 0 | [mun-tlajomulco-de-zuniga-justicia-civica.md](./markdown/jalisco/municipio-tlajomulco-de-zuniga/mun-tlajomulco-de-zuniga-justicia-civica.md) |
+| `mun-tlajomulco-de-zuniga-justicia-civica` | Reglamento de Orden y Justicia Cívica para el Municipio de Tlajomulco de Zúñiga, Jalisco. (Municipio de Tlajomulco de Zúñiga, Jalisco) | pilar-02, pilar-06 | 48 | 0 | [mun-tlajomulco-de-zuniga-justicia-civica.md](./markdown/jalisco/municipio-tlajomulco-de-zuniga/mun-tlajomulco-de-zuniga-justicia-civica.md) |
 
 ### `jalisco/municipio-toliman` (3)
 
@@ -2277,7 +2281,7 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-zapotiltic-carrera-policial` | REGLAMENTO DE POLICÍA PREVENTIVA MPAL1 2026 (Municipio de Zapotiltic, Jalisco) | pilar-07 | 108 | 0 | [mun-zapotiltic-carrera-policial.md](./markdown/jalisco/municipio-zapotiltic/mun-zapotiltic-carrera-policial.md) |
 | `mun-zapotiltic-contraloria` | REGLAMENTO INTERNO DE CONTRALORIA 2023 (Municipio de Zapotiltic, Jalisco) | pilar-08, pilar-15 | 31 | 0 | [mun-zapotiltic-contraloria.md](./markdown/jalisco/municipio-zapotiltic/mun-zapotiltic-contraloria.md) |
 
-### `jalisco/municipio-zapotitlan-de-vadillo` (6)
+### `jalisco/municipio-zapotitlan-de-vadillo` (7)
 
 | ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
 | :--- | :--- | :--- | ---: | ---: | :--- |
@@ -2287,8 +2291,9 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-zapotitlan-de-vadillo-justicia-civica` | REGLAMENTO DE BANDO DE POLICÍA Y BUEN GOBIERNO PARA EL MUNICIPIO DE ZAPOTITLÁN DE VADILLO, JALISCO (Municipio de Zapotitlán de Vadillo, Jalisco) | pilar-02, pilar-06 | 18 | 0 | [mun-zapotitlan-de-vadillo-justicia-civica.md](./markdown/jalisco/municipio-zapotitlan-de-vadillo/mun-zapotitlan-de-vadillo-justicia-civica.md) |
 | `mun-zapotitlan-de-vadillo-adquisiciones` | REGLAMENTO DE ADQUISICIONES, ENAJENACIONES, ARRENDAMIENTOS Y CONTRATACIONES – ZAPOTITLÁN DE VADILLO (Municipio de Zapotitlán de Vadillo, Jalisco) | pilar-02 | 48 | 0 | [mun-zapotitlan-de-vadillo-adquisiciones.md](./markdown/jalisco/municipio-zapotitlan-de-vadillo/mun-zapotitlan-de-vadillo-adquisiciones.md) |
 | `mun-zapotitlan-de-vadillo-condiciones-trabajo` | CONDICIONES GENERALES DE TRABAJO (Municipio de Zapotitlán de Vadillo, Jalisco) | pilar-07 | 12 | 0 | [mun-zapotitlan-de-vadillo-condiciones-trabajo.md](./markdown/jalisco/municipio-zapotitlan-de-vadillo/mun-zapotitlan-de-vadillo-condiciones-trabajo.md) |
+| `mun-zapotitlan-de-vadillo-presupuesto-egresos` | PRESUPUESTO DE EGRESOS 2025 (Municipio de Zapotitlán de Vadillo, Jalisco) | pilar-02, pilar-11 | 13 | 0 | [mun-zapotitlan-de-vadillo-presupuesto-egresos.md](./markdown/jalisco/municipio-zapotitlan-de-vadillo/mun-zapotitlan-de-vadillo-presupuesto-egresos.md) |
 
-### `jalisco/municipio-zapotlan-del-rey` (8)
+### `jalisco/municipio-zapotlan-del-rey` (9)
 
 | ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
 | :--- | :--- | :--- | ---: | ---: | :--- |
@@ -2300,6 +2305,7 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-zapotlan-del-rey-justicia-civica` | Reglamento de Policía y Buen Gobierno (Municipio de Zapotlán del Rey, Jalisco) | pilar-02, pilar-06 | 45 | 0 | [mun-zapotlan-del-rey-justicia-civica.md](./markdown/jalisco/municipio-zapotlan-del-rey/mun-zapotlan-del-rey-justicia-civica.md) |
 | `mun-zapotlan-del-rey-adquisiciones` | Reglamento de Adquisiciones (Municipio de Zapotlán del Rey, Jalisco) | pilar-02 | 35 | 0 | [mun-zapotlan-del-rey-adquisiciones.md](./markdown/jalisco/municipio-zapotlan-del-rey/mun-zapotlan-del-rey-adquisiciones.md) |
 | `mun-zapotlan-del-rey-archivo` | Catalogo de disposicion y guia de archivo documental (Municipio de Zapotlán del Rey, Jalisco) | pilar-16 | 1 | 0 | [mun-zapotlan-del-rey-archivo.md](./markdown/jalisco/municipio-zapotlan-del-rey/mun-zapotlan-del-rey-archivo.md) |
+| `mun-zapotlan-del-rey-carrera-policial` | Reglamento de Seguridad Pública (Municipio de Zapotlán del Rey, Jalisco) | pilar-07 | 47 | 0 | [mun-zapotlan-del-rey-carrera-policial.md](./markdown/jalisco/municipio-zapotlan-del-rey/mun-zapotlan-del-rey-carrera-policial.md) |
 
 ### `jalisco/municipio-zapotlan-el-grande` (20)
 
@@ -2342,7 +2348,7 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-zapotlanejo-padron-licencias` | Reglamento de Comercio Ayuntamiento Constitucional de Zapotlanejo, Jalisco (Municipio de Zapotlanejo, Jalisco) | pilar-02, pilar-06 | 18 | 0 | [mun-zapotlanejo-padron-licencias.md](./markdown/jalisco/municipio-zapotlanejo/mun-zapotlanejo-padron-licencias.md) |
 | `mun-zapotlanejo-panteones` | Reglamento de Cementerios Ayuntamiento Constitucional de Zapotlanejo, Jalisco (Municipio de Zapotlanejo, Jalisco) | pilar-02, pilar-06 | 10 | 0 | [mun-zapotlanejo-panteones.md](./markdown/jalisco/municipio-zapotlanejo/mun-zapotlanejo-panteones.md) |
 | `mun-zapotlanejo-aseo` | Reglamento del Servicio y Aseo Público Ayuntamiento Constitucional de Zapotlanejo, Jalisco (Municipio de Zapotlanejo, Jalisco) | pilar-02, pilar-06 | 11 | 0 | [mun-zapotlanejo-aseo.md](./markdown/jalisco/municipio-zapotlanejo/mun-zapotlanejo-aseo.md) |
-| `mun-zapotlanejo-justicia-civica` | Reglamento de Policía y Buen Gobierno Ayuntamiento Constitucional de Zapotlanejo, Jalisco (Municipio de Zapotlanejo, Jalisco) | pilar-02, pilar-06 | 16 | 0 | [mun-zapotlanejo-justicia-civica.md](./markdown/jalisco/municipio-zapotlanejo/mun-zapotlanejo-justicia-civica.md) |
+| `mun-zapotlanejo-justicia-civica` | Bando de Policía o Reglamento de Justicia Cívica (Municipio de Zapotlanejo, Jalisco) | pilar-02, pilar-06 | 6 | 0 | [mun-zapotlanejo-justicia-civica.md](./markdown/jalisco/municipio-zapotlanejo/mun-zapotlanejo-justicia-civica.md) |
 | `mun-zapotlanejo-adquisiciones` | Reglamento de Adquisiciones para el Municipio de Zapotlanejo, Jalisco (Municipio de Zapotlanejo, Jalisco) | pilar-02 | 18 | 0 | [mun-zapotlanejo-adquisiciones.md](./markdown/jalisco/municipio-zapotlanejo/mun-zapotlanejo-adquisiciones.md) |
 | `mun-zapotlanejo-carrera-policial` | Reglamento Interno de la Dirección de la Policía Preventiva Municipal Ayuntamiento Constitucional de Zapotlanejo, Jalisco (Municipio de Zapotlanejo, Jalisco) | pilar-07 | 27 | 0 | [mun-zapotlanejo-carrera-policial.md](./markdown/jalisco/municipio-zapotlanejo/mun-zapotlanejo-carrera-policial.md) |
 

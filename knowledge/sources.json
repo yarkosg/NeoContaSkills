@@ -30913,13 +30913,14 @@
     },
     {
       "id": "mun-zapotlanejo-justicia-civica",
-      "title": "Reglamento de Policía y Buen Gobierno Ayuntamiento Constitucional de Zapotlanejo, Jalisco (Municipio de Zapotlanejo, Jalisco)",
+      "title": "Bando de Policía o Reglamento de Justicia Cívica (Municipio de Zapotlanejo, Jalisco)",
       "scope": "jalisco",
       "authority": "Ayuntamiento de Zapotlanejo",
       "fetch_mode": "municipal",
-      "url": "http://www.ordenjuridico.gob.mx/./Documentos/Estatal/Jalisco/Todos los Municipios/wo50230.pdf",
-      "pagina_oficial": "http://www.ordenjuridico.gob.mx/fichaOrdenamiento.php?idArchivo=50230&ambito=MUNICIPAL",
-      "origen": "compendio-federal",
+      "url": "https://zapotlanejo.gob.mx/transparencia/archivos/Notificaci%C3%B3n%20de%20Acuerdos%20Sesi%C3%B3n%2023%20Ordinaria%20144%20al%20153.pdf",
+      "pagina_oficial": "https://zapotlanejo.gob.mx/transparencia/archivos.php?id=90&art=2",
+      "origen": "portal",
+      "anio": 2026,
       "topics": [
         "justicia-civica",
         "municipio"
@@ -32771,13 +32772,14 @@
     },
     {
       "id": "mun-tlajomulco-de-zuniga-justicia-civica",
-      "title": "Bando de Policía y Buen Gobierno del Municipio de Tlajomulco de Zúñiga, Jalisco (Municipio de Tlajomulco de Zúñiga, Jalisco)",
+      "title": "Reglamento de Orden y Justicia Cívica para el Municipio de Tlajomulco de Zúñiga, Jalisco. (Municipio de Tlajomulco de Zúñiga, Jalisco)",
       "scope": "jalisco",
       "authority": "Ayuntamiento de Tlajomulco de Zúñiga",
       "fetch_mode": "municipal",
-      "url": "http://www.ordenjuridico.gob.mx/./Documentos/Estatal/Jalisco/Todos los Municipios/wo50103.pdf",
-      "pagina_oficial": "http://www.ordenjuridico.gob.mx/fichaOrdenamiento.php?idArchivo=50103&ambito=MUNICIPAL",
-      "origen": "compendio-federal",
+      "url": "http://www.tlajomulco.gob.mx/sites/default/files/transparencia/exposicionmotivos/15IVExpMotivosReglamentodeOrdenJusticiaCivica2024-2027.pdf",
+      "pagina_oficial": "https://transparencia.tlajomulco.gob.mx/transparencia/articulo-15/Exposicion-motivos",
+      "origen": "portal",
+      "anio": 2024,
       "topics": [
         "justicia-civica",
         "municipio"
@@ -33238,6 +33240,126 @@
       "category": "municipio-zapopan",
       "pillars": [
         "pilar-09"
+      ]
+    },
+    {
+      "id": "mun-degollado-archivo",
+      "title": "Cuadro de Clasificación Archivística 2024 – 2027. (Municipio de Degollado, Jalisco)",
+      "scope": "jalisco",
+      "authority": "Ayuntamiento de Degollado",
+      "fetch_mode": "municipal",
+      "url": "https://degollado.gob.mx/wp-content/uploads/2025/09/Cuadro-de-Clasificacion-Archivistica.pdf",
+      "pagina_oficial": "https://degollado.gob.mx/articulo-8/",
+      "origen": "portal",
+      "anio": 2024,
+      "topics": [
+        "archivo",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-degollado",
+      "pillars": [
+        "pilar-16"
+      ]
+    },
+    {
+      "id": "mun-el-grullo-estacionamientos",
+      "title": "Reglamento de Estacionamientos del Municipio de El Grullo, Jalisco (Municipio de El Grullo, Jalisco)",
+      "scope": "jalisco",
+      "authority": "Ayuntamiento de El Grullo",
+      "fetch_mode": "municipal",
+      "url": "https://elgrullo.gob.mx/Documentos/Ordenamientos/20100405rgl_org_730418ab-e127-4d0d-ae0c-b30019cdcf30.pdf",
+      "pagina_oficial": "https://elgrullo.gob.mx/Reglamentos.aspx",
+      "origen": "portal",
+      "topics": [
+        "estacionamientos",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-el-grullo",
+      "pillars": [
+        "pilar-02",
+        "pilar-06"
+      ]
+    },
+    {
+      "id": "mun-zapotitlan-de-vadillo-presupuesto-egresos",
+      "title": "PRESUPUESTO DE EGRESOS 2025 (Municipio de Zapotitlán de Vadillo, Jalisco)",
+      "scope": "jalisco",
+      "authority": "Ayuntamiento de Zapotitlán de Vadillo",
+      "fetch_mode": "municipal",
+      "url": "https://app-sapumu.sfo2.digitaloceanspaces.com/zapotitlan/content/2025/05/7111/lqqBClcr6z.xlsx",
+      "pagina_oficial": "https://zapotitlandevadillo.gob.mx/municipio/transparencias",
+      "origen": "portal",
+      "anio": 2025,
+      "alojado_en": "app-sapumu.sfo2.digitaloceanspaces.com",
+      "topics": [
+        "presupuesto-egresos",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-zapotitlan-de-vadillo",
+      "pillars": [
+        "pilar-02",
+        "pilar-11"
+      ]
+    },
+    {
+      "id": "mun-lagos-de-moreno-adquisiciones",
+      "title": "Reglamento de Compras Gubernamentales, Enajenaciones y Contrataciones de Servicios del Municipio de Lagos de Moreno Jalisco. Reglamento de Compras Gubernamentales, Enajenaciones y Contrataciones de Servicios del Municipi (Municipio de Lagos de Moreno, Jalisco)",
+      "scope": "jalisco",
+      "authority": "Ayuntamiento de Lagos de Moreno",
+      "fetch_mode": "municipal",
+      "url": "https://ldm.gob.mx/transparencia/descarga/3104/reglamento/37377/reglamento-de-compras-gubernamentales-enajenaciones-y-contrataciones-de-servicios-del-municipio-de-lagos-de-moreno-jalisco.pdf",
+      "pagina_oficial": "https://ldm.gob.mx/transparencia/cimtra-2/",
+      "origen": "portal",
+      "topics": [
+        "adquisiciones",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-lagos-de-moreno",
+      "pillars": [
+        "pilar-02"
+      ]
+    },
+    {
+      "id": "mun-lagos-de-moreno-archivo",
+      "title": "Manual de Servicios - Dirección General de Archivo Municipal 2024-2027 Manual de Servicios - Dirección General de Archivo Municipal 2024-2027 (Municipio de Lagos de Moreno, Jalisco)",
+      "scope": "jalisco",
+      "authority": "Ayuntamiento de Lagos de Moreno",
+      "fetch_mode": "municipal",
+      "url": "https://ldm.gob.mx/transparencia/descarga/5583/2024-2027/80284/manual-de-servicios-direccion-general-de-archivo-municipal-2024-2027-2.pdf",
+      "pagina_oficial": "https://ldm.gob.mx/transparencia/articulo-8/",
+      "origen": "portal",
+      "anio": 2024,
+      "topics": [
+        "archivo",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-lagos-de-moreno",
+      "pillars": [
+        "pilar-16"
+      ]
+    },
+    {
+      "id": "mun-zapotlan-del-rey-carrera-policial",
+      "title": "Reglamento de Seguridad Pública (Municipio de Zapotlán del Rey, Jalisco)",
+      "scope": "jalisco",
+      "authority": "Ayuntamiento de Zapotlán del Rey",
+      "fetch_mode": "municipal",
+      "url": "https://transparencia.info.jalisco.gob.mx/sites/default/files//Reglamento%20de%20Seguridad%20P%C3%BAblica.pdf",
+      "pagina_oficial": "https://transparencia.info.jalisco.gob.mx/transparencia/municipio/263",
+      "origen": "ficha-estatal",
+      "topics": [
+        "carrera-policial",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-zapotlan-del-rey",
+      "pillars": [
+        "pilar-07"
       ]
     }
   ]
