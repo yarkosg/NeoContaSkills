@@ -59,7 +59,7 @@ class TestExportPlatforms(unittest.TestCase):
                 self.assertIsNone(validate_repo.LOCAL_USER_PATH_RE.search(skill_zip_text))
 
                 ref_entries = [n for n in names if n.startswith("references/") and n.endswith(".md")]
-                self.assertEqual(len(ref_entries), 11)
+                self.assertEqual(len(ref_entries), 12)
                 self.assertIn("resources/checklist-auditoria-jalisco.md", names)
                 self.assertIn("resources/fuentes-oficiales-index.md", names)
                 self.assertIn("resources/schemas/grp-audit-input.schema.json", names)

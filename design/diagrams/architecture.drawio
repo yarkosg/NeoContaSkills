@@ -47,7 +47,7 @@
         <mxCell id="playbooks" value="Playbooks por Rol: Contador | Tesorero | Director de Obra | Desarrollador" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="layer-skill">
           <mxGeometry x="20" y="135" width="600" height="45" as="geometry" />
         </mxCell>
-        <mxCell id="refs-box" value="11 Referencias Modulares (Progressive Disclosure):&#10;CONAC/LGCG/LDF/LCF | ASEJ/Jalisco | SAT/Patrimonio/SEvAC | Deuda/RPU | Tesoreria | IPEJAL/Nomina | Control Interno/Entes/Periodos | PbR/FAIS/Inmuebles/Almacen | LGRA/FIEL/Multi-Ejercicio | Saneamiento y Atipicos" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;" vertex="1" parent="layer-skill">
+        <mxCell id="refs-box" value="12 Referencias Modulares (Progressive Disclosure):&#10;CONAC/LGCG/LDF/LCF | ASEJ/Jalisco | Municipios (Ingresos/Tesoreria/Agua/Catastro) | SAT/Patrimonio/SEvAC | Deuda/RPU | Tesoreria | IPEJAL/Nomina | Control Interno/Entes/Periodos | PbR/FAIS/Inmuebles/Almacen | LGRA/FIEL/Multi-Ejercicio | Saneamiento y Atipicos" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;" vertex="1" parent="layer-skill">
           <mxGeometry x="20" y="195" width="600" height="70" as="geometry" />
         </mxCell>
 
@@ -63,16 +63,16 @@
         </mxCell>
 
         <!-- Capa 3 Izq: Banco Normativo -->
-        <mxCell id="layer-knowledge" value="Banco Normativo Oficial Actualizable (knowledge/ + sync_normativa.py + query_normativa.py)" style="swimlane;startSize=30;fillColor=#e1d5e7;strokeColor=#9673a6;fontStyle=1;rounded=1;" vertex="1" parent="1">
+        <mxCell id="layer-knowledge" value="Banco Normativo Oficial Actualizable (knowledge/ + sync_normativa.py + update_jalisco.py + query_normativa.py)" style="swimlane;startSize=30;fillColor=#e1d5e7;strokeColor=#9673a6;fontStyle=1;rounded=1;" vertex="1" parent="1">
           <mxGeometry x="40" y="530" width="640" height="260" as="geometry" />
         </mxCell>
-        <mxCell id="sources-box" value="107 Fuentes Oficiales Verificadas (sources.json):&#10;79 CONAC (NOR_*, CLDF, MIF) | 8 ASEJ (PDF/XLSX/XLS) | 7 Leyes Diputados | 13 Portales (CONAC, ASEJ, Congreso Jal., Info Jal., SNCF, DOF, SAT, SHCP, INEGI, Bienestar, ITEI, IPEJAL)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#9673a6;" vertex="1" parent="layer-knowledge">
+        <mxCell id="sources-box" value="1,646 Fuentes Oficiales Registradas (sources.json):&#10;Federal (CONAC, Diputados, DOF, SHCP, ASF) | SAT | SEvAC | Jalisco (Congreso, ASEJ, Periodico Oficial)&#10;125 municipios, cada uno en jalisco/municipio-&amp;lt;slug&amp;gt;/ (32 tipos de norma; ingresos en 125, catastro en 123, por ejercicio)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#9673a6;" vertex="1" parent="layer-knowledge">
           <mxGeometry x="20" y="45" width="600" height="65" as="geometry" />
         </mxCell>
-        <mxCell id="pipeline-box" value="sync_normativa.py: 11 Categorias (&lt;scope&gt;/&lt;category&gt;/) -&gt; PDF + 1:1 Markdown + PNG + CATALOG.md + FTS5 (sin tildes)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#9673a6;" vertex="1" parent="layer-knowledge">
+        <mxCell id="pipeline-box" value="update_jalisco.py: listado del Congreso + Periodico Oficial dia por dia -&gt; version nueva -&gt; controles -&gt; registra o revierte&#10;sync_normativa.py: PDF / OCR -&gt; Markdown + PNG + CATALOG.md + FTS5 (sin tildes)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#9673a6;" vertex="1" parent="layer-knowledge">
           <mxGeometry x="20" y="125" width="600" height="55" as="geometry" />
         </mxCell>
-        <mxCell id="query-box" value="query_normativa.py (--list --pillar | FTS5 remove_diacritics 2 | --read --page | --article URL/SHA256)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="layer-knowledge">
+        <mxCell id="query-box" value="query_normativa.py (--list --pillar | FTS5 remove_diacritics 2 | --read --page | --article URL/SHA256 | AVISO DE VIGENCIA)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="layer-knowledge">
           <mxGeometry x="20" y="195" width="600" height="45" as="geometry" />
         </mxCell>
 
@@ -83,10 +83,10 @@
         <mxCell id="guardrails-box" value="Fundamentacion Oficial Exacta y Anti-Slop (Ficha 5 elementos + Matriz Trazabilidad)&#10;Verificado | Inferencia | [NO VERIFICADO EN FUENTE OFICIAL] + Bloqueo Obligatorio" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b85450;" vertex="1" parent="layer-qa">
           <mxGeometry x="20" y="45" width="600" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="validator-box" value="tests/validate_repo.py + unittest (audit_grp, sync_normativa, export_platforms, new_item)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b85450;" vertex="1" parent="layer-qa">
+        <mxCell id="validator-box" value="tests/validate_repo.py + unittest (audit_grp, sync_normativa, update_jalisco, export_platforms, new_item)&#10;GitHub Actions: validate.yml (push/PR) | actualizar-normativa.yml (lunes; diario 1 dic - 10 feb): main o issue" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b85450;" vertex="1" parent="layer-qa">
           <mxGeometry x="20" y="120" width="600" height="55" as="geometry" />
         </mxCell>
-        <mxCell id="evals-box" value="tests/evals/: 28 Casos Trampa y Citas Verificadas (Triggering, Citas Exactas, Anti-Slop, 4 Roles) + Hard-Fail Rubric" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="layer-qa">
+        <mxCell id="evals-box" value="tests/evals/: 32 Casos Trampa y Citas Verificadas (Triggering, Citas Exactas, Anti-Slop, 4 Roles) + Hard-Fail Rubric" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="layer-qa">
           <mxGeometry x="20" y="190" width="600" height="50" as="geometry" />
         </mxCell>
 

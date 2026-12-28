@@ -13,6 +13,7 @@ import threading
 import unittest
 import zipfile
 from pathlib import Path
+from unittest import mock
 
 import pymupdf
 
@@ -329,6 +330,102 @@ class TestSyncNormativaPipeline(unittest.TestCase):
             art999 = query_normativa.extract_article(root, "ley-articulos", "999")
             self.assertFalse(art999["found"])
             self.assertIn("NO ENCONTRADO EN FUENTE OFICIAL LOCAL", art999["message"])
+
+
+class TestSyncRechazaPdfFalso(unittest.TestCase):
+    def test_html_de_error_servido_como_pdf_no_pisa_la_norma(self) -> None:
+        with self.assertRaises(RuntimeError):
+            sync_normativa.require_pdf(b"<!DOCTYPE html><html>Documento no disponible</html>", "http://x/ley.pdf")
+        sync_normativa.require_pdf(build_sample_pdf("v1"), "http://x/ley.pdf")
+
+    def test_descarga_cortada_se_reintenta(self) -> None:
+        pedidas: list[str] = []
+
+        class H(http.server.BaseHTTPRequestHandler):
+            def log_message(self, *a) -> None:
+                return
+
+            def do_GET(self) -> None:
+                pedidas.append(self.path)
+                self.send_response(200)
+                self.send_header("Content-Length", "10")
+                self.end_headers()
+                self.wfile.write(b"0123456789" if len(pedidas) > 1 else b"0123")
+
+        with http.server.HTTPServer(("127.0.0.1", 0), H) as srv:
+            threading.Thread(target=srv.serve_forever, kwargs={"poll_interval": 0.02}, daemon=True).start()
+            try:
+                _, _, body = sync_normativa.http_fetch(f"http://127.0.0.1:{srv.server_address[1]}/x", timeout=5, max_retries=2)
+            finally:
+                srv.shutdown()
+        self.assertEqual((body, len(pedidas)), (b"0123456789", 2))
+
+    def test_ocr_lee_en_orden_la_hoja_que_el_pdf_declara_girada(self) -> None:
+        """Con /Rotate, las palabras salian agrupadas por columna: 'caja. caja. caja. la la la'."""
+        lineas = [f"Articulo {i}. Los locatarios pagan la cuota en la caja." for i in range(1, 6)]
+        with pymupdf.open() as recto, pymupdf.open() as girado, tempfile.TemporaryDirectory() as tmp:
+            hoja = recto.new_page()
+            for i, linea in enumerate(lineas):
+                hoja.insert_text((72, 90 + i * 30), linea, fontsize=12)
+            foto = hoja.get_pixmap(matrix=pymupdf.Matrix(3, 3).prerotate(270))
+            for rotacion in (90, 0):
+                pagina = girado.new_page(width=842, height=595)
+                pagina.insert_image(pagina.rect, pixmap=foto)
+                pagina.set_rotation(rotacion)
+            ruta = Path(tmp) / "g.pdf"
+            girado.save(ruta)
+            with mock.patch.object(sync_normativa, "OCR_MAX_WORKERS", 2):
+                declarada, _ = sync_normativa.ocr_pages(ruta)
+                [enderezada] = sync_normativa.ocr_pages(ruta, 90, [1])
+        for texto in (declarada, enderezada):
+            self.assertEqual([" ".join(x.split()) for x in texto.splitlines() if x.strip()], lineas)
+
+    def test_limpieza_de_ocr_libera_encabezados_de_articulo(self) -> None:
+        limpia = {
+            "PS ATVO    Artículo 32.- El Municipio percibirá": "Artículo 32.- El Municipio percibirá",
+            "ÑGOBIERNO   Artículo 8. El funcionario": "Artículo 8. El funcionario",
+            "AS X¿z   Artículo  56.-  Los derechos": "Artículo  56.-  Los derechos",
+            "precisan en el artículo 10-A de la Ley": "precisan en el artículo 10-A de la Ley",
+            "conforme al   Artículo 12 de esta Ley": "conforme al  Artículo 12 de esta Ley",
+        }
+        for crudo, esperado in limpia.items():
+            with self.subTest(crudo=crudo):
+                self.assertEqual(sync_normativa.clean_ocr_text(crudo), esperado)
+
+    def test_retranscribe_aunque_no_se_pueda_borrar_la_carpeta_de_capturas(self) -> None:
+        """OneDrive marca las carpetas como solo lectura y Windows niega rmdir."""
+        with tempfile.TemporaryDirectory() as tmp:
+            pdf, md, imgs = Path(tmp) / "a.pdf", Path(tmp) / "a.md", Path(tmp) / "img"
+            pdf.write_bytes(build_sample_pdf("v2"))
+            imgs.mkdir()
+            (imgs / "vieja.png").write_bytes(b"x")
+            src = {"id": "a", "title": "A", "scope": "jalisco", "authority": "x", "url": "https://x"}
+            with mock.patch("os.rmdir", side_effect=PermissionError(5, "Acceso denegado")):
+                sync_normativa.process_pdf_to_md_and_images(pdf, md, imgs, src, "0" * 64, "2026-12-22T00:00:00Z")
+            self.assertTrue(md.exists())
+            self.assertFalse((imgs / "vieja.png").exists())
+
+    def test_normas_de_portales_municipales_no_se_piden_desde_aqui(self) -> None:
+        """update_municipal.py las revisa con robots.txt y pausa por servidor; aqui no se toca su servidor."""
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "knowledge").mkdir()
+            src = {
+                "id": "mun-tala-rastro", "title": "Rastro", "scope": "jalisco", "category": "municipio-tala", "pillars": ["pilar-02"],
+                "authority": "x", "fetch_mode": "municipal", "url": "https://tala.gob.mx/rastro.pdf", "enabled": True,
+            }
+            (root / "knowledge" / "sources.json").write_text(json.dumps({"schema_version": "1.0.0", "sources": [src]}), encoding="utf-8")
+            with mock.patch("sync_normativa.http_fetch", side_effect=AssertionError("no debe pedirse")):
+                for solo_revisar in (True, False):
+                    r = sync_normativa.sync_sources(root, check_only=solo_revisar, reindex=False)
+                    self.assertEqual([x["status"] for x in r["results"]], ["municipal"])
+
+    def test_hash_del_idioma_ocr_tiene_forma_valida(self) -> None:
+        self.assertRegex(sync_normativa.TESSDATA_SHA256, r"^[0-9a-f]{64}$")
+
+    def test_limpieza_de_ocr_quita_membrete_y_huecos(self) -> None:
+        crudo = "GOBIERNO        c) Plurifamiliar vertical:                      $5.71\n   \n LEGISLATIVOPODER    4.- Concreto:    $95.38\n |\n"
+        self.assertEqual(sync_normativa.clean_ocr_text(crudo), "c) Plurifamiliar vertical:  $5.71\n4.- Concreto:  $95.38")
 
 
 if __name__ == "__main__":

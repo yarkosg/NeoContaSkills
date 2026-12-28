@@ -19,6 +19,18 @@ Repositorio local versionado con copias PDF, transcripciones a Markdown, captura
   python scripts/sync_normativa.py --scope federal
   python scripts/sync_normativa.py --id lgcg
   ```
+- **Actualizar las leyes de Jalisco (estatales y de los municipios del listado del Congreso) contra el listado vigente del Congreso y el Periódico Oficial:**
+  ```bash
+  python scripts/update_jalisco.py --check-only   # qué cambió, sin escribir
+  python scripts/update_jalisco.py                # descarga, controla y registra
+  ```
+  Termina con código 0 (al día), 3 (alguna norma requiere revisión y conserva su versión anterior) o 1 (no se pudo verificar). Lo ejecuta también el flujo `.github/workflows/actualizar-normativa.yml`.
+- **Actualizar las normas municipales de los 125 municipios desde sus portales y el compendio oficial:**
+  ```bash
+  python scripts/update_municipal.py --resumen <archivo.md>
+  python scripts/update_municipal.py --municipio <slug>   # revisa uno
+  ```
+  Cada portal tiene tiempo límite y reintentos acotados. Solo se guarda texto que nombra al municipio (o avisa cuando no lo hace), trata la materia del título y no es reforma, iniciativa ni lista de personas. Lo ejecuta el flujo de GitHub Actions los miércoles.
 - **Listar documentos por pilar o categoría (sin saturar contexto):**
   ```bash
   python scripts/query_normativa.py --list --pillar pilar-01
@@ -30,11 +42,13 @@ Repositorio local versionado con copias PDF, transcripciones a Markdown, captura
   python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
   ```
 
-## 2. Estructura AI-First (11 Categorías Temáticas + `CATALOG.md`)
+## 2. Estructura AI-First (11 Categorías Temáticas, una por Municipio y `CATALOG.md`)
 
 - `CATALOG.md`: Índice maestro autogenerado por pilar (`pilar-01`..`pilar-16`, `saneamiento`, `atipicos`) y por categoría.
-- `sources.json`: Catálogo declarativo de **139 fuentes oficiales verificadas** con `category` y `pillars`.
-- `manifest.json`: Trazabilidad de última versión (`ETag`, `Last-Modified`, `SHA-256`, `retrieved_at`, `pages`, `captures_count`, `status`).
+- `sources.json`: Catálogo declarativo de **1,646 fuentes oficiales registradas** con `category` y `pillars`. Además de los modos de descarga directa admite `periodico` (ejemplar del Periódico Oficial de Jalisco: OCR si es ley, ficha sin cifras si es tabla catastral) y `manual` (transcripción hecha una vez porque la fuente solo publica `.doc`; el sincronizador no la toca).
+- `municipios-jalisco.json`: Municipios que mantiene `update_jalisco.py`, con su nombre oficial. Cada uno tiene su propia categoría `jalisco/municipio-<slug>/`. Son 125.
+- `cobertura-municipal.json` y `COBERTURA-MUNICIPAL.md`: estado de cada municipio y tipo de norma (texto guardado, solo enlace o no localizado, con motivo). Los genera `update_municipal.py`; no se editan a mano.
+- `manifest.json`: Trazabilidad de última versión (`ETag`, `Last-Modified`, `SHA-256`, `retrieved_at`, `pages`, `captures_count`, `status`). La clave `jalisco` guarda la última verificación, hasta qué día se revisó el Periódico Oficial y las reformas que el Congreso aún no consolida.
 - `pdfs/<scope>/<category>/<id>.pdf`: Copia local vigente en PDF (descarga directa o conversión archivística de HTML mediante `pymupdf.Story`).
 - `markdown/<scope>/<category>/<id>.md`: **Transcripción 1:1 en Markdown por cada PDF** (paginada `<!-- page: N -->` con tablas extraídas, enlaces a capturas y fichas de plantillas Excel ASEJ). Validada automáticamente por `tests/validate_repo.py` y versionada en Git para lectura offline inmediata.
 - `datasets/oficiales/<scope>/<category>/`: Plantillas oficiales binarias (`.xlsx` / `.xls` de ASEJ).

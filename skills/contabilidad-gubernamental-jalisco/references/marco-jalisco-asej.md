@@ -21,7 +21,7 @@
 
 ### 2.1 Hacienda Municipal y Presupuesto
 - **Ley de Hacienda Municipal del Estado de Jalisco** y **Leyes de Ingresos Municipales anuales:** Regulan cuotas, tarifas, bases gravables y tasas de predial, transmisiones patrimoniales, derechos de agua/alcantarillado, licencias de giro/construcción, productos y aprovechamientos.
-  - *Regla de veracidad:* Cada municipio y cada ejercicio tiene su propia Ley de Ingresos aprobada por el Congreso de Jalisco. Prohibido asumir tasas sin consultar la Ley de Ingresos vigente del municipio y ejercicio.
+  - *Regla de veracidad:* Cada municipio y cada ejercicio tiene su propia Ley de Ingresos aprobada por el Congreso de Jalisco. Prohibido asumir tasas sin consultar la Ley de Ingresos vigente del municipio y ejercicio. Las leyes de ingresos de los 125 municipios y las tablas catastrales de 123, las normas municipales de los 125 municipios (32 tipos; 108 con al menos una norma) y las normas estatales de agua y catastro están en [municipios-jalisco.md](./municipios-jalisco.md).
 - **Ley del Presupuesto, Contabilidad y Gasto Público del Estado de Jalisco:** Rige programación, presupuestación, ejercicio, adecuaciones, disciplina financiera y cierre presupuestal en el ámbito estatal y supletorio municipal.
 
 ### 2.2 Obra Pública en Jalisco

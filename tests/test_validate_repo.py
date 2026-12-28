@@ -19,13 +19,15 @@ import validate_repo  # noqa: E402
 
 
 def _seed_base(root: Path, include_agents_md: bool = True) -> None:
-    rels = ["CLAUDE.md", "GEMINI.md", ".agents/skills.json", ".agents/plugins.json", "knowledge/sources.json"]
+    rels = ["CLAUDE.md", "GEMINI.md", ".agents/skills.json", ".agents/plugins.json"]
+    rels += ["knowledge/sources.json", "knowledge/municipios-jalisco.json"]
     if include_agents_md:
         rels.append("AGENTS.md")
     for rel in rels:
         dst = root / rel
         dst.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(REPO_ROOT / rel, dst)
+    (root / "knowledge" / "cobertura-municipal.json").write_text('{"municipios": {}}\n', encoding="utf-8")
     (root / "knowledge" / "manifest.json").write_text(
         '{"schema_version": "1.0.0", "updated_at": null, "sources": {}}\n', encoding="utf-8"
     )
@@ -35,6 +37,44 @@ class TestValidateRepoAndScaffolding(unittest.TestCase):
     def test_real_repo_passes_validation(self) -> None:
         errors = validate_repo.validate_repo(REPO_ROOT)
         self.assertEqual(errors, [], f"Errores inesperados: {errors}")
+
+    def test_norma_municipal_fuera_de_la_carpeta_de_su_municipio_se_rechaza(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            _seed_base(root)
+            path = root / "knowledge" / "sources.json"
+            cfg = json.loads(path.read_text(encoding="utf-8"))
+            base = {"title": "x", "scope": "jalisco", "authority": "x", "url": "https://x", "enabled": True, "pillars": ["pilar-02"]}
+            cfg["sources"] = [
+                {**base, "id": "mun-bolanos-ingresos-2026", "fetch_mode": "pdf", "category": "municipio-bolanos"},
+                {**base, "id": "mun-tonala-catastro-2026", "fetch_mode": "periodico", "category": "municipio-tonala"},
+                {**base, "id": "mun-zapopan-ingresos-2026", "fetch_mode": "pdf", "category": "municipio-tonala"},
+            ]
+            path.write_text(json.dumps(cfg), encoding="utf-8")
+            errores = [e for e in validate_repo.validate_repo(root) if "mun-" in e]
+            self.assertEqual(len(errores), 1)
+            self.assertIn("mun-zapopan-ingresos-2026", errores[0])
+
+    def test_norma_tomada_de_un_portal_municipal_declara_de_donde_salio(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            _seed_base(root)
+            path = root / "knowledge" / "sources.json"
+            cfg = json.loads(path.read_text(encoding="utf-8"))
+            base = {
+                "title": "x", "scope": "jalisco", "authority": "x", "url": "https://x", "enabled": True, "pillars": ["pilar-02"],
+                "fetch_mode": "municipal", "category": "municipio-tala",
+            }
+            cfg["sources"] = [
+                {**base, "id": "mun-tala-rastro", "pagina_oficial": "https://tala.gob.mx/reglamentos", "origen": "portal"},
+                {**base, "id": "mun-tala-mercados", "origen": "portal"},
+                {**base, "id": "mun-tala-aseo", "pagina_oficial": "https://tala.gob.mx/reglamentos", "origen": "buscador"},
+            ]
+            path.write_text(json.dumps(cfg), encoding="utf-8")
+            errores = [e for e in validate_repo.validate_repo(root) if "mun-" in e]
+            self.assertEqual(len(errores), 2)
+            self.assertIn("mun-tala-mercados", errores[0])
+            self.assertIn("mun-tala-aseo", errores[1])
 
     def test_detects_placeholder_slop_and_broken_link(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:

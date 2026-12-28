@@ -1,0 +1,275 @@
+{
+  "schema_version": "1.0.0",
+  "_nota": "Municipios que mantienen scripts/update_jalisco.py y scripts/update_municipal.py, con el nombre oficial que usa el Congreso del Estado. Para agregar uno: escribirlo aqui y correr update_jalisco.py --desde con la fecha de periodico_desde. fichas: numero del ayuntamiento en transparencia.info.jalisco.gob.mx/transparencia/municipio/. semillas: paginas o listas publicas del portal oficial que el rastreo no encuentra solo, o su direccion vigente cuando el directorio estatal guarda una que ya no responde; '#archivos=' declara la carpeta de los nombres de archivo sueltos. excluidos: archivos oficiales que se revisaron a mano y no contienen la norma que anuncian, con su motivo.",
+  "periodico_desde": "2025-12-01",
+  "municipios": [
+    "Acatic",
+    "Acatlán de Juárez",
+    "Ahualulco de Mercado",
+    "Amacueca",
+    "Amatitán",
+    "Ameca",
+    "Arandas",
+    "Atemajac de Brizuela",
+    "Atengo",
+    "Atenguillo",
+    "Atotonilco el Alto",
+    "Atoyac",
+    "Autlán de Navarro",
+    "Ayotlán",
+    "Ayutla",
+    "Bolaños",
+    "Cabo Corrientes",
+    "Cañadas de Obregón",
+    "Casimiro Castillo",
+    "Chapala",
+    "Chimaltitán",
+    "Chiquilistlán",
+    "Cihuatlán",
+    "Cocula",
+    "Colotlán",
+    "Concepción de Buenos Aires",
+    "Cuautitlán de García Barragán",
+    "Cuautla",
+    "Cuquío",
+    "Degollado",
+    "Ejutla",
+    "El Arenal",
+    "El Grullo",
+    "El Limón",
+    "El Salto",
+    "Encarnación de Díaz",
+    "Etzatlán",
+    "Gómez Farías",
+    "Guachinango",
+    "Guadalajara",
+    "Hostotipaquillo",
+    "Huejúcar",
+    "Huejuquilla el Alto",
+    "Ixtlahuacán de los Membrillos",
+    "Ixtlahuacán del Río",
+    "Jalostotitlán",
+    "Jamay",
+    "Jesús María",
+    "Jilotlán de los Dolores",
+    "Jocotepec",
+    "Juanacatlán",
+    "Juchitlán",
+    "La Barca",
+    "La Huerta",
+    "La Manzanilla de la Paz",
+    "Lagos de Moreno",
+    "Magdalena",
+    "Mascota",
+    "Mazamitla",
+    "Mexticacán",
+    "Mezquitic",
+    "Mixtlán",
+    "Ocotlán",
+    "Ojuelos de Jalisco",
+    "Pihuamo",
+    "Poncitlán",
+    "Puerto Vallarta",
+    "Quitupan",
+    "San Cristóbal de la Barranca",
+    "San Diego de Alejandría",
+    "San Gabriel",
+    "San Ignacio Cerro Gordo",
+    "San Juan de los Lagos",
+    "San Juanito de Escobedo",
+    "San Julián",
+    "San Marcos",
+    "San Martín de Bolaños",
+    "San Martín de Hidalgo",
+    "San Miguel el Alto",
+    "San Pedro Tlaquepaque",
+    "San Sebastián del Oeste",
+    "Santa María de los Ángeles",
+    "Santa María del Oro",
+    "Sayula",
+    "Tala",
+    "Talpa de Allende",
+    "Tamazula de Gordiano",
+    "Tapalpa",
+    "Tecalitlán",
+    "Techaluta de Montenegro",
+    "Tecolotlán",
+    "Tenamaxtlán",
+    "Teocaltiche",
+    "Teocuitatlán de Corona",
+    "Tepatitlán de Morelos",
+    "Tequila",
+    "Teuchitlán",
+    "Tizapán el Alto",
+    "Tlajomulco de Zúñiga",
+    "Tolimán",
+    "Tomatlán",
+    "Tonalá",
+    "Tonaya",
+    "Tonila",
+    "Totatiche",
+    "Tototlán",
+    "Tuxcacuesco",
+    "Tuxcueca",
+    "Tuxpan",
+    "Unión de San Antonio",
+    "Unión de Tula",
+    "Valle de Guadalupe",
+    "Valle de Juárez",
+    "Villa Corona",
+    "Villa Guerrero",
+    "Villa Hidalgo",
+    "Villa Purificación",
+    "Yahualica de González Gallo",
+    "Zacoalco de Torres",
+    "Zapopan",
+    "Zapotiltic",
+    "Zapotitlán de Vadillo",
+    "Zapotlán del Rey",
+    "Zapotlán el Grande",
+    "Zapotlanejo"
+  ],
+  "alias": {
+    "San Martín Hidalgo": "San Martín de Hidalgo",
+    "Ojuelos": "Ojuelos de Jalisco"
+  },
+  "fichas": {
+    "Ahualulco de Mercado": 33,
+    "Amacueca": 34,
+    "Amatitán": 35,
+    "Atoyac": 36,
+    "Cañadas de Obregón": 37,
+    "Casimiro Castillo": 38,
+    "Cocula": 288,
+    "Concepción de Buenos Aires": 40,
+    "El Arenal": 41,
+    "El Limón": 42,
+    "Gómez Farías": 44,
+    "Huejúcar": 46,
+    "Huejuquilla el Alto": 350,
+    "Ixtlahuacán del Río": 47,
+    "Jocotepec": 49,
+    "Juanacatlán": 273,
+    "La Manzanilla de la Paz": 51,
+    "Mascota": 52,
+    "Mazamitla": 272,
+    "Mexticacán": 53,
+    "Pihuamo": 54,
+    "Quitupan": 55,
+    "San Cristóbal de la Barranca": 56,
+    "San Diego de Alejandría": 57,
+    "San Gabriel": 338,
+    "San Juanito de Escobedo": 58,
+    "San Marcos": 59,
+    "San Martín de Bolaños": 279,
+    "Santa María del Oro": 282,
+    "Techaluta de Montenegro": 62,
+    "Tecolotlán": 347,
+    "Teocuitatlán de Corona": 64,
+    "Tequila": 294,
+    "Tizapán el Alto": 65,
+    "Totatiche": 67,
+    "Tototlán": 300,
+    "Tuxcueca": 68,
+    "Unión de Tula": 69,
+    "Villa Guerrero": 70,
+    "Yahualica de González Gallo": 301
+  },
+  "semillas": {
+    "Ameca": [
+      "https://ameca.gob.mx/municipio/transparencias"
+    ],
+    "Atengo": [
+      "https://transparencia.atengo.gob.mx/"
+    ],
+    "Atotonilco el Alto": [
+      "https://www.atotonilco.gob.mx/transparencia/reglamentos-vigentes"
+    ],
+    "El Arenal": [
+      "https://elarenaljalisco.gob.mx/municipio/transparencias"
+    ],
+    "El Salto": [
+      "https://api.portal.elsalto.gob.mx/public-normativity/5c1421275a419b173f9a31f7/getNormativityBlock",
+      "https://api.portal.elsalto.gob.mx/public-normativity/5c142dfc5a419b173f9a3263/getNormativityBlock",
+      "https://api.portal.elsalto.gob.mx/public-normativity/5c142e1e5a419b173f9a3267/getNormativityBlock",
+      "https://api.portal.elsalto.gob.mx/public-normativity/619e677bd539b424018ccc3f/getNormativityBlock"
+    ],
+    "Encarnación de Díaz": [
+      "https://transparencia.encarnaciondediaz.gob.mx/"
+    ],
+    "Guadalajara": [
+      "https://transparenciagdl.guadalajara.gob.mx/sites/default/files/html/reglamentos_federales_estatales_municipales.html?v=2"
+    ],
+    "Gómez Farías": [
+      "https://gomezfariasjal.gob.mx/transparencia/"
+    ],
+    "Huejuquilla el Alto": [
+      "https://huejuquillaelalto.gob.mx/municipio/transparencias"
+    ],
+    "Jamay": [
+      "https://www.jamay.gob.mx/transparencia/reglamentos-municipales",
+      "https://www.jamay.gob.mx/transparencia"
+    ],
+    "Pihuamo": [
+      "https://www.pihuamo.gob.mx/reglamentos-2/",
+      "https://transparencia.pihuamo.gob.mx/"
+    ],
+    "San Miguel el Alto": [
+      "https://sanmiguelelalto.gob.mx/transparencia/articulo-8-actual"
+    ],
+    "San Pedro Tlaquepaque": [
+      "https://api.tlaquepaque.gob.mx/seccion/categoria/47?pagina=1&items=200&tipo=subcategoria&tipoDiseno=7#archivos=/uploads/seccion/",
+      "https://apitransparencia.tlaquepaque.gob.mx/secciones/informacion-publica/art-8-fraccion-v-inciso-c",
+      "https://apitransparencia.tlaquepaque.gob.mx/secciones/informacion-publica/art-8-fraccion-v-inciso-f"
+    ],
+    "Tala": [
+      "https://tala.sapumu.com/municipio/transparencias"
+    ],
+    "Tapalpa": [
+      "https://www.tapalpa.gob.mx/transparencia/"
+    ],
+    "Tecalitlán": [
+      "https://transparencia.tecalitlan.gob.mx/"
+    ],
+    "Tlajomulco de Zúñiga": [
+      "https://transparencia.tlajomulco.gob.mx/transparencia/articulo-8/Leyes-y-reglamentos-federales-estatales-y-municipales-aplicables",
+      "https://tlajomulco.gob.mx/transparencia-ciudadana/articulo8/marco_normativo",
+      "https://transparencia.tlajomulco.gob.mx/transparencia/articulo-8/presupuesto"
+    ],
+    "Tonalá": [
+      "https://portal-transparencia.tonala.gob.mx/"
+    ],
+    "Tototlán": [
+      "https://www.tototlan.gob.mx/reglamentos",
+      "https://www.tototlan.gob.mx/transparencia"
+    ],
+    "Tuxcueca": [
+      "https://www.tuxcueca.gob.mx/transparencia/portal-de-transparencia"
+    ],
+    "Unión de San Antonio": [
+      "http://www.uniondesanantonio.gob.mx/public/reglament.html",
+      "http://www.uniondesanantonio.gob.mx/public/art8.html"
+    ],
+    "Valle de Juárez": [
+      "https://transparencia.valledejuarezjalisco.gob.mx/"
+    ],
+    "Zapopan": [
+      "http://www.zapopan.gob.mx/leyes-y-reglamentos/",
+      "http://www.zapopan.gob.mx/transparencia/rendicion-de-cuentas/presupuesto"
+    ],
+    "Zapotiltic": [
+      "https://transparencia.zapotiltic.gob.mx/"
+    ],
+    "Zapotitlán de Vadillo": [
+      "https://zapotitlandevadillo.gob.mx/municipio/transparencias"
+    ]
+  },
+  "excluidos": {
+    "http://www.tonayajalisco.gob.mx/REGLAMENTO%20DE%20ESPACIOS%20ABIERTOS%20Y%20VIAS%20PUBLICAS.PDF": "el archivo contiene el reglamento de nomenclatura de las vias publicas",
+    "http://www.tonayajalisco.gob.mx/Reglamento%20de%20Comiciones%20y%20Viaticos%20del%20Municipio%20de%20Tonaya.pdf": "es el acta que aprueba el reglamento, no su texto",
+    "https://app-sapumu.sfo2.digitaloceanspaces.com/cuautitlan/area/2022/10/2706/Dkz5mxMcxC.pdf": "es el manual del Archivo General de la Nacion, no una norma del municipio",
+    "https://arandas.gob.mx/Transparencia/Articulo%2015/Fracci%C3%B3n%20III/Bando%20De%20Policia%20Y%20Buen%20Gobierno.pdf": "el archivo contiene el Reglamento de Mercados, no el bando de policia",
+    "https://atotonilco.gob.mx/images/transparencia/reglamentos/atogobmx2427_secretaria%20general_15-x_reglamentodearchivo.2026.pdf": "es la certificacion del acuerdo: el reglamento va en un anexo que no incluye",
+    "https://transparencia.info.jalisco.gob.mx/sites/default/files//img20141219_11391355.pdf": "el archivo empieza en el articulo 26: solo trae una parte del reglamento"
+  }
+}

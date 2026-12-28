@@ -3,7 +3,7 @@
 [![Validate NeoContaSkills](https://github.com/yarkosg/NeoContaSkills/actions/workflows/validate.yml/badge.svg)](https://github.com/yarkosg/NeoContaSkills/actions/workflows/validate.yml)
 ![Python 3.12](https://img.shields.io/badge/python-3.12-blue)
 ![Plataformas](https://img.shields.io/badge/plataformas_IA-8-informational)
-![Fuentes oficiales](https://img.shields.io/badge/fuentes_oficiales-139-success)
+![Fuentes oficiales](https://img.shields.io/badge/fuentes_oficiales-190%2B-success)
 
 Skill y agentes de IA para **contabilidad gubernamental en México con enfoque en Jalisco** (municipios, OPDs como organismos de agua, DIF municipales, institutos, fideicomisos públicos y entes estatales), construidos sobre un banco normativo local verificable y un motor de auditoría determinista.
 
@@ -58,7 +58,7 @@ Reglas complementarias:
 
 ### Skill
 
-[`skills/contabilidad-gubernamental-jalisco/`](./skills/contabilidad-gubernamental-jalisco/SKILL.md) — selector de modo, guardrails, 11 referencias modulares (16 pilares, saneamiento, operaciones atípicas, playbooks por rol y arquitectura GRP), checklist de auditoría y el motor `scripts/audit_grp.py`.
+[`skills/contabilidad-gubernamental-jalisco/`](./skills/contabilidad-gubernamental-jalisco/SKILL.md) — selector de modo, guardrails, 12 referencias modulares (16 pilares, municipios de Jalisco, saneamiento, operaciones atípicas, playbooks por rol y arquitectura GRP), checklist de auditoría y el motor `scripts/audit_grp.py`.
 
 ### Agentes
 
@@ -88,8 +88,9 @@ Cada hallazgo se liga a las fuentes de `knowledge/manifest.json` que lo sustenta
 
 ### Banco normativo (`knowledge/`)
 
-- **139 fuentes oficiales** registradas en [`knowledge/sources.json`](./knowledge/sources.json): 87 federales, 30 de Jalisco, 18 de SEvAC y 4 del SAT.
-- Transcripción 1:1 a Markdown en `knowledge/markdown/`, organizada en 11 categorías temáticas.
+- **1,646 fuentes oficiales** registradas en [`knowledge/sources.json`](./knowledge/sources.json): 145 federales, estatales, de SEvAC y del SAT, y 1,501 municipales (1,071 normas de los 125 municipios desde portales y compendio oficial, y 430 leyes de ingresos, tablas de valores y otras del Congreso). La actualización automática agrega normas; el número exacto está en el catálogo.
+- Transcripción a Markdown en `knowledge/markdown/`, organizada en 11 categorías temáticas y una por municipio.
+- **125 municipios de Jalisco, cada uno por separado** (`knowledge/markdown/jalisco/municipio-<slug>/`): 1,071 normas de 32 tipos (hacienda, catastro, padrón y licencias, mercados, panteones, rastro, agua, presupuesto, adquisiciones, patrimonio, plantilla, archivo y más) desde portales o el compendio oficial, y la ley de ingresos de los 125 municipios y las tablas de valores de 123, desde el Congreso, por ejercicio. 108 municipios tienen al menos una norma; 17 no se localizaron en fuentes oficiales, con el motivo en la matriz [`knowledge/COBERTURA-MUNICIPAL.md`](./knowledge/COBERTURA-MUNICIPAL.md). La lista está en [`knowledge/municipios-jalisco.json`](./knowledge/municipios-jalisco.json).
 - Índice maestro por pilar en [`knowledge/CATALOG.md`](./knowledge/CATALOG.md) (autogenerado).
 - Índice SQLite FTS5 insensible a tildes, con extracción por artículo y lectura por página.
 - Parámetros anuales con fuente y fecha de consulta en `knowledge/datasets/params/`.
@@ -112,6 +113,21 @@ python scripts/sync_normativa.py --all
 
 Opciones útiles de `sync_normativa.py`: `--scope {federal,jalisco,sat,sevac}`, `--id <source_id>`, `--check-only` (detecta cambios sin sobrescribir), `--force` y `--rebuild-index`.
 
+### Actualización automática de Jalisco
+
+El Congreso del Estado cambia la dirección del PDF en cada reforma y deja en línea la versión vieja, así que descargar siempre la misma URL no detecta reformas. [`update_jalisco.py`](./scripts/update_jalisco.py) parte del listado vigente del Congreso y del Periódico Oficial:
+
+```bash
+python scripts/update_jalisco.py --check-only   # qué cambió, sin escribir
+python scripts/update_jalisco.py                # descarga, controla y registra
+```
+
+- **En GitHub:** [`actualizar-normativa.yml`](./.github/workflows/actualizar-normativa.yml) lo ejecuta cada lunes, y a diario del 1 de diciembre al 10 de febrero. Si las pruebas pasan, guarda los cambios en `main`; si algo falla, abre un *issue* con el detalle.
+- **Controles:** una descarga que no sea un PDF real, que corresponda a otro municipio o ejercicio, o que pierda más de la mitad del texto se descarta y se conserva la versión anterior.
+- **En tu equipo:** `git pull` trae las normas ya revisadas; `python scripts/sync_normativa.py --rebuild-index` regenera el índice de búsqueda. La consulta imprime `AVISO DE VIGENCIA` si pasaron más de 10 días sin verificar o si hay una reforma que el Congreso aún no integra.
+
+Las leyes que solo existen como imagen en el Periódico Oficial se leen con OCR. La primera vez se descarga el idioma español de Tesseract (2.3 MB, con hash fijo) a `~/.cache/neoconta/tessdata`, o a la carpeta que indique `TESSDATA_PREFIX`.
+
 Si usas la skill desde otro directorio de trabajo, define `NEOCONTA_ROOT` con la ruta local del repositorio para que los scripts encuentren `knowledge/`.
 
 ## 5. Uso
@@ -127,6 +143,9 @@ python scripts/query_normativa.py "depreciacion" --pillar pilar-03
 
 # Extraer un artículo exacto
 python scripts/query_normativa.py --source lgcg --article 42 --full
+
+# Normas de un municipio
+python scripts/query_normativa.py --list --category municipio-zapopan
 
 # Leer páginas de un manual sin artículos numerados
 python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
@@ -209,7 +228,8 @@ Copy-Item -Force "$PWD\agents\auditor-contabilidad-jalisco.md", "$PWD\agents\pro
 16 pilares más saneamiento de contabilidades heredadas y operaciones atípicas:
 
 - **Federal:** LGCG; CONAC (plan de cuentas, clasificadores, momentos contables, matrices de conversión, guías); LDF (Formatos 1–7); LCF (Ramo 28 y Ramo 33 FAIS/FORTAMUN); LGRA; SNF.
-- **Jalisco:** ASEJ (SIEA, layouts, pliegos, entrega-recepción); Hacienda Municipal; Presupuesto, Contabilidad y Gasto Público; Obra Pública; Compras; IPEJAL; Transparencia (Art. 8 LTAIPEJM).
+- **Jalisco:** ASEJ (SIEA, layouts, pliegos, entrega-recepción); Hacienda Municipal; Presupuesto, Contabilidad y Gasto Público; Obra Pública; Compras; IPEJAL; Transparencia (Art. 8 LTAIPEJM); Agua; SIAPA; Catastro.
+- **Municipios:** ley de ingresos (con tarifas de agua y servicios de catastro) y tablas de valores catastrales de Bolaños, Cañadas de Obregón, El Salto, Gómez Farías, Guadalajara, Huejúcar, San Martín de Bolaños, San Pedro Tlaquepaque, Santa María de los Ángeles, Tlajomulco de Zúñiga, Tonalá, Totatiche, Villa Guerrero, Zapopan y Zapotlanejo.
 - **Fiscal:** CFF (69/69-B), LISR, LIVA, CFDI 4.0, ISR por salarios.
 - **Operación:** patrimonio y almacén (1.1.5, PEPS/Costo Promedio), tesorería y conciliación, deuda pública y RPU, juicios y contingencias, control interno, PbR/MIR/SED, SEvAC, e.firma y multi-ejercicio.
 
@@ -227,14 +247,14 @@ NeoContaSkills/
 ├── agents/                           # Agentes auditor y programador
 ├── skills/contabilidad-gubernamental-jalisco/
 │   ├── SKILL.md
-│   ├── references/                   # 11 referencias modulares
+│   ├── references/                   # 12 referencias modulares
 │   ├── resources/                    # Checklist de auditoría
 │   └── scripts/audit_grp.py          # Motor de 12 controles
 ├── knowledge/                        # Banco normativo (sources, manifest, CATALOG, markdown, params)
 ├── resources/                        # Prompts de guardrails y esquemas JSON
 ├── design/                           # Plantillas y diagrama de arquitectura
 ├── plugins/
-├── scripts/                          # sync, query, export y new_item
+├── scripts/                          # sync, update_jalisco, query, export y new_item
 └── tests/                            # Validador, pruebas unitarias, fixtures y evals
 ```
 
@@ -249,7 +269,7 @@ python -m unittest discover -s tests -v    # pruebas unitarias
 
 - `validate_repo.py` rechaza marcadores pendientes, rutas locales de usuario, lenguaje promocional en descripciones, reglas de más de 24,000 bytes y `SKILL.md` de más de 300 líneas.
 - Las pruebas cubren el motor de auditoría, el exportador, el pipeline normativo y el validador.
-- [`tests/evals/`](./tests/evals/README.md) contiene 28 casos de evaluación, incluidos casos trampa que exigen abstenerse y casos de verificación de citas.
+- [`tests/evals/`](./tests/evals/README.md) contiene 32 casos de evaluación, incluidos casos trampa que exigen abstenerse y casos de verificación de citas.
 - La CI de GitHub Actions ejecuta validación, pruebas y exportación a las 8 plataformas en cada push y pull request a `main`.
 
 ## 10. Limitaciones conocidas
@@ -261,6 +281,10 @@ Estos puntos dependen del ente auditado o descansan en una lectura que conviene 
 | Plazo de comprobación de viáticos (días naturales), caducidad interna de cheques y depósitos sin identificar | Son políticas de cada ente, no de una ley general. Se cargan en el archivo de parámetros del ente auditado; mientras falten, los controles CTRL-06 y CTRL-12 se abstienen. Como referencia, `params/2026.json` documenta los plazos legales del cheque (LGTOC arts. 181 y 192), el del Ejecutivo estatal (3 días hábiles) y el de la ASEJ para su propio personal (5 días hábiles preferentes, numeral 31 de su Manual de Viáticos de 2024). |
 | Tasas IPEJAL | La tabla del art. 39 de la Ley del IPEJAL termina en 2017 y no se ha reformado; se aplica su último renglón (11.5 % trabajador, 20.5 % patronal), que IPEJAL confirma en su Informe de Actividades 2021. Es una inferencia fundada: no hay publicación de IPEJAL que repita la cifra para 2026. |
 | Manual de Viáticos de la ASEJ 2024 | El PDF es imagen escaneada y no entra al índice FTS5; el numeral citado se leyó de la imagen de la página. |
+| Tablas de valores catastrales municipales | Se publican como imagen y el OCR confunde importes con números de manzana. El banco registra decreto, fecha, sección, páginas, hash y enlace, sin transcribir valores: se leen en el PDF oficial. |
+| Leyes de ingresos leídas por OCR | Llevan la marca `[OCR: CONFIRMAR CIFRA EN LA IMAGEN OFICIAL]` hasta que el Congreso publica el texto y la actualización lo sustituye. |
+| Normas municipales cubiertas | Ejercicios 2026 en adelante. No incluye reglamentos internos de los ayuntamientos ni una "ley de tesorería" municipal, que el listado del Congreso no contiene: tesorería se rige por la Ley de Hacienda Municipal y la Ley del Gobierno y la Administración Pública Municipal. |
+| Alcance de la actualización automática | Cubre las leyes del Congreso de Jalisco y el Periódico Oficial del Estado. Las fuentes federales, CONAC, SEvAC, SAT y ASEJ se siguen actualizando con `sync_normativa.py`. |
 | Vigencia de documentos CONAC | CONAC publica actualizaciones sin calendario fijo. Ejecuta `python scripts/sync_normativa.py --all --check-only` antes de una auditoría (al 20/12/2026 las 128 copias documentales coinciden con su fuente). |
 
 ## 11. Contribuir

@@ -34,6 +34,8 @@ Fuente única de verdad (SSOT) para todo agente o asistente de IA que trabaje en
 - Validar estructura, anti-slop y esquemas: `python tests/validate_repo.py`
 - Ejecutar suite de pruebas unitarias: `python -m unittest discover -s tests -v`
 - Sincronizar banco normativo oficial: `python scripts/sync_normativa.py --all`
+- Actualizar leyes de Jalisco y sus municipios (Congreso y Periódico Oficial): `python scripts/update_jalisco.py`
+- Actualizar normas municipales de los 125 municipios (portales oficiales): `python scripts/update_municipal.py`
 - Consultar artículo exacto con procedencia oficial (URL + SHA-256): `python scripts/query_normativa.py --source <source_id> --article <num>`
 - Consultar banco normativo local (FTS5): `python scripts/query_normativa.py "<consulta>"`
 - Auditar exportación GRP (12 controles): `python skills/contabilidad-gubernamental-jalisco/scripts/audit_grp.py --input <grp.json> [--params <params.json>] --format markdown`

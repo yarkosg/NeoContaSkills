@@ -1,0 +1,112 @@
+name: Actualizar normativa de Jalisco
+
+# Dos revisiones que guardan en main solo lo que pasa los controles:
+#   jalisco    leyes de ingresos y tablas de valores (Congreso del Estado y Periódico Oficial)
+#   municipal  reglamentos y normas internas (portales municipales y estatal, Orden Jurídico Nacional)
+on:
+  schedule:
+    # Horas en UTC: 13:17 son las 07:17 en Jalisco.
+    - cron: "17 13 * 2-11 1"
+    # Temporada en que se publican leyes de ingresos y tablas de valores: diario.
+    - cron: "17 13 * 12,1 *"
+    - cron: "17 13 1-10 2 *"
+    # Reglamentos: miércoles, todo el año.
+    - cron: "37 9 * * 3"
+  workflow_dispatch:
+    inputs:
+      revision:
+        description: Qué revisar
+        type: choice
+        options: [jalisco, municipal]
+        default: jalisco
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: actualizar-normativa
+  cancel-in-progress: false
+
+env:
+  REVISION: ${{ inputs.revision || (github.event.schedule == '37 9 * * 3' && 'municipal' || 'jalisco') }}
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main # si dos corridas se encolan, la segunda parte de lo que guardó la primera
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar PyMuPDF y el lector de .doc
+        run: |
+          python -m pip install pymupdf
+          sudo apt-get update -qq && sudo apt-get install -y -qq antiword
+
+      - name: Buscar y descargar versiones nuevas
+        id: buscar
+        timeout-minutes: 210
+        run: |
+          codigo=0
+          python "scripts/update_$REVISION.py" --resumen "$RUNNER_TEMP/resumen.md" || codigo=$?
+          echo "codigo=$codigo" >> "$GITHUB_OUTPUT"
+          cat "$RUNNER_TEMP/resumen.md" >> "$GITHUB_STEP_SUMMARY"
+          # 0 = al día, 3 = alguna norma requiere revisión (ya se revirtió). Otro código: no guardar nada.
+          [ "$codigo" -eq 0 ] || [ "$codigo" -eq 3 ]
+
+      - name: Validar repositorio y pruebas
+        run: |
+          python tests/validate_repo.py
+          python -m unittest discover -s tests
+
+      - name: Guardar en main
+        run: |
+          git add knowledge
+          if git diff --cached --quiet; then
+            echo "Sin cambios."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          {
+            echo "chore(normativa): actualizar normas de Jalisco desde fuentes oficiales ($REVISION)"
+            echo
+            cat "$RUNNER_TEMP/resumen.md"
+          } > "$RUNNER_TEMP/mensaje.txt"
+          git commit --cleanup=whitespace -F "$RUNNER_TEMP/mensaje.txt"
+          git pull --rebase origin main
+          git push origin HEAD:main
+
+      - name: Abrir, actualizar o cerrar el aviso
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          CODIGO: ${{ steps.buscar.outputs.codigo }}
+          ESTADO: ${{ job.status }}
+          CORRIDA: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          AVISO="Actualización de normativa de Jalisco ($REVISION): requiere revisión"
+          abierto=$(gh issue list --state open --search "\"$AVISO\" in:title" --json number --jq '.[0].number // empty')
+          if [ "$ESTADO" = "success" ] && [ "$CODIGO" = "0" ]; then
+            [ -z "$abierto" ] || gh issue close "$abierto" --comment "Resuelto en $CORRIDA"
+            exit 0
+          fi
+          cuerpo="$RUNNER_TEMP/aviso.md"
+          {
+            echo "La corrida terminó con estado \`$ESTADO\` y código \`${CODIGO:-sin resultado}\`: $CORRIDA"
+            echo
+            cat "$RUNNER_TEMP/resumen.md" 2>/dev/null || echo "No se generó resumen; revisar la bitácora de la corrida."
+          } > "$cuerpo"
+          if [ -n "$abierto" ]; then
+            gh issue edit "$abierto" --body-file "$cuerpo"
+          else
+            gh issue create --title "$AVISO" --body-file "$cuerpo"
+          fi

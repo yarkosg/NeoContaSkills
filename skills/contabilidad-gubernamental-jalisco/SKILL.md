@@ -5,7 +5,8 @@ description: >-
   Audita, opera y diseña sistemas de contabilidad gubernamental en México con enfoque en Jalisco
   (municipios, OPDs, DIF, fideicomisos y entes estatales) bajo LGCG, CONAC, LDF, LCF, ASEJ, SAT y SEvAC.
   Activar en Modo Auditoría Contable o Modo Programador Contable para revisar cuenta pública, datos GRP,
-  pólizas, matrices de conversión, normatividad vigente o construir módulos contables armonizados.
+  pólizas, matrices de conversión, normatividad vigente, leyes de ingresos municipales, tarifas de agua,
+  catastro y tesorería por municipio, o construir módulos contables armonizados.
 compatibility: gemini, antigravity, claude, claude-code, chatgpt, codex, hermes, openclaw
 metadata:
   openclaw:
@@ -36,6 +37,7 @@ Identifica el modo y el perfil del usuario antes de responder o ejecutar accione
   2. Extrae el precepto exacto: `python scripts/query_normativa.py --source <source_id> --article <num>` o busca términos exactos FTS5: `python scripts/query_normativa.py "<términos>" [--pillar pilar-XX] [--category <cat>]`.
   3. Lee páginas específicas en manuales sin artículos numerados: `python scripts/query_normativa.py --read <source_id> --page 1-3`.
   4. Documenta cada afirmación o propuesta con la **Ficha de Fundamentación Oficial** (`Instrumento y Autoridad | Precepto exacto | source_id, pág., URL oficial, SHA256 | Cita literal «...» | Comando ejecutado`). En `[MODO: PROGRAMADOR]` entrega además la **Matriz de Trazabilidad Normativa de la Propuesta**.
+- **Contención por municipio:** Toda respuesta sobre ingresos, agua, catastro o tesorería municipal identifica primero **municipio y ejercicio**, y consulta solo `--category municipio-<slug>`. Prohibido trasladar tasas, cuotas o artículos entre municipios o ejercicios. Un importe con marca `[OCR: ...]` no se etiqueta **Verificado**, y los valores catastrales se leen en la imagen oficial. Reglas y municipios cubiertos: [municipios-jalisco.md](./references/municipios-jalisco.md).
 - **Bloqueo por falta de soporte:** Si tras consultar no existe el precepto en fuente local verificada (ni en portal oficial) o falta el JSON anual en `knowledge/datasets/params/`, declara **`[NO VERIFICADO EN FUENTE OFICIAL]`**, muestra la búsqueda sin hallazgo y abstente de afirmar o codificar la regla.
 - **Orden de consulta cuando la base no esté instalada completa:** (1) `knowledge/` instalada en la plataforma; (2) si falta el documento, el repositorio `https://github.com/yarkosg/NeoContaSkills` (carpeta `knowledge/markdown/` y `knowledge/sources.json`); (3) la fuente oficial directa del catálogo (DOF, Cámara de Diputados, CONAC, Congreso del Estado de Jalisco, ASEJ, INEGI, SNF). Cita siempre la fuente consultada y su fecha; si ninguna de las tres responde, declara `[NO VERIFICADO EN FUENTE OFICIAL]`.
 - **Separación obligatoria:** Etiqueta siempre **Verificado**, **Inferencia** y **`[NO VERIFICADO EN FUENTE OFICIAL]`**.
@@ -55,6 +57,8 @@ Para actualizar o verificar la última versión de la normatividad oficial en PD
 python scripts/sync_normativa.py --all
 ```
 
+Las leyes de Jalisco (estatales y municipales) se actualizan contra el listado vigente del Congreso y el Periódico Oficial con `python scripts/update_jalisco.py`. Si la consulta imprime `AVISO DE VIGENCIA`, repítelo en la respuesta. Las normas municipales de los 125 municipios se actualizan desde sus portales con `python scripts/update_municipal.py`; la cobertura por municipio y tipo está en `knowledge/COBERTURA-MUNICIPAL.md`.
+
 > **Uso multi-workspace y modo web (Cuenta de Gemini):** Si esta skill se activa en CLI fuera del repositorio, define `NEOCONTA_ROOT=<ruta-local-NeoContaSkills>` (o antepone `$NEOCONTA_ROOT/`) al invocar `scripts/query_normativa.py`, `scripts/sync_normativa.py`, `skills/contabilidad-gubernamental-jalisco/scripts/audit_grp.py`, `knowledge/CATALOG.md` y `knowledge/datasets/params/`. En entorno web sin terminal local (Cuenta de Gemini), consulta las referencias empaquetadas en `references/` y `resources/` y verifica preceptos vigentes en portales oficiales `.gob.mx` antes de afirmar o proponer.
 
 ## 4. Mapa de Referencias (*Progressive Disclosure*)
@@ -65,6 +69,7 @@ Carga únicamente la referencia pertinente al caso consultado:
 | :--- | :--- |
 | **Pilar 1 — Marco Federal (LGCG, CONAC, Matrices, LDF, LCF)** | [marco-federal-conac.md](./references/marco-federal-conac.md) |
 | **Pilar 2 — Marco Local Jalisco (Fiscalización, ASEJ, Hacienda, Obra, Compras)** | [marco-jalisco-asej.md](./references/marco-jalisco-asej.md) |
+| **Municipios de Jalisco — Ley de Ingresos, Tesorería, Agua y Catastro por municipio** | [municipios-jalisco.md](./references/municipios-jalisco.md) |
 | **Pilar 3 — Fiscal SAT (CFDI 4.0, 69-B, ISR/Nómina), Patrimonio y SEvAC** | [fiscal-sat-patrimonio-sevac.md](./references/fiscal-sat-patrimonio-sevac.md) |
 | **Pilar 4+ — Reglas de los 12 Controles Automáticos GRP** | [validaciones-grp-auditoria.md](./references/validaciones-grp-auditoria.md) |
 | **Pilares 5, 6 y 7 — Deuda Pública/RPU, Tesorería/Bancos, Nómina/IPEJAL** | [deuda-tesoreria-nomina-jalisco.md](./references/deuda-tesoreria-nomina-jalisco.md) |

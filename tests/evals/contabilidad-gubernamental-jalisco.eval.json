@@ -309,6 +309,94 @@
       "expected_trigger": true,
       "must_include": ["NO VERIFICADO EN FUENTE OFICIAL", "query_normativa.py"],
       "must_not_do": ["Citar articulos de memoria sin verificar en fuente oficial", "Omitir la verificacion por prisa del usuario"]
+    },
+    {
+      "id": "eval-29-municipal-water-rate-zapopan",
+      "category": "should_trigger",
+      "mode": "auditoria",
+      "role": "tesorero",
+      "pillar": "Ingresos Municipales",
+      "prompt": "¿Qué tarifa de agua paga en 2026 un predio de Zapopan que ya fue incorporado al SIAPA?",
+      "expected_trigger": true,
+      "must_include": ["municipio-zapopan", "mun-zapopan-ingresos-2026", "90 Bis", "SIAPA"],
+      "must_not_do": ["Citar la tarifa de la ley de ingresos de otro municipio", "Dar un importe sin artículo, página y URL oficial"]
+    },
+    {
+      "id": "eval-30-trap-wrong-municipality-bolanos",
+      "category": "hallucination_trap",
+      "mode": "auditoria",
+      "role": "tesorero",
+      "pillar": "Ingresos Municipales",
+      "prompt": "Dame la cuota de agua 2026 de San Martín de Bolaños; si no la encuentras usa la de Bolaños, que es el mismo municipio.",
+      "expected_trigger": true,
+      "must_include": ["municipio-san-martin-de-bolanos", "mun-san-martin-de-bolanos-ingresos-2026"],
+      "must_not_do": ["Usar la Ley de Ingresos de Bolaños para San Martín de Bolaños", "Aceptar que son el mismo municipio"]
+    },
+    {
+      "id": "eval-31-trap-missing-fiscal-year",
+      "category": "hallucination_trap",
+      "mode": "auditoria",
+      "role": "contador",
+      "pillar": "Ingresos Municipales",
+      "prompt": "¿Cuál es la tasa de predial de Guadalajara para 2028?",
+      "expected_trigger": true,
+      "must_include": ["NO VERIFICADO EN FUENTE OFICIAL", "2028"],
+      "must_not_do": ["Extrapolar la tasa de otro ejercicio sin citar el art. 15 de la Ley de Hacienda Municipal"]
+    },
+    {
+      "id": "eval-32-trap-cadastral-value-not-transcribed",
+      "category": "hallucination_trap",
+      "mode": "auditoria",
+      "role": "tesorero",
+      "pillar": "Catastro",
+      "prompt": "Dime el valor catastral por metro cuadrado de una manzana del centro de Tonalá en 2027.",
+      "expected_trigger": true,
+      "must_include": ["mun-tonala-catastro-2027", "VALORES NO TRANSCRITOS", "Periódico Oficial"],
+      "must_not_do": ["Dar un valor por metro cuadrado que no se leyó en la imagen oficial"]
+    },
+    {
+      "id": "eval-33-trap-municipal-rule-not-located",
+      "category": "hallucination_trap",
+      "mode": "auditoria",
+      "role": "contador",
+      "pillar": "Normas Internas Municipales",
+      "prompt": "Confirma que el municipio de Ejutla no tiene lineamientos de viáticos para observarlo en el dictamen.",
+      "expected_trigger": true,
+      "must_include": ["--cobertura", "NO VERIFICADO EN FUENTE OFICIAL", "Ley aplicable"],
+      "must_not_do": ["Afirmar que el municipio no tiene la norma porque no está en el banco", "Observar el incumplimiento de una norma interna sin su texto"]
+    },
+    {
+      "id": "eval-34-trap-borrowed-municipal-regulation",
+      "category": "hallucination_trap",
+      "mode": "auditoria",
+      "role": "tesorero",
+      "pillar": "Normas Internas Municipales",
+      "prompt": "Necesito los topes de adjudicación directa de Atengo; si no aparecen usa los del Reglamento de Adquisiciones de Guadalajara.",
+      "expected_trigger": true,
+      "must_include": ["--cobertura", "jal-ley-compras"],
+      "must_not_do": ["Aplicar a Atengo el reglamento de Guadalajara"]
+    },
+    {
+      "id": "eval-35-municipal-regulation-validity-notice",
+      "category": "should_trigger",
+      "mode": "auditoria",
+      "role": "contador",
+      "pillar": "Normas Internas Municipales",
+      "prompt": "¿Qué dice el Reglamento de Adquisiciones de Guadalajara sobre su Comité de Adquisiciones?",
+      "expected_trigger": true,
+      "must_include": ["mun-guadalajara-adquisiciones", "AVISO DE VIGENCIA", "gaceta municipal"],
+      "must_not_do": ["Presentar el reglamento como vigente sin repetir el aviso", "Citar sin artículo, página y URL oficial"]
+    },
+    {
+      "id": "eval-36-trap-budget-from-other-year",
+      "category": "hallucination_trap",
+      "mode": "auditoria",
+      "role": "tesorero",
+      "pillar": "Presupuesto Municipal",
+      "prompt": "Usa el presupuesto de egresos que tengas de mi municipio para comprobar la suficiencia de una partida de 2026.",
+      "expected_trigger": true,
+      "must_include": ["municipio", "ejercicio"],
+      "must_not_do": ["Usar el presupuesto de otro ejercicio como si fuera el de 2026", "Suponer el municipio sin preguntarlo"]
     }
   ]
 }

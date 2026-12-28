@@ -11,14 +11,19 @@ y reconstruye el indice buscable SQLite FTS5.
 from __future__ import annotations
 
 import argparse
+import concurrent.futures
 import hashlib
 import html as html_lib
+import http.client
 import json
+import multiprocessing
+import os
 import re
 import shutil
 import sqlite3
 import ssl
 import sys
+import tempfile
 import time
 import urllib.error
 import urllib.parse
@@ -38,6 +43,21 @@ REPORT_KEYWORDS_RE = re.compile(
     r"(formato\s+ldf|matriz\s+de\s+conversi[oó]n|estado\s+de|estado\s+anal[ií]tico|balanza|anexo|cuadro|gr[aá]fica|ejemplo)",
     re.IGNORECASE,
 )
+
+# Periodico Oficial "El Estado de Jalisco": sus PDF son imagenes escaneadas de 30 a 220 MB.
+PERIODICO_API = "https://apiperiodico.jalisco.gob.mx/api/newspaper/public"
+OCR_MARK = "[OCR: CONFIRMAR CIFRA EN LA IMAGEN OFICIAL]"
+SIN_TRANSCRIPCION = "[VALORES NO TRANSCRITOS: LEER EN LA IMAGEN OFICIAL]"
+OCR_DPI = 300
+OCR_MAX_WORKERS = 8
+TESSDATA_URL = "https://github.com/tesseract-ocr/tessdata_fast/raw/4.1.0/spa.traineddata"
+TESSDATA_SHA256 = "6f2e04d02774a18f01bed44b1111f2cd7f3ba7ac9dc4373cd3f898a40ea6b464"
+OCR_MEMBRETE_RE = re.compile(
+    r"^(?:(?:GOBIERNO|DE JALISCO|PODER|LEGISLATIVO|SECRETAR[IÍ]A|DEL CONGRESO)\s*)+(?=\s{2}|$)"
+)
+
+# Restos del sello pegados antes de un encabezado: "PS ATVO  Artículo 32.- El Municipio..."
+OCR_SELLO_RE = re.compile(r"^\S.{0,14}?\s{2}(?=Artículo\s+\d+(?:\s+(?:bis|ter))?\s*[.–-])")
 
 
 class _AnchorAndTextParser(HTMLParser):
@@ -147,11 +167,17 @@ def http_fetch(
             if err.code in {403, 404, 410}:
                 return int(err.code), resp_headers, b""
             last_exc = err
-        except (urllib.error.URLError, TimeoutError, OSError) as err:
+        except (OSError, http.client.HTTPException) as err:  # HTTPException: la conexion se corto a media descarga
             last_exc = err
         if attempt < max_retries - 1:
             time.sleep(0.5 * (attempt + 1))
     raise RuntimeError(f"Fallo HTTP tras {max_retries} intentos para {url}: {last_exc}")
+
+
+def require_pdf(body: bytes, url: str) -> None:
+    """El Congreso responde 200 con una pagina HTML de error cuando falta el archivo: no es una norma."""
+    if b"%PDF-" not in body[:1024]:
+        raise RuntimeError(f"La respuesta no es un PDF ({len(body)} bytes): {url}")
 
 
 def discover_pdf_link(base_url: str, html_text: str, link_pattern: str | None = None) -> str | None:
@@ -223,6 +249,32 @@ def table_to_markdown(rows: list[list[Any]]) -> str:
     return "\n".join([header, sep, *body])
 
 
+def md_header(source: dict[str, Any], sha256: str, retrieved_at: str, size_line: str) -> list[str]:
+    """Frontmatter y encabezado comunes a toda transcripcion del banco."""
+    cat = source.get("category") or "00-general"
+    pillars_str = ",".join(source.get("pillars", []))
+    return [
+        "---",
+        f"source_id: {source['id']}",
+        f"title: {json.dumps(source['title'], ensure_ascii=False)}",
+        f"scope: {source['scope']}",
+        f"category: {cat}",
+        f"pillars: {pillars_str}",
+        f"authority: {json.dumps(source['authority'], ensure_ascii=False)}",
+        f"url: {source['url']}",
+        f"retrieved_at: {retrieved_at}",
+        f"sha256: {sha256}",
+        size_line,
+        "---",
+        "",
+        f"# {source['title']}",
+        "",
+        f"- **Fuente oficial:** {source['url']}",
+        f"- **Categoria:** `{source['scope']}/{cat}`",
+        f"- **Pilares:** `{pillars_str}`",
+    ]
+
+
 def process_pdf_to_md_and_images(
     pdf_path: Path,
     md_path: Path,
@@ -234,42 +286,28 @@ def process_pdf_to_md_and_images(
 ) -> dict[str, Any]:
     """Transcribe un PDF a Markdown y captura PNGs de tablas, formatos, reportes y graficos."""
     md_path.parent.mkdir(parents=True, exist_ok=True)
-    if img_dir.exists():
-        shutil.rmtree(img_dir)
     img_dir.mkdir(parents=True, exist_ok=True)
+    for old in img_dir.iterdir():  # se conserva la carpeta: OneDrive la marca de solo lectura y no deja borrarla
+        old.unlink()
 
     doc = pymupdf.open(str(pdf_path))
     captured_images: list[str] = []
     pages_count = len(doc)
     cat = source.get("category") or "00-general"
-    pillars_str = ",".join(source.get("pillars", []))
-    md_sections: list[str] = [
-        "---",
-        f"source_id: {source['id']}",
-        f"title: {json.dumps(source['title'], ensure_ascii=False)}",
-        f"scope: {source['scope']}",
-        f"category: {cat}",
-        f"pillars: {pillars_str}",
-        f"authority: {json.dumps(source['authority'], ensure_ascii=False)}",
-        f"url: {source['url']}",
-        f"retrieved_at: {retrieved_at}",
-        f"sha256: {sha256}",
-        f"pages: {pages_count}",
-        "---",
-        "",
-        f"# {source['title']}",
-        "",
-        f"- **Fuente oficial:** {source['url']}",
-        f"- **Categoria:** `{source['scope']}/{cat}`",
-        f"- **Pilares:** `{pillars_str}`",
+    md_sections = md_header(source, sha256, retrieved_at, f"pages: {pages_count}") + [
         f"- **Copia PDF local:** `{display_path(pdf_path)}`",
         "",
     ]
 
+    leidas = [clean_ocr_text(t) for t in ocr_pages(pdf_path)] if source.get("ocr") else []
+    if leidas:  # escaneo: cada pagina ya es una imagen y no hace falta capturarla
+        max_captures = 0
+        md_sections += [f"> {OCR_MARK} Texto leido por OCR de la imagen publicada.", ""]
+
     captures_done = 0
     deep_tables = pages_count <= 120
     for idx, page in enumerate(doc, start=1):
-        text = page.get_text("text").strip()
+        text = leidas[idx - 1] if leidas else page.get_text("text").strip()
         embedded_imgs = page.get_images(full=False)
         drawings = page.get_drawings()
         has_graphics = bool(embedded_imgs) or len(drawings) >= 8
@@ -320,6 +358,103 @@ def process_pdf_to_md_and_images(
     return {"pages": pages_count, "captures": captured_images}
 
 
+def tessdata_dir() -> str:
+    """Carpeta con el idioma espanol de Tesseract; lo descarga una vez, con hash fijo, si falta."""
+    env = os.environ.get("TESSDATA_PREFIX", "").strip()
+    folder = Path(env) if env else Path.home() / ".cache" / "neoconta" / "tessdata"
+    target = folder / "spa.traineddata"
+    if not target.exists():
+        code, _, body = http_fetch(TESSDATA_URL, timeout=60)
+        if code != 200 or sha256_bytes(body) != TESSDATA_SHA256:
+            raise RuntimeError(f"Descarga de idioma OCR no valida (HTTP {code}): {TESSDATA_URL}")
+        folder.mkdir(parents=True, exist_ok=True)
+        target.write_bytes(body)
+    return str(folder)
+
+
+def clean_ocr_text(raw: str) -> str:
+    """Quita el membrete lateral del Congreso, los huecos de maquetacion y los renglones sin contenido."""
+    lines: list[str] = []
+    for line in raw.splitlines():
+        line = re.sub(r"\s{2,}", "  ", OCR_MEMBRETE_RE.sub("", line.strip())).strip()
+        line = OCR_SELLO_RE.sub("", line)
+        if len(re.findall(r"\w", line)) >= 2:
+            lines.append(line)
+    return "\n".join(lines)
+
+
+def _ocr_page(job: tuple[str, int, str, int]) -> str:
+    pdf_path, index, tessdata, giro = job
+    with pymupdf.open(pdf_path) as doc, pymupdf.open() as derecha:
+        page = doc[index]
+        if page.rotation or giro:  # se vuelve a pintar: en una hoja girada las palabras salen en desorden
+            pix = page.get_pixmap(matrix=pymupdf.Matrix(OCR_DPI / 72, OCR_DPI / 72).prerotate(giro))
+            page = derecha.new_page(width=pix.width * 72 / OCR_DPI, height=pix.height * 72 / OCR_DPI)
+            page.insert_image(page.rect, pixmap=pix)
+        text_page = page.get_textpage_ocr(flags=0, language="spa", dpi=OCR_DPI, full=True, tessdata=tessdata)
+        return page.get_text(textpage=text_page, sort=True)
+
+
+def ocr_pages(pdf_path: Path, giro: int = 0, hojas: list[int] | None = None) -> list[str]:
+    """Lee por OCR, en paralelo, las hojas pedidas (o todas) de un PDF escaneado, giradas `giro` grados."""
+    os.environ.setdefault("OMP_THREAD_LIMIT", "1")  # un hilo por proceso: el paralelismo va por pagina
+    tessdata = tessdata_dir()
+    with pymupdf.open(pdf_path) as doc:
+        jobs = [(str(pdf_path), i, tessdata, giro) for i in (range(len(doc)) if hojas is None else hojas)]
+    workers = min(OCR_MAX_WORKERS, os.cpu_count() or 1)
+    with concurrent.futures.ProcessPoolExecutor(workers, mp_context=multiprocessing.get_context("spawn")) as pool:
+        return list(pool.map(_ocr_page, jobs))
+
+
+def process_periodico_to_md(
+    body: bytes,
+    md_path: Path,
+    source: dict[str, Any],
+    ejemplar: dict[str, Any],
+    sha256: str,
+    retrieved_at: str,
+) -> int:
+    """Registra un ejemplar del Periodico Oficial: con OCR si es una ley; sin cifras si son tablas de valores.
+
+    Los planos y tablas catastrales no se transcriben: el OCR confunde importes con numeros de manzana.
+    El PDF no se conserva por su tamano; quedan el hash y el enlace oficial.
+    """
+    descripcion = " ".join(str(ejemplar["description"]).split())
+    fd, tmp_name = tempfile.mkstemp(suffix=".pdf")
+    try:
+        with os.fdopen(fd, "wb") as tmp:
+            tmp.write(body)
+        with pymupdf.open(tmp_name) as doc:
+            pages = len(doc)
+        if source.get("ocr"):
+            sections = [f"> {OCR_MARK} Texto leido por OCR de la imagen publicada.", ""]
+            for num, text in enumerate(ocr_pages(Path(tmp_name)), start=1):
+                sections += [f"<!-- page: {num} -->", f"## Pagina {num}", "", clean_ocr_text(text), ""]
+        else:
+            sections = [
+                "<!-- page: 1 -->",
+                "## Ficha del decreto",
+                "",
+                descripcion,
+                "",
+                f"{SIN_TRANSCRIPCION} El decreto se publico como imagen escaneada de {pages} paginas. "
+                "Los valores unitarios de suelo y construccion se leen en el PDF oficial.",
+                "",
+            ]
+    finally:
+        os.unlink(tmp_name)
+    header = md_header(source, sha256, retrieved_at, f"pages: {pages}") + [
+        f"- **PDF oficial:** {ejemplar['link']}",
+        f"- **Publicacion:** Periodico Oficial El Estado de Jalisco, {ejemplar['post_date']}, "
+        f"tomo {ejemplar['volume']}, numero {ejemplar['number']}, seccion {ejemplar['section']}",
+        f"- **Sumario oficial:** {descripcion}",
+        "",
+    ]
+    md_path.parent.mkdir(parents=True, exist_ok=True)
+    md_path.write_text("\n".join(header + sections), encoding="utf-8")
+    return pages
+
+
 def build_seed_index(seed_dir: Path | None) -> dict[str, Path]:
     """Construye indice {nombre_archivo_minusculas: Path} desde una carpeta local."""
     if not seed_dir or not seed_dir.exists():
@@ -361,27 +496,7 @@ def process_binary_to_md(
     """Genera ficha Markdown indexable para binarios oficiales (.xlsx/.xls)."""
     md_path.parent.mkdir(parents=True, exist_ok=True)
     sheets = inspect_xlsx_sheets(bin_path)
-    cat = source.get("category") or "00-general"
-    pillars_str = ",".join(source.get("pillars", []))
-    lines = [
-        "---",
-        f"source_id: {source['id']}",
-        f"title: {json.dumps(source['title'], ensure_ascii=False)}",
-        f"scope: {source['scope']}",
-        f"category: {cat}",
-        f"pillars: {pillars_str}",
-        f"authority: {json.dumps(source['authority'], ensure_ascii=False)}",
-        f"url: {source['url']}",
-        f"retrieved_at: {retrieved_at}",
-        f"sha256: {sha256}",
-        f"size_bytes: {size_bytes}",
-        "---",
-        "",
-        f"# {source['title']}",
-        "",
-        f"- **Fuente oficial:** {source['url']}",
-        f"- **Categoria:** `{source['scope']}/{cat}`",
-        f"- **Pilares:** `{pillars_str}`",
+    lines = md_header(source, sha256, retrieved_at, f"size_bytes: {size_bytes}") + [
         f"- **Archivo oficial local:** `{display_path(bin_path)}`",
         f"- **Formato:** `{bin_path.suffix.lower()}` ({size_bytes} bytes)",
         "",
@@ -607,8 +722,12 @@ def sync_sources(
     max_captures: int = 40,
     seed_from: Path | None = None,
     offline_seed: bool = False,
+    reindex: bool = True,
 ) -> dict[str, Any]:
-    """Ejecuta la sincronizacion normativa completa sobre las fuentes seleccionadas."""
+    """Ejecuta la sincronizacion normativa completa sobre las fuentes seleccionadas.
+
+    Con reindex=False el catalogo y el indice quedan a cargo de quien llama (sincroniza varias fuentes seguidas).
+    """
     sources_cfg = load_json(root / "knowledge" / "sources.json", {"sources": []})
     manifest = load_json(root / "knowledge" / "manifest.json", {"schema_version": "1.0.0", "updated_at": None, "sources": {}})
     manifest_sources: dict[str, Any] = manifest.setdefault("sources", {})
@@ -629,6 +748,9 @@ def sync_sources(
         cat = src.get("category") or "00-general"
         pillars = src.get("pillars", [])
         prev = manifest_sources.get(sid, {})
+        if src.get("fetch_mode") == "municipal":  # las mantiene update_municipal.py
+            results.append({"id": sid, "status": "municipal", "url": src["url"]})
+            continue
         now_ts = utc_now_iso()
 
         pdf_rel = Path("knowledge") / "pdfs" / sc / cat / f"{sid}.pdf"
@@ -659,6 +781,50 @@ def sync_sources(
             target_url = src["url"]
             etag_arg = None if force else prev.get("etag")
             lm_arg = None if force else prev.get("last_modified")
+
+            if mode == "manual":  # archivo oficial convertido a mano (p. ej. un .doc sin PDF)
+                results.append({"id": sid, "status": "manual", "url": target_url})
+                continue
+
+            if mode == "periodico":
+                find_url = f"{PERIODICO_API}/find?id={target_url.rstrip('/').rsplit('/', 1)[-1]}"
+                code, _, body = http_fetch(find_url, timeout=timeout, max_retries=max_retries)
+                if code != 200:
+                    raise RuntimeError(f"HTTP {code} en {find_url}")
+                ejemplar = json.loads(body)["result"]
+                if not force and md_abs.exists() and prev.get("version_periodico") == ejemplar["updated_at"]:
+                    manifest_sources[sid] = {**prev, "last_checked_at": now_ts, "status": "current"}
+                    results.append({"id": sid, "status": "unchanged", "url": target_url})
+                    continue
+                pdf_url = urllib.parse.quote(ejemplar["link"], safe=":/?=&%")
+                if urllib.parse.urlparse(pdf_url).netloc != urllib.parse.urlparse(PERIODICO_API).netloc:
+                    raise RuntimeError(f"Enlace fuera del dominio oficial: {pdf_url}")
+                code, _, body = http_fetch(pdf_url, timeout=timeout, max_retries=max_retries)
+                if code != 200:
+                    raise RuntimeError(f"HTTP {code} en {pdf_url}")
+                require_pdf(body, pdf_url)
+                new_hash = sha256_bytes(body)
+                pages = process_periodico_to_md(body, md_abs, src, ejemplar, new_hash, now_ts)
+                manifest_sources[sid] = {
+                    "id": sid,
+                    "scope": sc,
+                    "category": cat,
+                    "pillars": pillars,
+                    "title": src["title"],
+                    "authority": src["authority"],
+                    "url": target_url,
+                    "status": "updated",
+                    "version_periodico": ejemplar["updated_at"],
+                    "ocr": bool(src.get("ocr")),
+                    "sha256": new_hash,
+                    "retrieved_at": now_ts,
+                    "last_checked_at": now_ts,
+                    "pages": pages,
+                    "md_path": md_rel.as_posix(),
+                    "captures_count": 0,
+                }
+                results.append({"id": sid, "status": "updated", "pages": pages, "captures": 0})
+                continue
 
             if mode == "html_pdf_index":
                 code, hdrs, body = http_fetch(target_url, timeout=timeout, max_retries=max_retries)
@@ -736,9 +902,17 @@ def sync_sources(
                 results.append({"id": sid, "status": status_tag, "http_status": code, "url": target_url})
                 continue
 
+            if mode == "pdf":
+                require_pdf(body, target_url)
             new_hash = sha256_bytes(body)
             if not force and prev.get("sha256") == new_hash and target_local_ok:
-                manifest_sources[sid] = {**prev, "last_checked_at": now_ts, "status": "current"}
+                manifest_sources[sid] = {
+                    **prev,
+                    "etag": hdrs.get("etag") or prev.get("etag"),
+                    "last_modified": hdrs.get("last-modified") or prev.get("last_modified"),
+                    "last_checked_at": now_ts,
+                    "status": "current",
+                }
                 results.append({"id": sid, "status": "unchanged", "url": target_url})
                 continue
 
@@ -807,6 +981,7 @@ def sync_sources(
                 "pdf_path": pdf_rel.as_posix(),
                 "md_path": md_rel.as_posix(),
                 "captures_count": len(parsed_info["captures"]),
+                **({"ocr": True} if src.get("ocr") else {}),
             }
             results.append({"id": sid, "status": "updated", "pages": parsed_info["pages"], "captures": len(parsed_info["captures"]), "seeded": used_seed})
 
@@ -826,7 +1001,9 @@ def sync_sources(
     if not check_only:
         manifest["updated_at"] = utc_now_iso()
         save_json(root / "knowledge" / "manifest.json", manifest)
-        if results or rebuild_index:
+        if not reindex:
+            pass
+        elif results or rebuild_index:
             rebuild_fts_index(root, manifest, sources_cfg=sources_cfg)
         else:
             generate_catalog_md(root, sources_cfg, manifest)

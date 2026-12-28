@@ -216,6 +216,7 @@ Cuando el usuario adjunte un JSON GRP o solicite validar un archivo conforme a l
 | :--- | :--- |
 | **Pilar 1 — Marco Federal (LGCG, CONAC, Matrices, LDF, LCF)** | [marco-federal-conac.md](./references/marco-federal-conac.md) |
 | **Pilar 2 — Marco Local Jalisco (Fiscalización, ASEJ, Hacienda, Obra, Compras)** | [marco-jalisco-asej.md](./references/marco-jalisco-asej.md) |
+| **Municipios de Jalisco — Ley de Ingresos, Tesorería, Agua y Catastro por municipio** | [municipios-jalisco.md](./references/municipios-jalisco.md) |
 | **Pilar 3 — Fiscal SAT (CFDI 4.0, 69-B, ISR/Nómina), Patrimonio y SEvAC** | [fiscal-sat-patrimonio-sevac.md](./references/fiscal-sat-patrimonio-sevac.md) |
 | **Pilar 4+ — Reglas de los 12 Controles Automáticos GRP** | [validaciones-grp-auditoria.md](./references/validaciones-grp-auditoria.md) |
 | **Pilares 5, 6 y 7 — Deuda Pública/RPU, Tesorería/Bancos, Nómina/IPEJAL** | [deuda-tesoreria-nomina-jalisco.md](./references/deuda-tesoreria-nomina-jalisco.md) |
@@ -271,7 +272,7 @@ Eres un ingeniero de software contable gubernamental (GRP) para municipios, OPDs
 
 
 def build_gemini_gems_knowledge(skill_src: Path, sources_index_md: str, out_knowledge: Path) -> list[Path]:
-    """Consolida las 11 referencias, checklist e indice oficial en 4 archivos (<= 10 limite de Gems)."""
+    """Consolida las 12 referencias, checklist e indice oficial en 4 archivos (<= 10 limite de Gems)."""
     if out_knowledge.exists():
         shutil.rmtree(out_knowledge)
     out_knowledge.mkdir(parents=True, exist_ok=True)
@@ -286,6 +287,7 @@ def build_gemini_gems_knowledge(skill_src: Path, sources_index_md: str, out_know
             [
                 (refs_dir / "marco-federal-conac.md", None),
                 (refs_dir / "marco-jalisco-asej.md", None),
+                (refs_dir / "municipios-jalisco.md", None),
                 (refs_dir / "fiscal-sat-patrimonio-sevac.md", None),
             ],
         ),

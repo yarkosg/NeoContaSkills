@@ -4,11 +4,13 @@
 from __future__ import annotations
 
 import argparse
+import datetime as dt
 import json
 import os
 import re
 import sqlite3
 import sys
+import unicodedata
 from pathlib import Path
 from typing import Any
 
@@ -24,6 +26,8 @@ def _default_root() -> Path:
     return REPO_ROOT
 MAX_READ_PAGES = 10
 DEFAULT_ARTICLE_MAX_CHARS = 4000
+OCR_MARK = "[OCR: CONFIRMAR CIFRA EN LA IMAGEN OFICIAL]"  # misma marca que sync_normativa.py
+MAX_DIAS_SIN_VERIFICAR = 10
 ANY_ARTICLE_HDR_RE = re.compile(
     r"^\s*(?:Art[ií]culo|ART[IÍ]CULO|Art\.)\s+\d+[^\n]{0,40}?(?:\.\-|\.-|\.|[-–—:]|\s|$)"
 )
@@ -41,6 +45,78 @@ def _load_manifest_map(root: Path) -> dict[str, dict[str, Any]]:
         return sources if isinstance(sources, dict) else {}
     except (OSError, json.JSONDecodeError):
         return {}
+
+
+def avisos_vigencia(root: Path, source_ids: set[str], hoy: dt.date | None = None) -> list[str]:
+    """Avisa si el texto de Jalisco consultado puede no ser el vigente (ver scripts/update_jalisco.py)."""
+    try:
+        manifest = json.loads((root / "knowledge" / "manifest.json").read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return []
+    fuentes = manifest.get("sources", {})
+    municipales = [
+        f"AVISO DE VIGENCIA: `{sid}` es norma interna publicada por {fuentes[sid]['authority']}. Vigencia no acreditada: "
+        f"la publicacion indica {'el ano ' + str(fuentes[sid]['anio']) + ' (puede ser el de su carga en el portal)' if fuentes[sid].get('anio') else 'ningun ano'}; confirma en la gaceta municipal."
+        + (f" Ademas, {fuentes[sid]['aviso']}." if fuentes[sid].get("aviso") else "")
+        for sid in sorted(source_ids)
+        if fuentes.get(sid, {}).get("origen")
+    ]
+    estado = manifest.get("jalisco") or {}
+    ids = {
+        sid
+        for sid in source_ids
+        if re.search(r"/legislacion/|/seccion/periodico/", str(fuentes.get(sid, {}).get("url", "")))
+    }
+    if not ids or not estado.get("ultima_verificacion"):
+        return municipales
+    avisos = municipales + [
+        f"AVISO DE VIGENCIA: el decreto {r['decreto']} (Periodico Oficial, {r['fecha']}, {r['url']}) modifica "
+        f"`{r['source_id']}` y el texto del Congreso todavia no lo integra."
+        for r in estado.get("reformas_sin_consolidar", [])
+        if r["source_id"] in ids
+    ]
+    dias = ((hoy or dt.date.today()) - dt.date.fromisoformat(estado["ultima_verificacion"])).days
+    if dias > MAX_DIAS_SIN_VERIFICAR:
+        avisos.append(
+            f"AVISO DE VIGENCIA: la ultima verificacion contra la fuente oficial fue el {estado['ultima_verificacion']} "
+            f"(hace {dias} dias). Ejecuta: python scripts/update_jalisco.py"
+        )
+    return avisos
+
+
+def cobertura(root: Path, municipio: str) -> dict[str, Any] | None:
+    """Que normas de un municipio estan en el banco, cuales solo tienen enlace y que ley estatal rige si no hay."""
+    plano = unicodedata.normalize("NFKD", municipio.lower()).encode("ascii", "ignore").decode()
+    slug = re.sub(r"[^a-z0-9]+", "-", plano).strip("-").removeprefix("municipio-")
+    data = json.loads((root / "knowledge" / "cobertura-municipal.json").read_text(encoding="utf-8"))
+    ficha = data["municipios"].get(slug)
+    if not ficha:
+        return None
+    anuales = sorted(k for k in _load_manifest_map(root) if re.fullmatch(rf"mun-{slug}-(ingresos|catastro)-\d{{4}}", k))
+    normas = [{"tipo": k, **t, **ficha["normas"].get(k, {"estado": "no-localizado"})} for k, t in data["tipos"].items()]
+    return {"municipio": ficha["nombre"], "verificado": data.get("ultima_verificacion"), "portal": ficha["portal"], "anuales": anuales, "normas": normas}
+
+
+def cobertura_txt(c: dict[str, Any]) -> str:
+    lineas = [
+        f"# {c['municipio']}: normas en el banco (revision del {c['verificado']})",
+        f"- **Ley de ingresos y tablas de valores:** {', '.join(f'`{s}`' for s in c['anuales']) or 'ninguna'}",
+    ]
+    if c["portal"].get("incrustado"):
+        lineas.append(f"- **Consulta manual:** el portal muestra archivos desde un servicio que no permite leerlos: {c['portal']['incrustado']}")
+    for n in c["normas"]:
+        if n["estado"] == "texto":
+            detalle = f"`{n['source_id']}` ({n.get('anio') or 'sin año declarado'})"
+        elif n["estado"] == "solo-enlace":
+            detalle = f"solo enlace, {n['motivo']}: {n['url']}"
+        elif n["estado"] == "abrogado":
+            detalle = f"el portal lo marca abrogado: {n['url']}"
+        else:
+            detalle = "no localizado en las fuentes oficiales revisadas (no significa que no exista)"
+        rige = "" if n["estado"] == "texto" else f". Ley aplicable: {', '.join(f'`{s}`' for s in n['suple'])}"
+        lineas.append(f"- **{n['titulo']}:** {detalle}{rige}")
+        lineas += [f"  - Tambien publicado: {o['titulo']}: {o['url']}" for o in n.get("otros", [])]
+    return "\n".join(lineas)
 
 
 def format_citation_line(meta: dict[str, Any], location: str) -> str:
@@ -67,6 +143,8 @@ def format_citation_line(meta: dict[str, Any], location: str) -> str:
     sha = str(meta.get("sha256") or "").strip()
     if sha:
         parts.append(f"SHA256: `{sha[:12]}`")
+    if meta.get("ocr"):
+        parts.append(OCR_MARK)
     return " | ".join(parts)
 
 
@@ -127,6 +205,7 @@ def list_sources(
                 "status": r[12] or m.get("status", ""),
                 "sha256": m.get("sha256", ""),
                 "retrieved_at": m.get("retrieved_at", ""),
+                "ocr": bool(m.get("ocr")),
             }
         )
     return items
@@ -193,6 +272,7 @@ def query_index(
             "pdf_path": m.get("pdf_path", ""),
             "sha256": m.get("sha256", ""),
             "retrieved_at": m.get("retrieved_at", ""),
+            "ocr": m.get("ocr", False),
             "excerpt": r[7],
         }
         item["citation_line"] = format_citation_line(item, f"Página {page}")
@@ -253,6 +333,7 @@ def read_pages(
         "pdf_path": meta.get("pdf_path", ""),
         "sha256": meta.get("sha256", ""),
         "retrieved_at": meta.get("retrieved_at", ""),
+        "ocr": meta.get("ocr", False),
         "total_pages": meta["pages"],
         "requested": page_spec,
         "pages": selected,
@@ -377,6 +458,7 @@ def extract_article(
         "pdf_path": meta.get("pdf_path", ""),
         "sha256": meta.get("sha256", ""),
         "retrieved_at": meta.get("retrieved_at", ""),
+        "ocr": meta.get("ocr", False),
         "requested_article": article_ref,
     }
 
@@ -426,6 +508,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--category", help="Filtrar por categoria tematica (ej. 03-manual-contabilidad-y-matrices).")
     parser.add_argument("--pillar", help="Filtrar por pilar (ej. pilar-01, pilar-12, saneamiento, atipicos).")
     parser.add_argument("--source", dest="source_id", help="Filtrar por source_id.")
+    parser.add_argument("--cobertura", metavar="MUNICIPIO", help="Que normas de un municipio hay, cuales faltan y que ley rige en su lugar.")
     parser.add_argument("--list", action="store_true", help="Lista documentos disponibles segun filtros.")
     parser.add_argument("--read", dest="read_id", help="Lee paginas exactas del source_id indicado.")
     parser.add_argument("--article", help="Extrae un articulo exacto (ej. 38, 69-B) de la fuente indicada.")
@@ -439,6 +522,13 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
 
     root = Path(args.root).resolve()
+    if args.cobertura:
+        c = cobertura(root, args.cobertura)
+        if args.format == "json":
+            print(json.dumps(c, ensure_ascii=False, indent=2))
+        else:
+            print(cobertura_txt(c) if c else f"'{args.cobertura}' no esta entre los municipios revisados: ver knowledge/COBERTURA-MUNICIPAL.md")
+        return 2 if args.strict and not c else 0
     db_path = root / "knowledge" / "index" / "normativa.sqlite"
     if not db_path.exists():
         msg = "Banco normativo no sincronizado aun. Ejecuta: python scripts/sync_normativa.py --all"
@@ -453,6 +543,7 @@ def main(argv: list[str] | None = None) -> int:
         if not target_sid:
             parser.error("--article requiere --source <source_id> o --read <source_id>.")
         art = extract_article(root, target_sid, args.article, full=args.full)
+        art["avisos"] = avisos_vigencia(root, {target_sid})
         if args.format == "json":
             print(json.dumps(art, ensure_ascii=False, indent=2))
             return 2 if (args.strict and not art["found"]) else 0
@@ -460,12 +551,16 @@ def main(argv: list[str] | None = None) -> int:
             print(art["message"])
             print(f"Fuente consultada: {art['title']} (`{art['source_id']}`) | URL: {art['url']}")
             print(f"Archivo MD: {art['md_path']}")
+            for aviso in art["avisos"]:
+                print(aviso)
             return 2 if args.strict else 0
         print(f"# {art['title']} — Artículo {art['requested_article']}")
         print(f"- **Cita verificada:** {art['citation_line']}")
         if art.get("pdf_path"):
             print(f"- **PDF local:** `{art['pdf_path']}`")
         print(f"- **Páginas:** {', '.join(str(p) for p in art['pages'])}")
+        for aviso in art["avisos"]:
+            print(f"- **{aviso}**")
         print()
         print(art["text"])
         return 0
@@ -485,6 +580,7 @@ def main(argv: list[str] | None = None) -> int:
 
     if args.read_id:
         doc = read_pages(root, args.read_id, page_spec=args.page, allow_all=args.all_pages)
+        doc["avisos"] = avisos_vigencia(root, {args.read_id})
         if args.format == "json":
             print(json.dumps(doc, ensure_ascii=False, indent=2))
             return 0
@@ -492,6 +588,8 @@ def main(argv: list[str] | None = None) -> int:
         print(f"- **Cita verificada:** {doc['citation_line']}")
         if doc.get("pdf_path"):
             print(f"- **PDF local:** `{doc['pdf_path']}`")
+        for aviso in doc["avisos"]:
+            print(f"- **{aviso}**")
         print()
         for p in doc["pages"]:
             print(p["content"])
@@ -510,8 +608,9 @@ def main(argv: list[str] | None = None) -> int:
         source_id=args.source_id,
         limit=args.limit,
     )
+    avisos = avisos_vigencia(root, {h["source_id"] for h in hits})
     if args.format == "json":
-        print(json.dumps({"query": args.query, "results": hits}, ensure_ascii=False, indent=2))
+        print(json.dumps({"query": args.query, "results": hits, "avisos": avisos}, ensure_ascii=False, indent=2))
         return 2 if (args.strict and not hits) else 0
 
     if not hits:
@@ -523,6 +622,8 @@ def main(argv: list[str] | None = None) -> int:
         print(f"  Autoridad: {h.get('authority') or 'N/D'} | URL: {h.get('url') or 'N/D'}")
         print(f"  Cita verificada: {h['citation_line']}")
         print(f"  Extracto: {h['excerpt']}")
+    for aviso in avisos:
+        print(aviso)
     return 0
 
 

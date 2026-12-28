@@ -232,7 +232,12 @@ def validate_repo(root: Path) -> list[str]:
         root / "tests" / "evals",
         root / "tests" / "fixtures",
     ]
-    explicit_jsons = [root / "knowledge" / "sources.json", root / "knowledge" / "manifest.json"]
+    explicit_jsons = [
+        root / "knowledge" / "sources.json",
+        root / "knowledge" / "manifest.json",
+        root / "knowledge" / "municipios-jalisco.json",
+        root / "knowledge" / "cobertura-municipal.json",
+    ]
     for jd in json_dirs:
         if jd.exists():
             explicit_jsons.extend(sorted(jd.glob("*.json")))
@@ -254,10 +259,18 @@ def validate_repo(root: Path) -> list[str]:
             for s in sources:
                 if not KEBAB_RE.match(str(s.get("id", ""))):
                     errors.append(f"ID de fuente invalido en sources.json: {s.get('id')}")
-                if s.get("fetch_mode") not in {"pdf", "html_pdf_index", "html", "binary"}:
+                if s.get("fetch_mode") not in {"pdf", "html_pdf_index", "html", "binary", "periodico", "manual", "municipal"}:
                     errors.append(f"fetch_mode invalido en sources.json para {s.get('id')}")
+                if s.get("fetch_mode") == "municipal" and not (
+                    str(s.get("pagina_oficial", "")).startswith("http") and s.get("origen") in {"portal", "ficha-estatal", "compendio-federal"}
+                ):
+                    errors.append(f"Norma municipal sin pagina oficial u origen en sources.json: {s.get('id')}")
                 if not KEBAB_RE.match(str(s.get("category", ""))):
                     errors.append(f"Categoria invalida o faltante en sources.json para {s.get('id')}")
+                if str(s.get("id", "")).startswith("mun-"):
+                    municipio = str(s.get("category", "")).removeprefix("municipio-")
+                    if s.get("scope") != "jalisco" or not s["id"].startswith(f"mun-{municipio}-"):
+                        errors.append(f"Norma municipal fuera de la carpeta de su municipio en sources.json: {s['id']}")
                 if not isinstance(s.get("pillars"), list) or not s.get("pillars"):
                     errors.append(f"Lista 'pillars' faltante o vacia en sources.json para {s.get('id')}")
         elif jf.name == "manifest.json":
