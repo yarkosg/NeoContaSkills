@@ -1,6 +1,6 @@
 # Catalogo Maestro AI-First del Banco Normativo (`knowledge/`)
 
-> **Fuentes registradas:** 1652 | **Ultima actualizacion:** 2026-12-23T03:12:06Z
+> **Fuentes registradas:** 1703 | **Ultima actualizacion:** 2026-12-29T01:00:44Z
 > Archivo autogenerado por `scripts/sync_normativa.py`. No editar manualmente.
 
 ## Flujo Rapido de Consulta para IA / Skill / Agente
@@ -22,11 +22,11 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | Pilar | Fuentes | Documentos Clave (`source_id`) | Consulta Rapida |
 | :--- | ---: | :--- | :--- |
 | **Pilar 1 — Marco Federal (LGCG, CONAC, LDF, LCF)** | 72 | `lgcg`, `ldfefm`, `lcf`, `conac-nor-01-01-003` (+68) | `query_normativa.py --list --pillar pilar-01` |
-| **Pilar 2 — Marco Local Jalisco (Fiscalizacion, ASEJ, Hacienda, Obra, Compras)** | 1160 | `asej-formato-presupuesto-egresos-2026-asej-v4`, `asej-formato-37-i-flujocontable-avances-estatal-asej`, `asej-instructivo-presupuesto-municipal-asej`, `asej-presupuesto-municipal-base-gestion-financiera-asej` (+1156) | `query_normativa.py --list --pillar pilar-02` |
+| **Pilar 2 — Marco Local Jalisco (Fiscalizacion, ASEJ, Hacienda, Obra, Compras)** | 1211 | `asej-formato-presupuesto-egresos-2026-asej-v4`, `asej-formato-37-i-flujocontable-avances-estatal-asej`, `asej-instructivo-presupuesto-municipal-asej`, `asej-presupuesto-municipal-base-gestion-financiera-asej` (+1207) | `query_normativa.py --list --pillar pilar-02` |
 | **Pilar 3 — Fiscal SAT, Control Patrimonial y SEvAC** | 84 | `cff`, `lisr`, `liva`, `conac-nor-01-01-003` (+80) | `query_normativa.py --list --pillar pilar-03` |
 | **Pilar 4 — Auditoria Logica GRP, Matrices, EEFF y Cierre** | 30 | `lgcg`, `conac-nor-01-18-001`, `conac-nor-01-01-005`, `conac-nor-01-06-002` (+26) | `query_normativa.py --list --pillar pilar-04` |
-| **Pilar 5 — Deuda Publica, RPU y Contingencias** | 451 | `ldfefm`, `conac-nor-01-18-001`, `conac-nor-01-06-001`, `conac-nor-01-08-005` (+447) | `query_normativa.py --list --pillar pilar-05` |
-| **Pilar 6 — Tesoreria, Bancos y Reintegros** | 742 | `lcf`, `conac-nor-01-18-001`, `conac-nor-01-06-001`, `conac-nor-01-08-007` (+738) | `query_normativa.py --list --pillar pilar-06` |
+| **Pilar 5 — Deuda Publica, RPU y Contingencias** | 502 | `ldfefm`, `conac-nor-01-18-001`, `conac-nor-01-06-001`, `conac-nor-01-08-005` (+498) | `query_normativa.py --list --pillar pilar-05` |
+| **Pilar 6 — Tesoreria, Bancos y Reintegros** | 793 | `lcf`, `conac-nor-01-18-001`, `conac-nor-01-06-001`, `conac-nor-01-08-007` (+789) | `query_normativa.py --list --pillar pilar-06` |
 | **Pilar 7 — Nomina, Seguridad Social e IPEJAL** | 135 | `lisr`, `conac-nor-01-14-019`, `sat-portal`, `ipejal-portal` (+131) | `query_normativa.py --list --pillar pilar-07` |
 | **Pilar 8 — Control Interno, Bitacora y Entrega-Recepcion** | 135 | `lgra`, `conac-nor-01-13-002`, `conac-nor-01-12-002`, `asej-lineamientos-entrega-recepcion-asej` (+131) | `query_normativa.py --list --pillar pilar-08` |
 | **Pilar 9 — Tipos de Ente en Jalisco (Municipios, OPDs, Fideicomisos)** | 140 | `conac-nor-01-10-001`, `conac-nor-01-10-002`, `conac-nor-01-04-004`, `conac-nor-01-04-007` (+136) | `query_normativa.py --list --pillar pilar-09` |
@@ -701,7 +701,7 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-cuautla-ingresos-2026` | Ley de Ingresos del Municipio de Cuautla, Jalisco, para el ejercicio fiscal 2026 | pilar-02, pilar-05, pilar-06 | 88 | 37 | [mun-cuautla-ingresos-2026.md](./markdown/jalisco/municipio-cuautla/mun-cuautla-ingresos-2026.md) |
 | `mun-cuautla-ingresos-2027` | Ley de Ingresos del Municipio de Cuautla, Jalisco, para el ejercicio fiscal 2027 | pilar-02, pilar-05, pilar-06 | 93 | 0 | [mun-cuautla-ingresos-2027.md](./markdown/jalisco/municipio-cuautla/mun-cuautla-ingresos-2027.md) |
 
-### `jalisco/municipio-cuquio` (4)
+### `jalisco/municipio-cuquio` (5)
 
 | ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
 | :--- | :--- | :--- | ---: | ---: | :--- |
@@ -709,6 +709,7 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-cuquio-ingresos-2026` | Ley de Ingresos del Municipio de Cuquío, Jalisco, para el ejercicio fiscal 2026 | pilar-02, pilar-05, pilar-06 | 110 | 40 | [mun-cuquio-ingresos-2026.md](./markdown/jalisco/municipio-cuquio/mun-cuquio-ingresos-2026.md) |
 | `mun-cuquio-justicia-civica` | III. Los bandos de policía y gobierno, reglamentos, decretos, acuerdos, circulares y demás (Municipio de Cuquío, Jalisco) | pilar-02, pilar-06 | 35 | 0 | [mun-cuquio-justicia-civica.md](./markdown/jalisco/municipio-cuquio/mun-cuquio-justicia-civica.md) |
 | `mun-cuquio-presupuesto-egresos` | Presupuesto de egresos 2026 (Municipio de Cuquío, Jalisco) | pilar-02, pilar-11 | 13 | 0 | [mun-cuquio-presupuesto-egresos.md](./markdown/jalisco/municipio-cuquio/mun-cuquio-presupuesto-egresos.md) |
+| `mun-cuquio-ingresos-2027` | Ley de Ingresos del Municipio de Cuquío, Jalisco, para el ejercicio fiscal 2027 | pilar-02, pilar-05, pilar-06 | 96 | 0 | [mun-cuquio-ingresos-2027.md](./markdown/jalisco/municipio-cuquio/mun-cuquio-ingresos-2027.md) |
 
 ### `jalisco/municipio-degollado` (15)
 
@@ -895,7 +896,7 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-guachinango-ingresos-2026` | Ley de Ingresos del Municipio de Guachinango, Jalisco, para el ejercicio fiscal 2026 | pilar-02, pilar-05, pilar-06 | 90 | 40 | [mun-guachinango-ingresos-2026.md](./markdown/jalisco/municipio-guachinango/mun-guachinango-ingresos-2026.md) |
 | `mun-guachinango-ingresos-2027` | Ley de Ingresos del Municipio de Guachinango, Jalisco, para el ejercicio fiscal 2027 | pilar-02, pilar-05, pilar-06 | 96 | 0 | [mun-guachinango-ingresos-2027.md](./markdown/jalisco/municipio-guachinango/mun-guachinango-ingresos-2027.md) |
 
-### `jalisco/municipio-guadalajara` (21)
+### `jalisco/municipio-guadalajara` (22)
 
 | ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
 | :--- | :--- | :--- | ---: | ---: | :--- |
@@ -920,6 +921,7 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-guadalajara-organico` | Código de Gobierno del Municipio de Guadalajara Última reforma: 17 Septiembre, 2026 (Municipio de Guadalajara, Jalisco) | pilar-09, pilar-08 | 234 | 0 | [mun-guadalajara-organico.md](./markdown/jalisco/municipio-guadalajara/mun-guadalajara-organico.md) |
 | `mun-guadalajara-entrega-recepcion` | ReglamentoEntregaRecepcionAdministracionPublicaGuadalajara (Municipio de Guadalajara, Jalisco) | pilar-08 | 12 | 0 | [mun-guadalajara-entrega-recepcion.md](./markdown/jalisco/municipio-guadalajara/mun-guadalajara-entrega-recepcion.md) |
 | `mun-guadalajara-contraloria` | Reglamento Interior de la Secretaría de la Contraloría del Municipio de Guadalajara (Municipio de Guadalajara, Jalisco) | pilar-08, pilar-15 | 6 | 0 | [mun-guadalajara-contraloria.md](./markdown/jalisco/municipio-guadalajara/mun-guadalajara-contraloria.md) |
+| `mun-guadalajara-ingresos-2027` | Ley de Ingresos del Municipio de Guadalajara, Jalisco, para el ejercicio fiscal 2027 | pilar-02, pilar-05, pilar-06 | 372 | 0 | [mun-guadalajara-ingresos-2027.md](./markdown/jalisco/municipio-guadalajara/mun-guadalajara-ingresos-2027.md) |
 
 ### `jalisco/municipio-hostotipaquillo` (4)
 
@@ -946,7 +948,7 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-huejucar-obra-publica` | Reglamento Municipal de Obras Públicas 2021 (Municipio de Huejúcar, Jalisco) | pilar-02, pilar-12 | 45 | 0 | [mun-huejucar-obra-publica.md](./markdown/jalisco/municipio-huejucar/mun-huejucar-obra-publica.md) |
 | `mun-huejucar-interior-ayuntamiento` | Reglamento de Sesiones del Ayuntamiento del Municipio de Huejúcar, Jalisco (Municipio de Huejúcar, Jalisco) | pilar-09 | 7 | 0 | [mun-huejucar-interior-ayuntamiento.md](./markdown/jalisco/municipio-huejucar/mun-huejucar-interior-ayuntamiento.md) |
 
-### `jalisco/municipio-huejuquilla-el-alto` (9)
+### `jalisco/municipio-huejuquilla-el-alto` (10)
 
 | ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
 | :--- | :--- | :--- | ---: | ---: | :--- |
@@ -959,6 +961,7 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-huejuquilla-el-alto-vehiculos` | Reglamento Interno para el Uso de Vehiculos Oficiales del Gobierno Municipal de Huejuquilla el Alto, Jalisco (Municipio de Huejuquilla el Alto, Jalisco) | pilar-03 | 10 | 0 | [mun-huejuquilla-el-alto-vehiculos.md](./markdown/jalisco/municipio-huejuquilla-el-alto/mun-huejuquilla-el-alto-vehiculos.md) |
 | `mun-huejuquilla-el-alto-justicia-civica` | Reglamento municipal de bando de policía y buen gobierno para el municipio de huejuquilla el alto (Municipio de Huejuquilla el Alto, Jalisco) | pilar-02, pilar-06 | 45 | 0 | [mun-huejuquilla-el-alto-justicia-civica.md](./markdown/jalisco/municipio-huejuquilla-el-alto/mun-huejuquilla-el-alto-justicia-civica.md) |
 | `mun-huejuquilla-el-alto-carrera-policial` | Reglamento de la policía preventiva del municipio de huejuquilla el alto, jalisco (Municipio de Huejuquilla el Alto, Jalisco) | pilar-07 | 49 | 0 | [mun-huejuquilla-el-alto-carrera-policial.md](./markdown/jalisco/municipio-huejuquilla-el-alto/mun-huejuquilla-el-alto-carrera-policial.md) |
+| `mun-huejuquilla-el-alto-ingresos-2027` | Ley de Ingresos del Municipio de Huejuquilla el Alto, Jalisco, para el ejercicio fiscal 2027 | pilar-02, pilar-05, pilar-06 | 88 | 0 | [mun-huejuquilla-el-alto-ingresos-2027.md](./markdown/jalisco/municipio-huejuquilla-el-alto/mun-huejuquilla-el-alto-ingresos-2027.md) |
 
 ### `jalisco/municipio-ixtlahuacan-de-los-membrillos` (14)
 
@@ -979,7 +982,7 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-ixtlahuacan-de-los-membrillos-organico` | Reglamento del Gobierno y la Administracion Publica Del Ayuntamiento de Ixtlahuacán de los Membrillos, Jalisco (Municipio de Ixtlahuacán de los Membrillos, Jalisco) | pilar-09, pilar-08 | 143 | 0 | [mun-ixtlahuacan-de-los-membrillos-organico.md](./markdown/jalisco/municipio-ixtlahuacan-de-los-membrillos/mun-ixtlahuacan-de-los-membrillos-organico.md) |
 | `mun-ixtlahuacan-de-los-membrillos-contraloria` | Reglamento Interior del Órgano de Control Interno del Ayuntamiento Constitucional de Ixtlahuacán de los Membrillos, Jalisco (Municipio de Ixtlahuacán de los Membrillos, Jalisco) | pilar-08, pilar-15 | 16 | 0 | [mun-ixtlahuacan-de-los-membrillos-contraloria.md](./markdown/jalisco/municipio-ixtlahuacan-de-los-membrillos/mun-ixtlahuacan-de-los-membrillos-contraloria.md) |
 
-### `jalisco/municipio-ixtlahuacan-del-rio` (4)
+### `jalisco/municipio-ixtlahuacan-del-rio` (5)
 
 | ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
 | :--- | :--- | :--- | ---: | ---: | :--- |
@@ -987,8 +990,9 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-ixtlahuacan-del-rio-catastro-2027` | Tablas de Valores Unitarios de Suelo y Construcción del Municipio de Ixtlahuacán del Río, ejercicio 2027 | pilar-02, pilar-05, pilar-13 | 78 | 0 | [mun-ixtlahuacan-del-rio-catastro-2027.md](./markdown/jalisco/municipio-ixtlahuacan-del-rio/mun-ixtlahuacan-del-rio-catastro-2027.md) |
 | `mun-ixtlahuacan-del-rio-ingresos-2026` | Ley de Ingresos del Municipio de Ixtlahuacán del Río, Jalisco, para el ejercicio fiscal 2026 | pilar-02, pilar-05, pilar-06 | 97 | 40 | [mun-ixtlahuacan-del-rio-ingresos-2026.md](./markdown/jalisco/municipio-ixtlahuacan-del-rio/mun-ixtlahuacan-del-rio-ingresos-2026.md) |
 | `mun-ixtlahuacan-del-rio-estacionamientos` | REGLAMENTO DE ESTACIONAMIENTOS (Municipio de Ixtlahuacán del Río, Jalisco) | pilar-02, pilar-06 | 8 | 0 | [mun-ixtlahuacan-del-rio-estacionamientos.md](./markdown/jalisco/municipio-ixtlahuacan-del-rio/mun-ixtlahuacan-del-rio-estacionamientos.md) |
+| `mun-ixtlahuacan-del-rio-ingresos-2027` | Ley de Ingresos del Municipio de Ixtlahuacán del Río, Jalisco, para el ejercicio fiscal 2027 | pilar-02, pilar-05, pilar-06 | 96 | 0 | [mun-ixtlahuacan-del-rio-ingresos-2027.md](./markdown/jalisco/municipio-ixtlahuacan-del-rio/mun-ixtlahuacan-del-rio-ingresos-2027.md) |
 
-### `jalisco/municipio-jalostotitlan` (21)
+### `jalisco/municipio-jalostotitlan` (22)
 
 | ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
 | :--- | :--- | :--- | ---: | ---: | :--- |
@@ -1013,8 +1017,9 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-jalostotitlan-carrera-policial` | Reglamento del Servicio Profesional de Carrera Policial (Municipio de Jalostotitlán, Jalisco) | pilar-07 | 26 | 0 | [mun-jalostotitlan-carrera-policial.md](./markdown/jalisco/municipio-jalostotitlan/mun-jalostotitlan-carrera-policial.md) |
 | `mun-jalostotitlan-organico` | Reglamento del Gobierno y de la Administración Pública (Municipio de Jalostotitlán, Jalisco) | pilar-09, pilar-08 | 89 | 0 | [mun-jalostotitlan-organico.md](./markdown/jalisco/municipio-jalostotitlan/mun-jalostotitlan-organico.md) |
 | `mun-jalostotitlan-archivo` | Reglamento de Archivo Municipal Reglamento de Tránsito y Vialidad Reglamento de Protección al Medio Ambiente Reglamento de Gobierno y Administración Municipal Reglamento de Estacionamiento (Municipio de Jalostotitlán, Jalisco) | pilar-16 | 6 | 0 | [mun-jalostotitlan-archivo.md](./markdown/jalisco/municipio-jalostotitlan/mun-jalostotitlan-archivo.md) |
+| `mun-jalostotitlan-ingresos-2027` | Ley de Ingresos del Municipio de Jalostotitlán, Jalisco, para el ejercicio fiscal 2027 | pilar-02, pilar-05, pilar-06 | 104 | 0 | [mun-jalostotitlan-ingresos-2027.md](./markdown/jalisco/municipio-jalostotitlan/mun-jalostotitlan-ingresos-2027.md) |
 
-### `jalisco/municipio-jamay` (4)
+### `jalisco/municipio-jamay` (5)
 
 | ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
 | :--- | :--- | :--- | ---: | ---: | :--- |
@@ -1022,8 +1027,9 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-jamay-catastro-2027` | Tablas de Valores Unitarios de Suelo y Construcción del Municipio de Jamay, ejercicio 2027 | pilar-02, pilar-05, pilar-13 | 58 | 0 | [mun-jamay-catastro-2027.md](./markdown/jalisco/municipio-jamay/mun-jamay-catastro-2027.md) |
 | `mun-jamay-ingresos-2026` | Ley de Ingresos del Municipio de Jamay, Jalisco, para el ejercicio fiscal 2026 | pilar-02, pilar-05, pilar-06 | 103 | 40 | [mun-jamay-ingresos-2026.md](./markdown/jalisco/municipio-jamay/mun-jamay-ingresos-2026.md) |
 | `mun-jamay-aseo` | Reglamento Municipal del Servicio de Aseo Público Jamay, Jalisco 2010 - 2012 (Municipio de Jamay, Jalisco) | pilar-02, pilar-06 | 20 | 0 | [mun-jamay-aseo.md](./markdown/jalisco/municipio-jamay/mun-jamay-aseo.md) |
+| `mun-jamay-ingresos-2027` | Ley de Ingresos del Municipio de Jamay, Jalisco, para el ejercicio fiscal 2027 | pilar-02, pilar-05, pilar-06 | 112 | 0 | [mun-jamay-ingresos-2027.md](./markdown/jalisco/municipio-jamay/mun-jamay-ingresos-2027.md) |
 
-### `jalisco/municipio-jesus-maria` (5)
+### `jalisco/municipio-jesus-maria` (6)
 
 | ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
 | :--- | :--- | :--- | ---: | ---: | :--- |
@@ -1032,16 +1038,18 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-jesus-maria-ingresos-2026` | Ley de Ingresos del Municipio de Jesús María, Jalisco, para el ejercicio fiscal 2026 | pilar-02, pilar-05, pilar-06 | 87 | 37 | [mun-jesus-maria-ingresos-2026.md](./markdown/jalisco/municipio-jesus-maria/mun-jesus-maria-ingresos-2026.md) |
 | `mun-jesus-maria-justicia-civica` | Reglamento Municipal de Policía y Buen Gobierno (Municipio de Jesús María, Jalisco) | pilar-02, pilar-06 | 6 | 0 | [mun-jesus-maria-justicia-civica.md](./markdown/jalisco/municipio-jesus-maria/mun-jesus-maria-justicia-civica.md) |
 | `mun-jesus-maria-organico` | Reglamento del Gobierno y Administración Pública Municipal (Municipio de Jesús María, Jalisco) | pilar-09, pilar-08 | 34 | 0 | [mun-jesus-maria-organico.md](./markdown/jalisco/municipio-jesus-maria/mun-jesus-maria-organico.md) |
+| `mun-jesus-maria-ingresos-2027` | Ley de Ingresos del Municipio de Jesús María, Jalisco, para el ejercicio fiscal 2027 | pilar-02, pilar-05, pilar-06 | 93 | 0 | [mun-jesus-maria-ingresos-2027.md](./markdown/jalisco/municipio-jesus-maria/mun-jesus-maria-ingresos-2027.md) |
 
-### `jalisco/municipio-jilotlan-de-los-dolores` (3)
+### `jalisco/municipio-jilotlan-de-los-dolores` (4)
 
 | ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
 | :--- | :--- | :--- | ---: | ---: | :--- |
 | `mun-jilotlan-de-los-dolores-catastro-2026` | Tablas de Valores Unitarios de Suelo y Construcción del Municipio de Jilotlán de los Dolores, ejercicio 2026 | pilar-02, pilar-05, pilar-13 | 38 | 0 | [mun-jilotlan-de-los-dolores-catastro-2026.md](./markdown/jalisco/municipio-jilotlan-de-los-dolores/mun-jilotlan-de-los-dolores-catastro-2026.md) |
 | `mun-jilotlan-de-los-dolores-catastro-2027` | Tablas de Valores Unitarios de Suelo y Construcción del Municipio de Jilotlán de los Dolores, ejercicio 2027 | pilar-02, pilar-05, pilar-13 | 38 | 0 | [mun-jilotlan-de-los-dolores-catastro-2027.md](./markdown/jalisco/municipio-jilotlan-de-los-dolores/mun-jilotlan-de-los-dolores-catastro-2027.md) |
 | `mun-jilotlan-de-los-dolores-ingresos-2026` | Ley de Ingresos del Municipio de Jilotlán de los Dolores, Jalisco, para el ejercicio fiscal 2026 | pilar-02, pilar-05, pilar-06 | 88 | 0 | [mun-jilotlan-de-los-dolores-ingresos-2026.md](./markdown/jalisco/municipio-jilotlan-de-los-dolores/mun-jilotlan-de-los-dolores-ingresos-2026.md) |
+| `mun-jilotlan-de-los-dolores-ingresos-2027` | Ley de Ingresos del Municipio de Jilotlán de los Dolores, Jalisco, para el ejercicio fiscal 2027 | pilar-02, pilar-05, pilar-06 | 85 | 0 | [mun-jilotlan-de-los-dolores-ingresos-2027.md](./markdown/jalisco/municipio-jilotlan-de-los-dolores/mun-jilotlan-de-los-dolores-ingresos-2027.md) |
 
-### `jalisco/municipio-jocotepec` (11)
+### `jalisco/municipio-jocotepec` (12)
 
 | ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
 | :--- | :--- | :--- | ---: | ---: | :--- |
@@ -1056,8 +1064,9 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-jocotepec-organico` | REGLAMENTO ORGANICO DEL AYUNTAMIENTO DEL MUNICIPIO DE JOCOTEPEC JALISCO (Municipio de Jocotepec, Jalisco) | pilar-09, pilar-08 | 112 | 0 | [mun-jocotepec-organico.md](./markdown/jalisco/municipio-jocotepec/mun-jocotepec-organico.md) |
 | `mun-jocotepec-archivo` | REGLAMENTO DE ARCHIVO GENERAL DEL MUNICIPIO DE JOCOTEPEC JAL (Municipio de Jocotepec, Jalisco) | pilar-16 | 19 | 0 | [mun-jocotepec-archivo.md](./markdown/jalisco/municipio-jocotepec/mun-jocotepec-archivo.md) |
 | `mun-jocotepec-obra-publica` | REGLAMENTO DE OBRA PÚBLICA PARA EL MUNICIPIO DE JOCOTEPEC (Municipio de Jocotepec, Jalisco) | pilar-02, pilar-12 | 25 | 0 | [mun-jocotepec-obra-publica.md](./markdown/jalisco/municipio-jocotepec/mun-jocotepec-obra-publica.md) |
+| `mun-jocotepec-ingresos-2027` | Ley de Ingresos del Municipio de Jocotepec, Jalisco, para el ejercicio fiscal 2027 | pilar-02, pilar-05, pilar-06 | 172 | 0 | [mun-jocotepec-ingresos-2027.md](./markdown/jalisco/municipio-jocotepec/mun-jocotepec-ingresos-2027.md) |
 
-### `jalisco/municipio-juanacatlan` (17)
+### `jalisco/municipio-juanacatlan` (18)
 
 | ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
 | :--- | :--- | :--- | ---: | ---: | :--- |
@@ -1078,32 +1087,36 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-juanacatlan-organico` | Reglamento Orgánico del Gobierno y la Administración Pública del Municipio - Documento/docx (168 KB) (Municipio de Juanacatlán, Jalisco) | pilar-09, pilar-08 | 187 | 0 | [mun-juanacatlan-organico.md](./markdown/jalisco/municipio-juanacatlan/mun-juanacatlan-organico.md) |
 | `mun-juanacatlan-contraloria` | Reglamento interior de la contraloria archivo/pdf (1.96 MB) (Municipio de Juanacatlán, Jalisco) | pilar-08, pilar-15 | 32 | 0 | [mun-juanacatlan-contraloria.md](./markdown/jalisco/municipio-juanacatlan/mun-juanacatlan-contraloria.md) |
 | `mun-juanacatlan-archivo` | REGLAMENTO DEL ARCHIVO MUNICIPAL DE JUANACATLÁN (Municipio de Juanacatlán, Jalisco) | pilar-16 | 1 | 0 | [mun-juanacatlan-archivo.md](./markdown/jalisco/municipio-juanacatlan/mun-juanacatlan-archivo.md) |
+| `mun-juanacatlan-ingresos-2027` | Ley de Ingresos del Municipio de Juanacatlán, Jalisco, para el ejercicio fiscal 2027 | pilar-02, pilar-05, pilar-06 | 104 | 0 | [mun-juanacatlan-ingresos-2027.md](./markdown/jalisco/municipio-juanacatlan/mun-juanacatlan-ingresos-2027.md) |
 
-### `jalisco/municipio-juchitlan` (3)
+### `jalisco/municipio-juchitlan` (4)
 
 | ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
 | :--- | :--- | :--- | ---: | ---: | :--- |
 | `mun-juchitlan-catastro-2026` | Tablas de Valores Unitarios de Suelo y Construcción del Municipio de Juchitlán, ejercicio 2026 | pilar-02, pilar-05, pilar-13 | 46 | 0 | [mun-juchitlan-catastro-2026.md](./markdown/jalisco/municipio-juchitlan/mun-juchitlan-catastro-2026.md) |
 | `mun-juchitlan-catastro-2027` | Tablas de Valores Unitarios de Suelo y Construcción del Municipio de Juchitlán, ejercicio 2027 | pilar-02, pilar-05, pilar-13 | 46 | 0 | [mun-juchitlan-catastro-2027.md](./markdown/jalisco/municipio-juchitlan/mun-juchitlan-catastro-2027.md) |
 | `mun-juchitlan-ingresos-2026` | Ley de Ingresos del Municipio de Juchitlán, Jalisco, para el ejercicio fiscal 2026 | pilar-02, pilar-05, pilar-06 | 96 | 40 | [mun-juchitlan-ingresos-2026.md](./markdown/jalisco/municipio-juchitlan/mun-juchitlan-ingresos-2026.md) |
+| `mun-juchitlan-ingresos-2027` | Ley de Ingresos del Municipio de Juchitlán, Jalisco, para el ejercicio fiscal 2027 | pilar-02, pilar-05, pilar-06 | 104 | 0 | [mun-juchitlan-ingresos-2027.md](./markdown/jalisco/municipio-juchitlan/mun-juchitlan-ingresos-2027.md) |
 
-### `jalisco/municipio-la-barca` (3)
+### `jalisco/municipio-la-barca` (4)
 
 | ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
 | :--- | :--- | :--- | ---: | ---: | :--- |
 | `mun-la-barca-catastro-2026` | Tablas de Valores Unitarios de Suelo y Construcción del Municipio de La Barca, ejercicio 2026 | pilar-02, pilar-05, pilar-13 | 252 | 0 | [mun-la-barca-catastro-2026.md](./markdown/jalisco/municipio-la-barca/mun-la-barca-catastro-2026.md) |
 | `mun-la-barca-catastro-2027` | Tablas de Valores Unitarios de Suelo y Construcción del Municipio de La Barca, ejercicio 2027 | pilar-02, pilar-05, pilar-13 | 252 | 0 | [mun-la-barca-catastro-2027.md](./markdown/jalisco/municipio-la-barca/mun-la-barca-catastro-2027.md) |
 | `mun-la-barca-ingresos-2026` | Ley de Ingresos del Municipio de La Barca, Jalisco, para el ejercicio fiscal 2026 | pilar-02, pilar-05, pilar-06 | 200 | 40 | [mun-la-barca-ingresos-2026.md](./markdown/jalisco/municipio-la-barca/mun-la-barca-ingresos-2026.md) |
+| `mun-la-barca-ingresos-2027` | Ley de Ingresos del Municipio de La Barca, Jalisco, para el ejercicio fiscal 2027 | pilar-02, pilar-05, pilar-06 | 148 | 0 | [mun-la-barca-ingresos-2027.md](./markdown/jalisco/municipio-la-barca/mun-la-barca-ingresos-2027.md) |
 
-### `jalisco/municipio-la-huerta` (3)
+### `jalisco/municipio-la-huerta` (4)
 
 | ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
 | :--- | :--- | :--- | ---: | ---: | :--- |
 | `mun-la-huerta-catastro-2026` | Tablas de Valores Unitarios de Suelo y Construcción del Municipio de La Huerta, ejercicio 2026 | pilar-02, pilar-05, pilar-13 | 300 | 0 | [mun-la-huerta-catastro-2026.md](./markdown/jalisco/municipio-la-huerta/mun-la-huerta-catastro-2026.md) |
 | `mun-la-huerta-catastro-2027` | Tablas de Valores Unitarios de Suelo y Construcción del Municipio de La Huerta, ejercicio 2027 | pilar-02, pilar-05, pilar-13 | 300 | 0 | [mun-la-huerta-catastro-2027.md](./markdown/jalisco/municipio-la-huerta/mun-la-huerta-catastro-2027.md) |
 | `mun-la-huerta-ingresos-2026` | Ley de Ingresos del Municipio de La Huerta, Jalisco, para el ejercicio fiscal 2026 | pilar-02, pilar-05, pilar-06 | 105 | 40 | [mun-la-huerta-ingresos-2026.md](./markdown/jalisco/municipio-la-huerta/mun-la-huerta-ingresos-2026.md) |
+| `mun-la-huerta-ingresos-2027` | Ley de Ingresos del Municipio de La Huerta, Jalisco, para el ejercicio fiscal 2027 | pilar-02, pilar-05, pilar-06 | 112 | 0 | [mun-la-huerta-ingresos-2027.md](./markdown/jalisco/municipio-la-huerta/mun-la-huerta-ingresos-2027.md) |
 
-### `jalisco/municipio-la-manzanilla-de-la-paz` (13)
+### `jalisco/municipio-la-manzanilla-de-la-paz` (14)
 
 | ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
 | :--- | :--- | :--- | ---: | ---: | :--- |
@@ -1120,8 +1133,9 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-la-manzanilla-de-la-paz-carrera-policial` | Reglamento de seguridad publica 2018-2021 (Municipio de La Manzanilla de la Paz, Jalisco) | pilar-07 | 40 | 0 | [mun-la-manzanilla-de-la-paz-carrera-policial.md](./markdown/jalisco/municipio-la-manzanilla-de-la-paz/mun-la-manzanilla-de-la-paz-carrera-policial.md) |
 | `mun-la-manzanilla-de-la-paz-contraloria` | REGLAMENTO INTERIOR DE LA CONTRALORIA 2018-2021 (Municipio de La Manzanilla de la Paz, Jalisco) | pilar-08, pilar-15 | 21 | 0 | [mun-la-manzanilla-de-la-paz-contraloria.md](./markdown/jalisco/municipio-la-manzanilla-de-la-paz/mun-la-manzanilla-de-la-paz-contraloria.md) |
 | `mun-la-manzanilla-de-la-paz-archivo` | REGLAMENTO DE ARCHIVO GENERAL 2018-2021 (Municipio de La Manzanilla de la Paz, Jalisco) | pilar-16 | 7 | 0 | [mun-la-manzanilla-de-la-paz-archivo.md](./markdown/jalisco/municipio-la-manzanilla-de-la-paz/mun-la-manzanilla-de-la-paz-archivo.md) |
+| `mun-la-manzanilla-de-la-paz-ingresos-2027` | Ley de Ingresos del Municipio de La Manzanilla de la Paz, Jalisco, para el ejercicio fiscal 2027 | pilar-02, pilar-05, pilar-06 | 108 | 0 | [mun-la-manzanilla-de-la-paz-ingresos-2027.md](./markdown/jalisco/municipio-la-manzanilla-de-la-paz/mun-la-manzanilla-de-la-paz-ingresos-2027.md) |
 
-### `jalisco/municipio-lagos-de-moreno` (9)
+### `jalisco/municipio-lagos-de-moreno` (10)
 
 | ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
 | :--- | :--- | :--- | ---: | ---: | :--- |
@@ -1134,8 +1148,9 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-lagos-de-moreno-organico` | Reglamento de la Administración Pública Municipal de Lagos de Moreno – última reforma 02 mayo 2023 (Municipio de Lagos de Moreno, Jalisco) | pilar-09, pilar-08 | 107 | 0 | [mun-lagos-de-moreno-organico.md](./markdown/jalisco/municipio-lagos-de-moreno/mun-lagos-de-moreno-organico.md) |
 | `mun-lagos-de-moreno-adquisiciones` | Reglamento de Compras Gubernamentales, Enajenaciones y Contrataciones de Servicios del Municipio de Lagos de Moreno Jalisco. Reglamento de Compras Gubernamentales, Enajenaciones y Contrataciones de Servicios del Municipi (Municipio de Lagos de Moreno, Jalisco) | pilar-02 | 58 | 0 | [mun-lagos-de-moreno-adquisiciones.md](./markdown/jalisco/municipio-lagos-de-moreno/mun-lagos-de-moreno-adquisiciones.md) |
 | `mun-lagos-de-moreno-archivo` | Manual de Servicios - Dirección General de Archivo Municipal 2024-2027 Manual de Servicios - Dirección General de Archivo Municipal 2024-2027 (Municipio de Lagos de Moreno, Jalisco) | pilar-16 | 10 | 0 | [mun-lagos-de-moreno-archivo.md](./markdown/jalisco/municipio-lagos-de-moreno/mun-lagos-de-moreno-archivo.md) |
+| `mun-lagos-de-moreno-ingresos-2027` | Ley de Ingresos del Municipio de Lagos de Moreno, Jalisco, para el ejercicio fiscal 2027 | pilar-02, pilar-05, pilar-06 | 120 | 0 | [mun-lagos-de-moreno-ingresos-2027.md](./markdown/jalisco/municipio-lagos-de-moreno/mun-lagos-de-moreno-ingresos-2027.md) |
 
-### `jalisco/municipio-magdalena` (12)
+### `jalisco/municipio-magdalena` (13)
 
 | ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
 | :--- | :--- | :--- | ---: | ---: | :--- |
@@ -1151,8 +1166,9 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-magdalena-plantilla` | PLANTILLA DE PERSONAL PARA EL AÑO 2026 (Municipio de Magdalena, Jalisco) | pilar-07 | 1 | 0 | [mun-magdalena-plantilla.md](./markdown/jalisco/municipio-magdalena/mun-magdalena-plantilla.md) |
 | `mun-magdalena-condiciones-trabajo` | Condiciones Generales de Trabajo Magdalena, Jalisco 28 JULIO 1999 (Municipio de Magdalena, Jalisco) | pilar-07 | 13 | 0 | [mun-magdalena-condiciones-trabajo.md](./markdown/jalisco/municipio-magdalena/mun-magdalena-condiciones-trabajo.md) |
 | `mun-magdalena-interior-ayuntamiento` | REGLAMENTO INTERNO DEL MUNICIPIO DE MAGDALENA, JALISCO (Municipio de Magdalena, Jalisco) | pilar-09 | 72 | 0 | [mun-magdalena-interior-ayuntamiento.md](./markdown/jalisco/municipio-magdalena/mun-magdalena-interior-ayuntamiento.md) |
+| `mun-magdalena-ingresos-2027` | Ley de Ingresos del Municipio de Magdalena, Jalisco, para el ejercicio fiscal 2027 | pilar-02, pilar-05, pilar-06 | 96 | 0 | [mun-magdalena-ingresos-2027.md](./markdown/jalisco/municipio-magdalena/mun-magdalena-ingresos-2027.md) |
 
-### `jalisco/municipio-mascota` (14)
+### `jalisco/municipio-mascota` (15)
 
 | ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
 | :--- | :--- | :--- | ---: | ---: | :--- |
@@ -1170,8 +1186,9 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-mascota-organico` | Reglamento de la administracion publica actualizado 2024 (Municipio de Mascota, Jalisco) | pilar-09, pilar-08 | 58 | 0 | [mun-mascota-organico.md](./markdown/jalisco/municipio-mascota/mun-mascota-organico.md) |
 | `mun-mascota-interior-ayuntamiento` | Reglamento del ayuntamiento de mascota, jalisco (Municipio de Mascota, Jalisco) | pilar-09 | 40 | 0 | [mun-mascota-interior-ayuntamiento.md](./markdown/jalisco/municipio-mascota/mun-mascota-interior-ayuntamiento.md) |
 | `mun-mascota-padron-licencias` | Reglamento de Comercio, Abastos y Mercados del Municipio de Mascota, Jalisco (Municipio de Mascota, Jalisco) | pilar-02, pilar-06 | 26 | 0 | [mun-mascota-padron-licencias.md](./markdown/jalisco/municipio-mascota/mun-mascota-padron-licencias.md) |
+| `mun-mascota-ingresos-2027` | Ley de Ingresos del Municipio de Mascota, Jalisco, para el ejercicio fiscal 2027 | pilar-02, pilar-05, pilar-06 | 132 | 0 | [mun-mascota-ingresos-2027.md](./markdown/jalisco/municipio-mascota/mun-mascota-ingresos-2027.md) |
 
-### `jalisco/municipio-mazamitla` (13)
+### `jalisco/municipio-mazamitla` (14)
 
 | ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
 | :--- | :--- | :--- | ---: | ---: | :--- |
@@ -1188,8 +1205,9 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-mazamitla-interior-ayuntamiento` | Reglamento Interno del Ayuntamiento Mazamitla 2021 2024 1 (Municipio de Mazamitla, Jalisco) | pilar-09 | 14 | 0 | [mun-mazamitla-interior-ayuntamiento.md](./markdown/jalisco/municipio-mazamitla/mun-mazamitla-interior-ayuntamiento.md) |
 | `mun-mazamitla-archivo` | REGLAMENTO INTERNO DE ARCHIVO (Municipio de Mazamitla, Jalisco) | pilar-16 | 13 | 0 | [mun-mazamitla-archivo.md](./markdown/jalisco/municipio-mazamitla/mun-mazamitla-archivo.md) |
 | `mun-mazamitla-mercados` | Reglamento Interno del Mercado Municipal de Mazamitla, Jalisco (Municipio de Mazamitla, Jalisco) | pilar-02, pilar-06 | 4 | 0 | [mun-mazamitla-mercados.md](./markdown/jalisco/municipio-mazamitla/mun-mazamitla-mercados.md) |
+| `mun-mazamitla-ingresos-2027` | Ley de Ingresos del Municipio de Mazamitla, Jalisco, para el ejercicio fiscal 2027 | pilar-02, pilar-05, pilar-06 | 136 | 0 | [mun-mazamitla-ingresos-2027.md](./markdown/jalisco/municipio-mazamitla/mun-mazamitla-ingresos-2027.md) |
 
-### `jalisco/municipio-mexticacan` (11)
+### `jalisco/municipio-mexticacan` (12)
 
 | ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
 | :--- | :--- | :--- | ---: | ---: | :--- |
@@ -1204,16 +1222,18 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-mexticacan-rastro` | Reglamento del Rastro Municipal de Mexticacán (Municipio de Mexticacán, Jalisco) | pilar-02, pilar-06 | 18 | 0 | [mun-mexticacan-rastro.md](./markdown/jalisco/municipio-mexticacan/mun-mexticacan-rastro.md) |
 | `mun-mexticacan-aseo` | Reglamento del Servicio Público de Limpia y Sanidad de Mexticacán (Municipio de Mexticacán, Jalisco) | pilar-02, pilar-06 | 22 | 0 | [mun-mexticacan-aseo.md](./markdown/jalisco/municipio-mexticacan/mun-mexticacan-aseo.md) |
 | `mun-mexticacan-agua` | Reglamento de Alcantarillado, Agua Potable y Saneamiento del Municipio Mexticacán (Municipio de Mexticacán, Jalisco) | pilar-02, pilar-06 | 37 | 0 | [mun-mexticacan-agua.md](./markdown/jalisco/municipio-mexticacan/mun-mexticacan-agua.md) |
+| `mun-mexticacan-ingresos-2027` | Ley de Ingresos del Municipio de Mexticacán, Jalisco, para el ejercicio fiscal 2027 | pilar-02, pilar-05, pilar-06 | 112 | 0 | [mun-mexticacan-ingresos-2027.md](./markdown/jalisco/municipio-mexticacan/mun-mexticacan-ingresos-2027.md) |
 
-### `jalisco/municipio-mezquitic` (3)
+### `jalisco/municipio-mezquitic` (4)
 
 | ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
 | :--- | :--- | :--- | ---: | ---: | :--- |
 | `mun-mezquitic-catastro-2026` | Tablas de Valores Unitarios de Suelo y Construcción del Municipio de Mezquitic, ejercicio 2026 | pilar-02, pilar-05, pilar-13 | 48 | 0 | [mun-mezquitic-catastro-2026.md](./markdown/jalisco/municipio-mezquitic/mun-mezquitic-catastro-2026.md) |
 | `mun-mezquitic-catastro-2027` | Tablas de Valores Unitarios de Suelo y Construcción del Municipio de Mezquitic, ejercicio 2027 | pilar-02, pilar-05, pilar-13 | 48 | 0 | [mun-mezquitic-catastro-2027.md](./markdown/jalisco/municipio-mezquitic/mun-mezquitic-catastro-2027.md) |
 | `mun-mezquitic-ingresos-2026` | Ley de Ingresos del Municipio de Mezquitic, Jalisco, para el ejercicio fiscal 2026 | pilar-02, pilar-05, pilar-06 | 90 | 40 | [mun-mezquitic-ingresos-2026.md](./markdown/jalisco/municipio-mezquitic/mun-mezquitic-ingresos-2026.md) |
+| `mun-mezquitic-ingresos-2027` | Ley de Ingresos del Municipio de Mezquitic, Jalisco, para el ejercicio fiscal 2027 | pilar-02, pilar-05, pilar-06 | 92 | 0 | [mun-mezquitic-ingresos-2027.md](./markdown/jalisco/municipio-mezquitic/mun-mezquitic-ingresos-2027.md) |
 
-### `jalisco/municipio-mixtlan` (10)
+### `jalisco/municipio-mixtlan` (11)
 
 | ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
 | :--- | :--- | :--- | ---: | ---: | :--- |
@@ -1227,8 +1247,9 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-mixtlan-plantilla` | PLANTILLA DE PERSONAL - AGOSTO 2025 (Municipio de Mixtlán, Jalisco) | pilar-07 | 1 | 0 | [mun-mixtlan-plantilla.md](./markdown/jalisco/municipio-mixtlan/mun-mixtlan-plantilla.md) |
 | `mun-mixtlan-carrera-policial` | REGLAMENTO DEL SERVICIO PROFESIONAL DE CARRERA POLICIAL PARA LOS ELEMENTOS OPERATIVOS DEL MUNICIPIO DE MIXTLAN, JALISCO (Municipio de Mixtlán, Jalisco) | pilar-07 | 29 | 0 | [mun-mixtlan-carrera-policial.md](./markdown/jalisco/municipio-mixtlan/mun-mixtlan-carrera-policial.md) |
 | `mun-mixtlan-organico` | REGLAMENTO DE GOBIERNO Y ADMINISTRACIÓN PÚBLICA MUNICIPAL DEL MUNICIPIO DE MIXTLÁN JALISCO (Municipio de Mixtlán, Jalisco) | pilar-09, pilar-08 | 184 | 0 | [mun-mixtlan-organico.md](./markdown/jalisco/municipio-mixtlan/mun-mixtlan-organico.md) |
+| `mun-mixtlan-ingresos-2027` | Ley de Ingresos del Municipio de Mixtlán, Jalisco, para el ejercicio fiscal 2027 | pilar-02, pilar-05, pilar-06 | 96 | 0 | [mun-mixtlan-ingresos-2027.md](./markdown/jalisco/municipio-mixtlan/mun-mixtlan-ingresos-2027.md) |
 
-### `jalisco/municipio-ocotlan` (19)
+### `jalisco/municipio-ocotlan` (20)
 
 | ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
 | :--- | :--- | :--- | ---: | ---: | :--- |
@@ -1251,8 +1272,9 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-ocotlan-interior-ayuntamiento` | Reglamento del Ayuntamiento de Ocotlán, Jalisco (Municipio de Ocotlán, Jalisco) | pilar-09 | 199 | 0 | [mun-ocotlan-interior-ayuntamiento.md](./markdown/jalisco/municipio-ocotlan/mun-ocotlan-interior-ayuntamiento.md) |
 | `mun-ocotlan-contraloria` | Reglamento de la Contraloria Ciudadana del Municipio de Ocotlan (Municipio de Ocotlán, Jalisco) | pilar-08, pilar-15 | 13 | 0 | [mun-ocotlan-contraloria.md](./markdown/jalisco/municipio-ocotlan/mun-ocotlan-contraloria.md) |
 | `mun-ocotlan-archivo` | Reglamento del Archivo Municipal para el Municipio de Ocotlán, Jalisco (Municipio de Ocotlán, Jalisco) | pilar-16 | 6 | 0 | [mun-ocotlan-archivo.md](./markdown/jalisco/municipio-ocotlan/mun-ocotlan-archivo.md) |
+| `mun-ocotlan-ingresos-2027` | Ley de Ingresos del Municipio de Ocotlán, Jalisco, para el ejercicio fiscal 2027 | pilar-02, pilar-05, pilar-06 | 164 | 0 | [mun-ocotlan-ingresos-2027.md](./markdown/jalisco/municipio-ocotlan/mun-ocotlan-ingresos-2027.md) |
 
-### `jalisco/municipio-ojuelos-de-jalisco` (7)
+### `jalisco/municipio-ojuelos-de-jalisco` (8)
 
 | ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
 | :--- | :--- | :--- | ---: | ---: | :--- |
@@ -1263,8 +1285,9 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-ojuelos-de-jalisco-adquisiciones` | Reglamento de compras Gubernamentales, Enajenaciones y Contrataciones (Municipio de Ojuelos de Jalisco, Jalisco) | pilar-02 | 45 | 0 | [mun-ojuelos-de-jalisco-adquisiciones.md](./markdown/jalisco/municipio-ojuelos-de-jalisco/mun-ojuelos-de-jalisco-adquisiciones.md) |
 | `mun-ojuelos-de-jalisco-interior-ayuntamiento` | Reglamento de sesiones del H. Ayuntamiento (Municipio de Ojuelos de Jalisco, Jalisco) | pilar-09 | 20 | 0 | [mun-ojuelos-de-jalisco-interior-ayuntamiento.md](./markdown/jalisco/municipio-ojuelos-de-jalisco/mun-ojuelos-de-jalisco-interior-ayuntamiento.md) |
 | `mun-ojuelos-de-jalisco-justicia-civica` | Reglamento de Policía y Buen Gobierno del Municipio de Ojuelos de Jalisco, Jal. (Municipio de Ojuelos de Jalisco, Jalisco) | pilar-02, pilar-06 | 17 | 0 | [mun-ojuelos-de-jalisco-justicia-civica.md](./markdown/jalisco/municipio-ojuelos-de-jalisco/mun-ojuelos-de-jalisco-justicia-civica.md) |
+| `mun-ojuelos-de-jalisco-ingresos-2027` | Ley de Ingresos del Municipio de Ojuelos de Jalisco, Jalisco, para el ejercicio fiscal 2027 | pilar-02, pilar-05, pilar-06 | 88 | 0 | [mun-ojuelos-de-jalisco-ingresos-2027.md](./markdown/jalisco/municipio-ojuelos-de-jalisco/mun-ojuelos-de-jalisco-ingresos-2027.md) |
 
-### `jalisco/municipio-pihuamo` (16)
+### `jalisco/municipio-pihuamo` (17)
 
 | ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
 | :--- | :--- | :--- | ---: | ---: | :--- |
@@ -1284,8 +1307,9 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-pihuamo-carrera-policial` | REGLAMENTO DE LA POLICIA PREVENTIVA Y VIAL DEL MUNICIPIO DE PIHUAMO JALISCO (Municipio de Pihuamo, Jalisco) | pilar-07 | 75 | 0 | [mun-pihuamo-carrera-policial.md](./markdown/jalisco/municipio-pihuamo/mun-pihuamo-carrera-policial.md) |
 | `mun-pihuamo-interior-ayuntamiento` | REGLAMENTO INTERNO DEL MUNICIPIO DE PIHUAMO (Municipio de Pihuamo, Jalisco) | pilar-09 | 102 | 0 | [mun-pihuamo-interior-ayuntamiento.md](./markdown/jalisco/municipio-pihuamo/mun-pihuamo-interior-ayuntamiento.md) |
 | `mun-pihuamo-archivo` | REGLAMENTO DEL ARCHIVO MUNICIPAL DE PIHUAMO JALISCO (Municipio de Pihuamo, Jalisco) | pilar-16 | 15 | 0 | [mun-pihuamo-archivo.md](./markdown/jalisco/municipio-pihuamo/mun-pihuamo-archivo.md) |
+| `mun-pihuamo-ingresos-2027` | Ley de Ingresos del Municipio de Pihuamo, Jalisco, para el ejercicio fiscal 2027 | pilar-02, pilar-05, pilar-06 | 104 | 0 | [mun-pihuamo-ingresos-2027.md](./markdown/jalisco/municipio-pihuamo/mun-pihuamo-ingresos-2027.md) |
 
-### `jalisco/municipio-poncitlan` (18)
+### `jalisco/municipio-poncitlan` (19)
 
 | ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
 | :--- | :--- | :--- | ---: | ---: | :--- |
@@ -1307,8 +1331,9 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-poncitlan-organico` | REGLAMENTO DE ASISTENCIA MEDICA PARA LOS MIEMBROS DE LA ADMINISTRACIÓN PÚBLICA MUNICIPAL (Municipio de Poncitlán, Jalisco) | pilar-09, pilar-08 | 11 | 0 | [mun-poncitlan-organico.md](./markdown/jalisco/municipio-poncitlan/mun-poncitlan-organico.md) |
 | `mun-poncitlan-interior-ayuntamiento` | REGLAMENTO INTERIOR DEL AYUNTAMIENTO DE PONCITLÁN, JALISCO (Municipio de Poncitlán, Jalisco) | pilar-09 | 44 | 0 | [mun-poncitlan-interior-ayuntamiento.md](./markdown/jalisco/municipio-poncitlan/mun-poncitlan-interior-ayuntamiento.md) |
 | `mun-poncitlan-contraloria` | REGLAMENTO INTERIOR DE LA CONTRALORIA MUNIICPAL DE PONCITLÁN (Municipio de Poncitlán, Jalisco) | pilar-08, pilar-15 | 11 | 0 | [mun-poncitlan-contraloria.md](./markdown/jalisco/municipio-poncitlan/mun-poncitlan-contraloria.md) |
+| `mun-poncitlan-ingresos-2027` | Ley de Ingresos del Municipio de Poncitlán, Jalisco, para el ejercicio fiscal 2027 | pilar-02, pilar-05, pilar-06 | 116 | 0 | [mun-poncitlan-ingresos-2027.md](./markdown/jalisco/municipio-poncitlan/mun-poncitlan-ingresos-2027.md) |
 
-### `jalisco/municipio-puerto-vallarta` (21)
+### `jalisco/municipio-puerto-vallarta` (22)
 
 | ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
 | :--- | :--- | :--- | ---: | ---: | :--- |
@@ -1333,8 +1358,9 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-puerto-vallarta-organico` | REGLAMENTO DEL GOBIERNO MUNICIPAL DE PUERTO VALLARTA, JALISCO. (Municipio de Puerto Vallarta, Jalisco) | pilar-09, pilar-08 | 277 | 0 | [mun-puerto-vallarta-organico.md](./markdown/jalisco/municipio-puerto-vallarta/mun-puerto-vallarta-organico.md) |
 | `mun-puerto-vallarta-entrega-recepcion` | REGLAMENTO PARA LA ENTREGA Y RECEPCION DE LA ADMINISTRACION PÚBLICA DEL MUNICIPIO DE PUERTO VALLARTA, JALISCO (Municipio de Puerto Vallarta, Jalisco) | pilar-08 | 10 | 0 | [mun-puerto-vallarta-entrega-recepcion.md](./markdown/jalisco/municipio-puerto-vallarta/mun-puerto-vallarta-entrega-recepcion.md) |
 | `mun-puerto-vallarta-archivo` | CUADRO GENERAL DE CLASIFICACION ARCHIVISTICA INFORMACIÓN DEL 2026 (Municipio de Puerto Vallarta, Jalisco) | pilar-16 | 1 | 0 | [mun-puerto-vallarta-archivo.md](./markdown/jalisco/municipio-puerto-vallarta/mun-puerto-vallarta-archivo.md) |
+| `mun-puerto-vallarta-ingresos-2027` | Ley de Ingresos del Municipio de Puerto Vallarta, Jalisco, para el ejercicio fiscal 2027 | pilar-02, pilar-05, pilar-06 | 212 | 0 | [mun-puerto-vallarta-ingresos-2027.md](./markdown/jalisco/municipio-puerto-vallarta/mun-puerto-vallarta-ingresos-2027.md) |
 
-### `jalisco/municipio-quitupan` (6)
+### `jalisco/municipio-quitupan` (7)
 
 | ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
 | :--- | :--- | :--- | ---: | ---: | :--- |
@@ -1344,8 +1370,9 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-quitupan-panteones` | Reglamento de panteones (Municipio de Quitupan, Jalisco) | pilar-02, pilar-06 | 14 | 0 | [mun-quitupan-panteones.md](./markdown/jalisco/municipio-quitupan/mun-quitupan-panteones.md) |
 | `mun-quitupan-agua` | Reglamentos de agua potable (Municipio de Quitupan, Jalisco) | pilar-02, pilar-06 | 13 | 0 | [mun-quitupan-agua.md](./markdown/jalisco/municipio-quitupan/mun-quitupan-agua.md) |
 | `mun-quitupan-justicia-civica` | REGLAMENTO DE POLICÍA Y BUEN GOBIERNO quitupan jal (Municipio de Quitupan, Jalisco) | pilar-02, pilar-06 | 41 | 0 | [mun-quitupan-justicia-civica.md](./markdown/jalisco/municipio-quitupan/mun-quitupan-justicia-civica.md) |
+| `mun-quitupan-ingresos-2027` | Ley de Ingresos del Municipio de Quitupan, Jalisco, para el ejercicio fiscal 2027 | pilar-02, pilar-05, pilar-06 | 92 | 0 | [mun-quitupan-ingresos-2027.md](./markdown/jalisco/municipio-quitupan/mun-quitupan-ingresos-2027.md) |
 
-### `jalisco/municipio-san-cristobal-de-la-barranca` (8)
+### `jalisco/municipio-san-cristobal-de-la-barranca` (9)
 
 | ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
 | :--- | :--- | :--- | ---: | ---: | :--- |
@@ -1357,8 +1384,9 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-san-cristobal-de-la-barranca-justicia-civica` | Reglamento de Policía y Buen Gobierno (Municipio de San Cristóbal de la Barranca, Jalisco) | pilar-02, pilar-06 | 17 | 0 | [mun-san-cristobal-de-la-barranca-justicia-civica.md](./markdown/jalisco/municipio-san-cristobal-de-la-barranca/mun-san-cristobal-de-la-barranca-justicia-civica.md) |
 | `mun-san-cristobal-de-la-barranca-presupuesto-egresos` | Presupuesto de Ingresos y egresos 2025 (Municipio de San Cristóbal de la Barranca, Jalisco) | pilar-02, pilar-11 | 4 | 0 | [mun-san-cristobal-de-la-barranca-presupuesto-egresos.md](./markdown/jalisco/municipio-san-cristobal-de-la-barranca/mun-san-cristobal-de-la-barranca-presupuesto-egresos.md) |
 | `mun-san-cristobal-de-la-barranca-interior-ayuntamiento` | Reglamento Interno del Ayuntamiento de San Cristobal de la Barranca (Municipio de San Cristóbal de la Barranca, Jalisco) | pilar-09 | 14 | 0 | [mun-san-cristobal-de-la-barranca-interior-ayuntamiento.md](./markdown/jalisco/municipio-san-cristobal-de-la-barranca/mun-san-cristobal-de-la-barranca-interior-ayuntamiento.md) |
+| `mun-san-cristobal-de-la-barranca-ingresos-2027` | Ley de Ingresos del Municipio de San Cristóbal de la Barranca, Jalisco, para el ejercicio fiscal 2027 | pilar-02, pilar-05, pilar-06 | 100 | 0 | [mun-san-cristobal-de-la-barranca-ingresos-2027.md](./markdown/jalisco/municipio-san-cristobal-de-la-barranca/mun-san-cristobal-de-la-barranca-ingresos-2027.md) |
 
-### `jalisco/municipio-san-diego-de-alejandria` (15)
+### `jalisco/municipio-san-diego-de-alejandria` (16)
 
 | ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
 | :--- | :--- | :--- | ---: | ---: | :--- |
@@ -1377,8 +1405,9 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-san-diego-de-alejandria-entrega-recepcion` | Manual del procedimiento de Entrega Recepción San Diegode Alejandría (Municipio de San Diego de Alejandría, Jalisco) | pilar-08 | 29 | 0 | [mun-san-diego-de-alejandria-entrega-recepcion.md](./markdown/jalisco/municipio-san-diego-de-alejandria/mun-san-diego-de-alejandria-entrega-recepcion.md) |
 | `mun-san-diego-de-alejandria-archivo` | Reglamento del Archivo General Municipal (Municipio de San Diego de Alejandría, Jalisco) | pilar-16 | 13 | 0 | [mun-san-diego-de-alejandria-archivo.md](./markdown/jalisco/municipio-san-diego-de-alejandria/mun-san-diego-de-alejandria-archivo.md) |
 | `mun-san-diego-de-alejandria-hacienda` | Reglamento de la Hacienda Pública Municipal de San Diego de Alejandría, Jalisco (Municipio de San Diego de Alejandría, Jalisco) | pilar-02, pilar-06 | 12 | 0 | [mun-san-diego-de-alejandria-hacienda.md](./markdown/jalisco/municipio-san-diego-de-alejandria/mun-san-diego-de-alejandria-hacienda.md) |
+| `mun-san-diego-de-alejandria-ingresos-2027` | Ley de Ingresos del Municipio de San Diego de Alejandría, Jalisco, para el ejercicio fiscal 2027 | pilar-02, pilar-05, pilar-06 | 92 | 0 | [mun-san-diego-de-alejandria-ingresos-2027.md](./markdown/jalisco/municipio-san-diego-de-alejandria/mun-san-diego-de-alejandria-ingresos-2027.md) |
 
-### `jalisco/municipio-san-gabriel` (13)
+### `jalisco/municipio-san-gabriel` (14)
 
 | ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
 | :--- | :--- | :--- | ---: | ---: | :--- |
@@ -1395,8 +1424,9 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-san-gabriel-patrimonio` | REGLAMENTO DE PATRIMONIO MUNICIPAL PARA EL MUNICIPIO DE SAN GABRIEL JALISCO (Municipio de San Gabriel, Jalisco) | pilar-13, pilar-03 | 10 | 0 | [mun-san-gabriel-patrimonio.md](./markdown/jalisco/municipio-san-gabriel/mun-san-gabriel-patrimonio.md) |
 | `mun-san-gabriel-carrera-policial` | REGLAMENTODE POLICIA PREVENTIVA (Municipio de San Gabriel, Jalisco) | pilar-07 | 48 | 0 | [mun-san-gabriel-carrera-policial.md](./markdown/jalisco/municipio-san-gabriel/mun-san-gabriel-carrera-policial.md) |
 | `mun-san-gabriel-organico` | REGLAMENTO INTERNO DEL GOBIERNO Y LA ADMINISTRACIÓN PÚBLICA DEL AYUNTAMIENTO DE SAN GABRIEL JALISCO (Municipio de San Gabriel, Jalisco) | pilar-09, pilar-08 | 117 | 0 | [mun-san-gabriel-organico.md](./markdown/jalisco/municipio-san-gabriel/mun-san-gabriel-organico.md) |
+| `mun-san-gabriel-ingresos-2027` | Ley de Ingresos del Municipio de San Gabriel, Jalisco, para el ejercicio fiscal 2027 | pilar-02, pilar-05, pilar-06 | 85 | 0 | [mun-san-gabriel-ingresos-2027.md](./markdown/jalisco/municipio-san-gabriel/mun-san-gabriel-ingresos-2027.md) |
 
-### `jalisco/municipio-san-ignacio-cerro-gordo` (12)
+### `jalisco/municipio-san-ignacio-cerro-gordo` (13)
 
 | ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
 | :--- | :--- | :--- | ---: | ---: | :--- |
@@ -1412,8 +1442,9 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-san-ignacio-cerro-gordo-condiciones-trabajo` | CONDICIONES GENERALES DE TRABAJO (Municipio de San Ignacio Cerro Gordo, Jalisco) | pilar-07 | 12 | 0 | [mun-san-ignacio-cerro-gordo-condiciones-trabajo.md](./markdown/jalisco/municipio-san-ignacio-cerro-gordo/mun-san-ignacio-cerro-gordo-condiciones-trabajo.md) |
 | `mun-san-ignacio-cerro-gordo-carrera-policial` | Reglamento Marco del Servicio Profesional de Carrera Municipio San Ignacio Cerro Gordo (Municipio de San Ignacio Cerro Gordo, Jalisco) | pilar-07 | 26 | 0 | [mun-san-ignacio-cerro-gordo-carrera-policial.md](./markdown/jalisco/municipio-san-ignacio-cerro-gordo/mun-san-ignacio-cerro-gordo-carrera-policial.md) |
 | `mun-san-ignacio-cerro-gordo-interior-ayuntamiento` | Reglamento Interno de Ayuntamiento (Municipio de San Ignacio Cerro Gordo, Jalisco) | pilar-09 | 83 | 0 | [mun-san-ignacio-cerro-gordo-interior-ayuntamiento.md](./markdown/jalisco/municipio-san-ignacio-cerro-gordo/mun-san-ignacio-cerro-gordo-interior-ayuntamiento.md) |
+| `mun-san-ignacio-cerro-gordo-ingresos-2027` | Ley de Ingresos del Municipio de San Ignacio Cerro Gordo, Jalisco, para el ejercicio fiscal 2027 | pilar-02, pilar-05, pilar-06 | 116 | 0 | [mun-san-ignacio-cerro-gordo-ingresos-2027.md](./markdown/jalisco/municipio-san-ignacio-cerro-gordo/mun-san-ignacio-cerro-gordo-ingresos-2027.md) |
 
-### `jalisco/municipio-san-juan-de-los-lagos` (19)
+### `jalisco/municipio-san-juan-de-los-lagos` (20)
 
 | ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
 | :--- | :--- | :--- | ---: | ---: | :--- |
@@ -1436,8 +1467,9 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-san-juan-de-los-lagos-organico` | Reglamento de la Administración Pública Municipal de San Juan de los Lagos (Municipio de San Juan de los Lagos, Jalisco) | pilar-09, pilar-08 | 40 | 0 | [mun-san-juan-de-los-lagos-organico.md](./markdown/jalisco/municipio-san-juan-de-los-lagos/mun-san-juan-de-los-lagos-organico.md) |
 | `mun-san-juan-de-los-lagos-interior-ayuntamiento` | REGLAMENTO H.AYUNTAMIENTO 2024 2 (Municipio de San Juan de los Lagos, Jalisco) | pilar-09 | 86 | 0 | [mun-san-juan-de-los-lagos-interior-ayuntamiento.md](./markdown/jalisco/municipio-san-juan-de-los-lagos/mun-san-juan-de-los-lagos-interior-ayuntamiento.md) |
 | `mun-san-juan-de-los-lagos-contraloria` | REGLAMENTO DEL ORGANO INTERNO DE CONTROL DEL MUNICIPIO DE SAN JUAN DE LOS LAGOS (Municipio de San Juan de los Lagos, Jalisco) | pilar-08, pilar-15 | 29 | 0 | [mun-san-juan-de-los-lagos-contraloria.md](./markdown/jalisco/municipio-san-juan-de-los-lagos/mun-san-juan-de-los-lagos-contraloria.md) |
+| `mun-san-juan-de-los-lagos-ingresos-2027` | Ley de Ingresos del Municipio de San Juan de los Lagos, Jalisco, para el ejercicio fiscal 2027 | pilar-02, pilar-05, pilar-06 | 120 | 0 | [mun-san-juan-de-los-lagos-ingresos-2027.md](./markdown/jalisco/municipio-san-juan-de-los-lagos/mun-san-juan-de-los-lagos-ingresos-2027.md) |
 
-### `jalisco/municipio-san-juanito-de-escobedo` (14)
+### `jalisco/municipio-san-juanito-de-escobedo` (15)
 
 | ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
 | :--- | :--- | :--- | ---: | ---: | :--- |
@@ -1455,8 +1487,9 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-san-juanito-de-escobedo-carrera-policial` | Reglamento de Seguridad Pública, aprobado el 25 de Mayo del 2016, publicado el 14 de Agosto del 2016 (Municipio de San Juanito de Escobedo, Jalisco) | pilar-07 | 60 | 0 | [mun-san-juanito-de-escobedo-carrera-policial.md](./markdown/jalisco/municipio-san-juanito-de-escobedo/mun-san-juanito-de-escobedo-carrera-policial.md) |
 | `mun-san-juanito-de-escobedo-interior-ayuntamiento` | Reglamento Interno del H. Ayuntamiento, aprobado el 29 de Febrero del 2016, publicado el 07 de Marzo del 2016 (Municipio de San Juanito de Escobedo, Jalisco) | pilar-09 | 52 | 0 | [mun-san-juanito-de-escobedo-interior-ayuntamiento.md](./markdown/jalisco/municipio-san-juanito-de-escobedo/mun-san-juanito-de-escobedo-interior-ayuntamiento.md) |
 | `mun-san-juanito-de-escobedo-contraloria` | Reglamento de Contraloría del H. Ayuntamiento Constitucional de San Juanito de Escobedo, Jalisco, Administración 2018-2021 (Municipio de San Juanito de Escobedo, Jalisco) | pilar-08, pilar-15 | 26 | 0 | [mun-san-juanito-de-escobedo-contraloria.md](./markdown/jalisco/municipio-san-juanito-de-escobedo/mun-san-juanito-de-escobedo-contraloria.md) |
+| `mun-san-juanito-de-escobedo-ingresos-2027` | Ley de Ingresos del Municipio de San Juanito de Escobedo, Jalisco, para el ejercicio fiscal 2027 | pilar-02, pilar-05, pilar-06 | 116 | 0 | [mun-san-juanito-de-escobedo-ingresos-2027.md](./markdown/jalisco/municipio-san-juanito-de-escobedo/mun-san-juanito-de-escobedo-ingresos-2027.md) |
 
-### `jalisco/municipio-san-julian` (11)
+### `jalisco/municipio-san-julian` (12)
 
 | ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
 | :--- | :--- | :--- | ---: | ---: | :--- |
@@ -1471,8 +1504,9 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-san-julian-justicia-civica` | Reglamento de Policía y Buen Gobierno del Municipio de San Julián, Jalisco (Municipio de San Julián, Jalisco) | pilar-02, pilar-06 | 23 | 0 | [mun-san-julian-justicia-civica.md](./markdown/jalisco/municipio-san-julian/mun-san-julian-justicia-civica.md) |
 | `mun-san-julian-carrera-policial` | Reglamento Interior de Seguridad Pública del Municipio de San Julián, Jalisco (Municipio de San Julián, Jalisco) | pilar-07 | 15 | 0 | [mun-san-julian-carrera-policial.md](./markdown/jalisco/municipio-san-julian/mun-san-julian-carrera-policial.md) |
 | `mun-san-julian-organico` | Reglamento del Gobierno y la Administración Pública Municipal de San Julián, Jalisco (2010) (Municipio de San Julián, Jalisco) | pilar-09, pilar-08 | 20 | 0 | [mun-san-julian-organico.md](./markdown/jalisco/municipio-san-julian/mun-san-julian-organico.md) |
+| `mun-san-julian-ingresos-2027` | Ley de Ingresos del Municipio de San Julián, Jalisco, para el ejercicio fiscal 2027 | pilar-02, pilar-05, pilar-06 | 93 | 0 | [mun-san-julian-ingresos-2027.md](./markdown/jalisco/municipio-san-julian/mun-san-julian-ingresos-2027.md) |
 
-### `jalisco/municipio-san-marcos` (4)
+### `jalisco/municipio-san-marcos` (5)
 
 | ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
 | :--- | :--- | :--- | ---: | ---: | :--- |
@@ -1480,8 +1514,9 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-san-marcos-catastro-2027` | Tablas de Valores Unitarios de Suelo y Construcción del Municipio de San Marcos, ejercicio 2027 | pilar-02, pilar-05, pilar-13 | 36 | 0 | [mun-san-marcos-catastro-2027.md](./markdown/jalisco/municipio-san-marcos/mun-san-marcos-catastro-2027.md) |
 | `mun-san-marcos-ingresos-2026` | Ley de Ingresos del Municipio de San Marcos, Jalisco, para el ejercicio fiscal 2026 | pilar-02, pilar-05, pilar-06 | 86 | 35 | [mun-san-marcos-ingresos-2026.md](./markdown/jalisco/municipio-san-marcos/mun-san-marcos-ingresos-2026.md) |
 | `mun-san-marcos-panteones` | Reglamento de Cementerio H. Ayuntamiento Constitucional de San Marcos, Jalisco (Municipio de San Marcos, Jalisco) | pilar-02, pilar-06 | 5 | 0 | [mun-san-marcos-panteones.md](./markdown/jalisco/municipio-san-marcos/mun-san-marcos-panteones.md) |
+| `mun-san-marcos-ingresos-2027` | Ley de Ingresos del Municipio de San Marcos, Jalisco, para el ejercicio fiscal 2027 | pilar-02, pilar-05, pilar-06 | 92 | 0 | [mun-san-marcos-ingresos-2027.md](./markdown/jalisco/municipio-san-marcos/mun-san-marcos-ingresos-2027.md) |
 
-### `jalisco/municipio-san-martin-de-bolanos` (7)
+### `jalisco/municipio-san-martin-de-bolanos` (8)
 
 | ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
 | :--- | :--- | :--- | ---: | ---: | :--- |
@@ -1492,8 +1527,9 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-san-martin-de-bolanos-adquisiciones` | Reglamento de adquisiciones de San Martin de Bolaños, jalisco. (Municipio de San Martín de Bolaños, Jalisco) | pilar-02 | 1 | 0 | [mun-san-martin-de-bolanos-adquisiciones.md](./markdown/jalisco/municipio-san-martin-de-bolanos/mun-san-martin-de-bolanos-adquisiciones.md) |
 | `mun-san-martin-de-bolanos-obra-publica` | Reglamento de Cconstrucción y Obra Pública 2 (Municipio de San Martín de Bolaños, Jalisco) | pilar-02, pilar-12 | 22 | 0 | [mun-san-martin-de-bolanos-obra-publica.md](./markdown/jalisco/municipio-san-martin-de-bolanos/mun-san-martin-de-bolanos-obra-publica.md) |
 | `mun-san-martin-de-bolanos-interior-ayuntamiento` | REGLAMENTO INTERNO DEL MUNICIPIO DE SAN MARTIN DE BOLAÑOS, JALISCO (Municipio de San Martín de Bolaños, Jalisco) | pilar-09 | 32 | 0 | [mun-san-martin-de-bolanos-interior-ayuntamiento.md](./markdown/jalisco/municipio-san-martin-de-bolanos/mun-san-martin-de-bolanos-interior-ayuntamiento.md) |
+| `mun-san-martin-de-bolanos-ingresos-2027` | Ley de Ingresos del Municipio de San Martín de Bolaños, Jalisco, para el ejercicio fiscal 2027 | pilar-02, pilar-05, pilar-06 | 101 | 0 | [mun-san-martin-de-bolanos-ingresos-2027.md](./markdown/jalisco/municipio-san-martin-de-bolanos/mun-san-martin-de-bolanos-ingresos-2027.md) |
 
-### `jalisco/municipio-san-martin-de-hidalgo` (19)
+### `jalisco/municipio-san-martin-de-hidalgo` (20)
 
 | ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
 | :--- | :--- | :--- | ---: | ---: | :--- |
@@ -1516,8 +1552,9 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-san-martin-de-hidalgo-carrera-policial` | REGLAMENTO DEL SERVICIO PROFESIONAL DE CARRERA PARA LOS ELEMENTOS OPERATIVOS DE LA COMISARIA DE SEGURIDAD PUBLICA DEL MUNICIPIO DE SAN MARTIN DE HIDALGO DEL ESTADO DE JALISCO. (Municipio de San Martín de Hidalgo, Jalisco) | pilar-07 | 31 | 0 | [mun-san-martin-de-hidalgo-carrera-policial.md](./markdown/jalisco/municipio-san-martin-de-hidalgo/mun-san-martin-de-hidalgo-carrera-policial.md) |
 | `mun-san-martin-de-hidalgo-organico` | REGLAMENTO DEL GOBIERNO Y LA ADMINISTRACIÓN PUBLICA DEL MUNICIPIO DE SAN MARTÍN DE HIDALGO. (ACTUALIZADO) (VIGENTE) (Municipio de San Martín de Hidalgo, Jalisco) | pilar-09, pilar-08 | 79 | 0 | [mun-san-martin-de-hidalgo-organico.md](./markdown/jalisco/municipio-san-martin-de-hidalgo/mun-san-martin-de-hidalgo-organico.md) |
 | `mun-san-martin-de-hidalgo-archivo` | REGLAMENTO DEL ARCHIVO GENERAL DEL MUNICIPIO DE SAN MARTIN DE HIDALGO ACTUALIZACION (VIGENTE) (Municipio de San Martín de Hidalgo, Jalisco) | pilar-16 | 23 | 0 | [mun-san-martin-de-hidalgo-archivo.md](./markdown/jalisco/municipio-san-martin-de-hidalgo/mun-san-martin-de-hidalgo-archivo.md) |
+| `mun-san-martin-de-hidalgo-ingresos-2027` | Ley de Ingresos del Municipio de San Martín de Hidalgo, Jalisco, para el ejercicio fiscal 2027 | pilar-02, pilar-05, pilar-06 | 128 | 0 | [mun-san-martin-de-hidalgo-ingresos-2027.md](./markdown/jalisco/municipio-san-martin-de-hidalgo/mun-san-martin-de-hidalgo-ingresos-2027.md) |
 
-### `jalisco/municipio-san-miguel-el-alto` (8)
+### `jalisco/municipio-san-miguel-el-alto` (9)
 
 | ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
 | :--- | :--- | :--- | ---: | ---: | :--- |
@@ -1529,8 +1566,9 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-san-miguel-el-alto-contraloria` | REGLAMENTO DE CONTRALORIA MUNICIPAL (Municipio de San Miguel el Alto, Jalisco) | pilar-08, pilar-15 | 39 | 0 | [mun-san-miguel-el-alto-contraloria.md](./markdown/jalisco/municipio-san-miguel-el-alto/mun-san-miguel-el-alto-contraloria.md) |
 | `mun-san-miguel-el-alto-padron-licencias` | Reglamento sobre Venta y Consumo de Bebidas Alcohólicas del Municipio de San Miguel el Alto, Jalisco (Municipio de San Miguel el Alto, Jalisco) | pilar-02, pilar-06 | 11 | 0 | [mun-san-miguel-el-alto-padron-licencias.md](./markdown/jalisco/municipio-san-miguel-el-alto/mun-san-miguel-el-alto-padron-licencias.md) |
 | `mun-san-miguel-el-alto-justicia-civica` | Reglamento de Seguridad Pública, Orden y Buen Gobierno para el Municipio de San Miguel el Alto, Jalisco (Municipio de San Miguel el Alto, Jalisco) | pilar-02, pilar-06 | 20 | 0 | [mun-san-miguel-el-alto-justicia-civica.md](./markdown/jalisco/municipio-san-miguel-el-alto/mun-san-miguel-el-alto-justicia-civica.md) |
+| `mun-san-miguel-el-alto-ingresos-2027` | Ley de Ingresos del Municipio de San Miguel el Alto, Jalisco, para el ejercicio fiscal 2027 | pilar-02, pilar-05, pilar-06 | 124 | 0 | [mun-san-miguel-el-alto-ingresos-2027.md](./markdown/jalisco/municipio-san-miguel-el-alto/mun-san-miguel-el-alto-ingresos-2027.md) |
 
-### `jalisco/municipio-san-pedro-tlaquepaque` (21)
+### `jalisco/municipio-san-pedro-tlaquepaque` (22)
 
 | ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
 | :--- | :--- | :--- | ---: | ---: | :--- |
@@ -1555,8 +1593,9 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-san-pedro-tlaquepaque-organico` | Reglamento de la Administración Pública Municipal de San Pedro Tlaquepaque (Municipio de San Pedro Tlaquepaque, Jalisco) | pilar-09, pilar-08 | 315 | 0 | [mun-san-pedro-tlaquepaque-organico.md](./markdown/jalisco/municipio-san-pedro-tlaquepaque/mun-san-pedro-tlaquepaque-organico.md) |
 | `mun-san-pedro-tlaquepaque-contraloria` | Reglamento Interior del Organo de Control Interno (Municipio de San Pedro Tlaquepaque, Jalisco) | pilar-08, pilar-15 | 1 | 0 | [mun-san-pedro-tlaquepaque-contraloria.md](./markdown/jalisco/municipio-san-pedro-tlaquepaque/mun-san-pedro-tlaquepaque-contraloria.md) |
 | `mun-san-pedro-tlaquepaque-archivo` | Reglamento para la Gestión Documental y la Administración de Archivos del Gobierno Municipal de San Pedro Tlaquepaque (Municipio de San Pedro Tlaquepaque, Jalisco) | pilar-16 | 40 | 0 | [mun-san-pedro-tlaquepaque-archivo.md](./markdown/jalisco/municipio-san-pedro-tlaquepaque/mun-san-pedro-tlaquepaque-archivo.md) |
+| `mun-san-pedro-tlaquepaque-ingresos-2027` | Ley de Ingresos del Municipio de San Pedro Tlaquepaque, Jalisco, para el ejercicio fiscal 2027 | pilar-02, pilar-05, pilar-06 | 276 | 0 | [mun-san-pedro-tlaquepaque-ingresos-2027.md](./markdown/jalisco/municipio-san-pedro-tlaquepaque/mun-san-pedro-tlaquepaque-ingresos-2027.md) |
 
-### `jalisco/municipio-san-sebastian-del-oeste` (5)
+### `jalisco/municipio-san-sebastian-del-oeste` (6)
 
 | ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
 | :--- | :--- | :--- | ---: | ---: | :--- |
@@ -1565,6 +1604,7 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-san-sebastian-del-oeste-ingresos-2026` | Ley de Ingresos del Municipio de San Sebastián del Oeste, Jalisco, para el ejercicio fiscal 2026 | pilar-02, pilar-05, pilar-06 | 128 | 40 | [mun-san-sebastian-del-oeste-ingresos-2026.md](./markdown/jalisco/municipio-san-sebastian-del-oeste/mun-san-sebastian-del-oeste-ingresos-2026.md) |
 | `mun-san-sebastian-del-oeste-justicia-civica` | Reglamento de Policía y Buen Gobierno del Municipio de San Sebastián del Oeste, Jalisco (Municipio de San Sebastián del Oeste, Jalisco) | pilar-02, pilar-06 | 10 | 0 | [mun-san-sebastian-del-oeste-justicia-civica.md](./markdown/jalisco/municipio-san-sebastian-del-oeste/mun-san-sebastian-del-oeste-justicia-civica.md) |
 | `mun-san-sebastian-del-oeste-organico` | Reglamento Interno del ayuntamiento y la Administración Pública de San Sebastián del Oeste, Jalisco (Municipio de San Sebastián del Oeste, Jalisco) | pilar-09, pilar-08 | 37 | 0 | [mun-san-sebastian-del-oeste-organico.md](./markdown/jalisco/municipio-san-sebastian-del-oeste/mun-san-sebastian-del-oeste-organico.md) |
+| `mun-san-sebastian-del-oeste-ingresos-2027` | Ley de Ingresos del Municipio de San Sebastián del Oeste, Jalisco, para el ejercicio fiscal 2027 | pilar-02, pilar-05, pilar-06 | 108 | 0 | [mun-san-sebastian-del-oeste-ingresos-2027.md](./markdown/jalisco/municipio-san-sebastian-del-oeste/mun-san-sebastian-del-oeste-ingresos-2027.md) |
 
 ### `jalisco/municipio-santa-maria-de-los-angeles` (4)
 
@@ -1613,7 +1653,7 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-sayula-contraloria` | Reglamento de Contraloría Interna para el municipio de Sayula. (Municipio de Sayula, Jalisco) | pilar-08, pilar-15 | 17 | 0 | [mun-sayula-contraloria.md](./markdown/jalisco/municipio-sayula/mun-sayula-contraloria.md) |
 | `mun-sayula-entrega-recepcion` | Reglamento del Procedimiento Administrativo de Entrega-Recepción para el Gobierno y la Administración Pública Municipal. (Municipio de Sayula, Jalisco) | pilar-08 | 11 | 0 | [mun-sayula-entrega-recepcion.md](./markdown/jalisco/municipio-sayula/mun-sayula-entrega-recepcion.md) |
 
-### `jalisco/municipio-tala` (12)
+### `jalisco/municipio-tala` (13)
 
 | ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
 | :--- | :--- | :--- | ---: | ---: | :--- |
@@ -1629,6 +1669,7 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-tala-agua` | Reglamento para los Servicios de Agua Potable, Drenaje, Alcantarillado, Tratamiento y Disposición de Aguas Residuales para el Municipio de Tala, Jalisco (Municipio de Tala, Jalisco) | pilar-02, pilar-06 | 16 | 0 | [mun-tala-agua.md](./markdown/jalisco/municipio-tala/mun-tala-agua.md) |
 | `mun-tala-adquisiciones` | Reglamento de Adquisiciones que tiene por objeto regular la Adquisición de Bienes y Servicios del Gobierno Constitucional del Municipio de Tala, Jalisco (Municipio de Tala, Jalisco) | pilar-02 | 18 | 0 | [mun-tala-adquisiciones.md](./markdown/jalisco/municipio-tala/mun-tala-adquisiciones.md) |
 | `mun-tala-vehiculos` | Reglamento para el Control y Uso de los Vehículos Oficiales del Gobierno Constitucional del Municipio de Tala, Jalisco (Municipio de Tala, Jalisco) | pilar-03 | 10 | 0 | [mun-tala-vehiculos.md](./markdown/jalisco/municipio-tala/mun-tala-vehiculos.md) |
+| `mun-tala-ingresos-2027` | Ley de Ingresos del Municipio de Tala, Jalisco, para el ejercicio fiscal 2027 | pilar-02, pilar-05, pilar-06 | 297 | 0 | [mun-tala-ingresos-2027.md](./markdown/jalisco/municipio-tala/mun-tala-ingresos-2027.md) |
 
 ### `jalisco/municipio-talpa-de-allende` (13)
 
@@ -1648,7 +1689,7 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-talpa-de-allende-carrera-policial` | Reglamento de Seguridad Pública del Municipio de Talpa de Allende, Jalisco (Municipio de Talpa de Allende, Jalisco) | pilar-07 | 41 | 0 | [mun-talpa-de-allende-carrera-policial.md](./markdown/jalisco/municipio-talpa-de-allende/mun-talpa-de-allende-carrera-policial.md) |
 | `mun-talpa-de-allende-interior-ayuntamiento` | Reglamento para el Funcionamiento Interno del H. Ayuntamiento Constitucional de Talpa de Allende Jalisco y de las Comisiones que lo integran (Municipio de Talpa de Allende, Jalisco) | pilar-09 | 23 | 0 | [mun-talpa-de-allende-interior-ayuntamiento.md](./markdown/jalisco/municipio-talpa-de-allende/mun-talpa-de-allende-interior-ayuntamiento.md) |
 
-### `jalisco/municipio-tamazula-de-gordiano` (21)
+### `jalisco/municipio-tamazula-de-gordiano` (22)
 
 | ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
 | :--- | :--- | :--- | ---: | ---: | :--- |
@@ -1673,6 +1714,7 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-tamazula-de-gordiano-interior-ayuntamiento` | REGLAMENTO DE SESIONES DE AYUNTAMIENTO (Municipio de Tamazula de Gordiano, Jalisco) | pilar-09 | 3 | 0 | [mun-tamazula-de-gordiano-interior-ayuntamiento.md](./markdown/jalisco/municipio-tamazula-de-gordiano/mun-tamazula-de-gordiano-interior-ayuntamiento.md) |
 | `mun-tamazula-de-gordiano-entrega-recepcion` | REGLAMENTO DE ENTREGA Y RECEPCION (Municipio de Tamazula de Gordiano, Jalisco) | pilar-08 | 9 | 0 | [mun-tamazula-de-gordiano-entrega-recepcion.md](./markdown/jalisco/municipio-tamazula-de-gordiano/mun-tamazula-de-gordiano-entrega-recepcion.md) |
 | `mun-tamazula-de-gordiano-archivo` | Reglamento del Archivo Municipal de Tamazula de Gordiano. (Municipio de Tamazula de Gordiano, Jalisco) | pilar-16 | 24 | 0 | [mun-tamazula-de-gordiano-archivo.md](./markdown/jalisco/municipio-tamazula-de-gordiano/mun-tamazula-de-gordiano-archivo.md) |
+| `mun-tamazula-de-gordiano-ingresos-2027` | Ley de Ingresos del Municipio de Tamazula de Gordiano, Jalisco, para el ejercicio fiscal 2027 | pilar-02, pilar-05, pilar-06 | 244 | 0 | [mun-tamazula-de-gordiano-ingresos-2027.md](./markdown/jalisco/municipio-tamazula-de-gordiano/mun-tamazula-de-gordiano-ingresos-2027.md) |
 
 ### `jalisco/municipio-tapalpa` (4)
 
@@ -1683,7 +1725,7 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-tapalpa-ingresos-2026` | Ley de Ingresos del Municipio de Tapalpa, Jalisco, para el ejercicio fiscal 2026 | pilar-02, pilar-05, pilar-06 | 83 | 40 | [mun-tapalpa-ingresos-2026.md](./markdown/jalisco/municipio-tapalpa/mun-tapalpa-ingresos-2026.md) |
 | `mun-tapalpa-ingresos-2027` | Ley de Ingresos del Municipio de Tapalpa, Jalisco, para el ejercicio fiscal 2027 | pilar-02, pilar-05, pilar-06 | 140 | 0 | [mun-tapalpa-ingresos-2027.md](./markdown/jalisco/municipio-tapalpa/mun-tapalpa-ingresos-2027.md) |
 
-### `jalisco/municipio-tecalitlan` (13)
+### `jalisco/municipio-tecalitlan` (14)
 
 | ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
 | :--- | :--- | :--- | ---: | ---: | :--- |
@@ -1700,8 +1742,9 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-tecalitlan-carrera-policial` | Reglamento Interno de la Dirección de Seguridad Pública para el Municipio de Tecalitlán, Jalisco (Municipio de Tecalitlán, Jalisco) | pilar-07 | 11 | 0 | [mun-tecalitlan-carrera-policial.md](./markdown/jalisco/municipio-tecalitlan/mun-tecalitlan-carrera-policial.md) |
 | `mun-tecalitlan-organico` | Reglamento del Gobierno y de la Administración Pública del Ayuntamiento Constitucional de Tecalitlán, Jalisco (Municipio de Tecalitlán, Jalisco) | pilar-09, pilar-08 | 29 | 0 | [mun-tecalitlan-organico.md](./markdown/jalisco/municipio-tecalitlan/mun-tecalitlan-organico.md) |
 | `mun-tecalitlan-contraloria` | Reglamento de la Contraloría Municipal de Tecalitlán, Jalisco (Municipio de Tecalitlán, Jalisco) | pilar-08, pilar-15 | 17 | 0 | [mun-tecalitlan-contraloria.md](./markdown/jalisco/municipio-tecalitlan/mun-tecalitlan-contraloria.md) |
+| `mun-tecalitlan-ingresos-2027` | Ley de Ingresos del Municipio de Tecalitlán, Jalisco, para el ejercicio fiscal 2027 | pilar-02, pilar-05, pilar-06 | 89 | 0 | [mun-tecalitlan-ingresos-2027.md](./markdown/jalisco/municipio-tecalitlan/mun-tecalitlan-ingresos-2027.md) |
 
-### `jalisco/municipio-techaluta-de-montenegro` (9)
+### `jalisco/municipio-techaluta-de-montenegro` (10)
 
 | ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
 | :--- | :--- | :--- | ---: | ---: | :--- |
@@ -1714,8 +1757,9 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-techaluta-de-montenegro-justicia-civica` | Reglamento Policia y Buen Gobierno 2021 2024 (Municipio de Techaluta de Montenegro, Jalisco) | pilar-02, pilar-06 | 30 | 0 | [mun-techaluta-de-montenegro-justicia-civica.md](./markdown/jalisco/municipio-techaluta-de-montenegro/mun-techaluta-de-montenegro-justicia-civica.md) |
 | `mun-techaluta-de-montenegro-adquisiciones` | REGLAMENTO DE ADQUISICIONES, ENAJENACIONES, ARRENDAMIENTOS Y CONTRATACIONES PARA EL MUNICIPIO DE TECHALUTA DE MONTENEGRO (Municipio de Techaluta de Montenegro, Jalisco) | pilar-02 | 73 | 0 | [mun-techaluta-de-montenegro-adquisiciones.md](./markdown/jalisco/municipio-techaluta-de-montenegro/mun-techaluta-de-montenegro-adquisiciones.md) |
 | `mun-techaluta-de-montenegro-interior-ayuntamiento` | REGLAMENTO INTERIOR DEL AYUNTAMIENTO DEL MUNICIPIO DE TECHALUTA DE MONTENEGRO, JALISCO. (Municipio de Techaluta de Montenegro, Jalisco) | pilar-09 | 40 | 0 | [mun-techaluta-de-montenegro-interior-ayuntamiento.md](./markdown/jalisco/municipio-techaluta-de-montenegro/mun-techaluta-de-montenegro-interior-ayuntamiento.md) |
+| `mun-techaluta-de-montenegro-ingresos-2027` | Ley de Ingresos del Municipio de Techaluta de Montenegro, Jalisco, para el ejercicio fiscal 2027 | pilar-02, pilar-05, pilar-06 | 109 | 0 | [mun-techaluta-de-montenegro-ingresos-2027.md](./markdown/jalisco/municipio-techaluta-de-montenegro/mun-techaluta-de-montenegro-ingresos-2027.md) |
 
-### `jalisco/municipio-tecolotlan` (12)
+### `jalisco/municipio-tecolotlan` (13)
 
 | ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
 | :--- | :--- | :--- | ---: | ---: | :--- |
@@ -1731,6 +1775,7 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-tecolotlan-archivo` | REGLAMENTO ARCHIVO MUNICIPAL DE TECOLOTLAN AGOSTO 2023 JURIDICO (Municipio de Tecolotlán, Jalisco) | pilar-16 | 29 | 0 | [mun-tecolotlan-archivo.md](./markdown/jalisco/municipio-tecolotlan/mun-tecolotlan-archivo.md) |
 | `mun-tecolotlan-padron-licencias` | Reglamento de Comercio para el Municipio de Tecolotlan (Municipio de Tecolotlán, Jalisco) | pilar-02, pilar-06 | 33 | 0 | [mun-tecolotlan-padron-licencias.md](./markdown/jalisco/municipio-tecolotlan/mun-tecolotlan-padron-licencias.md) |
 | `mun-tecolotlan-panteones` | Reglamento de Cementerio Municipal (Municipio de Tecolotlán, Jalisco) | pilar-02, pilar-06 | 12 | 0 | [mun-tecolotlan-panteones.md](./markdown/jalisco/municipio-tecolotlan/mun-tecolotlan-panteones.md) |
+| `mun-tecolotlan-ingresos-2027` | Ley de Ingresos del Municipio de Tecolotlán, Jalisco, para el ejercicio fiscal 2027 | pilar-02, pilar-05, pilar-06 | 132 | 0 | [mun-tecolotlan-ingresos-2027.md](./markdown/jalisco/municipio-tecolotlan/mun-tecolotlan-ingresos-2027.md) |
 
 ### `jalisco/municipio-tenamaxtlan` (15)
 
@@ -1836,13 +1881,14 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-tequila-entrega-recepcion` | REGLAMENTO PARA LA ENTREGA - RECEPCION TEQUILA - 26 JUNIO 2015 (Municipio de Tequila, Jalisco) | pilar-08 | 12 | 0 | [mun-tequila-entrega-recepcion.md](./markdown/jalisco/municipio-tequila/mun-tequila-entrega-recepcion.md) |
 | `mun-tequila-archivo` | 61 CATALOGO DE DISPOSICION DOCUMENTAL (COMPRAS) (Municipio de Tequila, Jalisco) | pilar-16 | 1 | 0 | [mun-tequila-archivo.md](./markdown/jalisco/municipio-tequila/mun-tequila-archivo.md) |
 
-### `jalisco/municipio-teuchitlan` (3)
+### `jalisco/municipio-teuchitlan` (4)
 
 | ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
 | :--- | :--- | :--- | ---: | ---: | :--- |
 | `mun-teuchitlan-catastro-2026` | Tablas de Valores Unitarios de Suelo y Construcción del Municipio de Teuchitlán, ejercicio 2026 | pilar-02, pilar-05, pilar-13 | 64 | 0 | [mun-teuchitlan-catastro-2026.md](./markdown/jalisco/municipio-teuchitlan/mun-teuchitlan-catastro-2026.md) |
 | `mun-teuchitlan-catastro-2027` | Tablas de Valores Unitarios de Suelo y Construcción del Municipio de Teuchitlán, ejercicio 2027 | pilar-02, pilar-05, pilar-13 | 64 | 0 | [mun-teuchitlan-catastro-2027.md](./markdown/jalisco/municipio-teuchitlan/mun-teuchitlan-catastro-2027.md) |
 | `mun-teuchitlan-ingresos-2026` | Ley de Ingresos del Municipio de Teuchitlán, Jalisco, para el ejercicio fiscal 2026 | pilar-02, pilar-05, pilar-06 | 92 | 40 | [mun-teuchitlan-ingresos-2026.md](./markdown/jalisco/municipio-teuchitlan/mun-teuchitlan-ingresos-2026.md) |
+| `mun-teuchitlan-ingresos-2027` | Ley de Ingresos del Municipio de Teuchitlán, Jalisco, para el ejercicio fiscal 2027 | pilar-02, pilar-05, pilar-06 | 109 | 0 | [mun-teuchitlan-ingresos-2027.md](./markdown/jalisco/municipio-teuchitlan/mun-teuchitlan-ingresos-2027.md) |
 
 ### `jalisco/municipio-tizapan-el-alto` (16)
 
@@ -1893,13 +1939,14 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-tlajomulco-de-zuniga-archivo` | Reglamento del Archivo General del Municipio de Tlajomulco de Zúñiga (Municipio de Tlajomulco de Zúñiga, Jalisco) | pilar-16 | 15 | 0 | [mun-tlajomulco-de-zuniga-archivo.md](./markdown/jalisco/municipio-tlajomulco-de-zuniga/mun-tlajomulco-de-zuniga-archivo.md) |
 | `mun-tlajomulco-de-zuniga-justicia-civica` | Reglamento de Orden y Justicia Cívica para el Municipio de Tlajomulco de Zúñiga, Jalisco. (Municipio de Tlajomulco de Zúñiga, Jalisco) | pilar-02, pilar-06 | 48 | 0 | [mun-tlajomulco-de-zuniga-justicia-civica.md](./markdown/jalisco/municipio-tlajomulco-de-zuniga/mun-tlajomulco-de-zuniga-justicia-civica.md) |
 
-### `jalisco/municipio-toliman` (3)
+### `jalisco/municipio-toliman` (4)
 
 | ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
 | :--- | :--- | :--- | ---: | ---: | :--- |
 | `mun-toliman-catastro-2026` | Tablas de Valores Unitarios de Suelo y Construcción del Municipio de Tolimán, ejercicio 2026 | pilar-02, pilar-05, pilar-13 | 60 | 0 | [mun-toliman-catastro-2026.md](./markdown/jalisco/municipio-toliman/mun-toliman-catastro-2026.md) |
 | `mun-toliman-catastro-2027` | Tablas de Valores Unitarios de Suelo y Construcción del Municipio de Tolimán, ejercicio 2027 | pilar-02, pilar-05, pilar-13 | 60 | 0 | [mun-toliman-catastro-2027.md](./markdown/jalisco/municipio-toliman/mun-toliman-catastro-2027.md) |
 | `mun-toliman-ingresos-2026` | Ley de Ingresos del Municipio de Tolimán, Jalisco, para el ejercicio fiscal 2026 | pilar-02, pilar-05, pilar-06 | 82 | 40 | [mun-toliman-ingresos-2026.md](./markdown/jalisco/municipio-toliman/mun-toliman-ingresos-2026.md) |
+| `mun-toliman-ingresos-2027` | Ley de Ingresos del Municipio de Tolimán, Jalisco, para el ejercicio fiscal 2027 | pilar-02, pilar-05, pilar-06 | 125 | 0 | [mun-toliman-ingresos-2027.md](./markdown/jalisco/municipio-toliman/mun-toliman-ingresos-2027.md) |
 
 ### `jalisco/municipio-tomatlan` (11)
 
@@ -1917,7 +1964,7 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-tomatlan-condiciones-trabajo` | Reglamento de las Condiciones Generales de Trabajo del Ayuntamiento Constitucional de Tomatlán Jalisco (Municipio de Tomatlán, Jalisco) | pilar-07 | 18 | 0 | [mun-tomatlan-condiciones-trabajo.md](./markdown/jalisco/municipio-tomatlan/mun-tomatlan-condiciones-trabajo.md) |
 | `mun-tomatlan-organico` | Reglamento Orgánico del Gobierno y la Administración Pública del Municipio de Tomatlán, Jalisco (Municipio de Tomatlán, Jalisco) | pilar-09, pilar-08 | 115 | 0 | [mun-tomatlan-organico.md](./markdown/jalisco/municipio-tomatlan/mun-tomatlan-organico.md) |
 
-### `jalisco/municipio-tonala` (19)
+### `jalisco/municipio-tonala` (20)
 
 | ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
 | :--- | :--- | :--- | ---: | ---: | :--- |
@@ -1940,8 +1987,9 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-tonala-entrega-recepcion` | Reglamento entrega recepcion (Municipio de Tonalá, Jalisco) | pilar-08 | 21 | 0 | [mun-tonala-entrega-recepcion.md](./markdown/jalisco/municipio-tonala/mun-tonala-entrega-recepcion.md) |
 | `mun-tonala-archivo` | Reglamento del Archivos y del Archivo General del Municipio de Tonalá, Jalisco (Municipio de Tonalá, Jalisco) | pilar-16 | 53 | 0 | [mun-tonala-archivo.md](./markdown/jalisco/municipio-tonala/mun-tonala-archivo.md) |
 | `mun-tonala-hacienda` | Reglamento Interno de la Hacienda Municipal del Ayuntamiento Constitucional de Tonalá, Jalisco (Municipio de Tonalá, Jalisco) | pilar-02, pilar-06 | 32 | 0 | [mun-tonala-hacienda.md](./markdown/jalisco/municipio-tonala/mun-tonala-hacienda.md) |
+| `mun-tonala-ingresos-2027` | Ley de Ingresos del Municipio de Tonalá, Jalisco, para el ejercicio fiscal 2027 | pilar-02, pilar-05, pilar-06 | 288 | 0 | [mun-tonala-ingresos-2027.md](./markdown/jalisco/municipio-tonala/mun-tonala-ingresos-2027.md) |
 
-### `jalisco/municipio-tonaya` (13)
+### `jalisco/municipio-tonaya` (14)
 
 | ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
 | :--- | :--- | :--- | ---: | ---: | :--- |
@@ -1958,6 +2006,7 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-tonaya-asistencia` | REGLAMENTO INTERIOR DE TRABAJO. (Municipio de Tonaya, Jalisco) | pilar-07 | 8 | 0 | [mun-tonaya-asistencia.md](./markdown/jalisco/municipio-tonaya/mun-tonaya-asistencia.md) |
 | `mun-tonaya-contraloria` | REGLAMENTO DE LA CONTRALORIA MUNICIPAL (Municipio de Tonaya, Jalisco) | pilar-08, pilar-15 | 13 | 0 | [mun-tonaya-contraloria.md](./markdown/jalisco/municipio-tonaya/mun-tonaya-contraloria.md) |
 | `mun-tonaya-archivo` | CATALOGO Y GUIA DE ARCHIVO DOCUMENTAL TONAYA (Municipio de Tonaya, Jalisco) | pilar-16 | 26 | 0 | [mun-tonaya-archivo.md](./markdown/jalisco/municipio-tonaya/mun-tonaya-archivo.md) |
+| `mun-tonaya-ingresos-2027` | Ley de Ingresos del Municipio de Tonaya, Jalisco, para el ejercicio fiscal 2027 | pilar-02, pilar-05, pilar-06 | 112 | 0 | [mun-tonaya-ingresos-2027.md](./markdown/jalisco/municipio-tonaya/mun-tonaya-ingresos-2027.md) |
 
 ### `jalisco/municipio-tonila` (3)
 
@@ -2068,7 +2117,7 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-union-de-san-antonio-condiciones-trabajo` | Condiciones generales de trabajo, contratos o convenios que regulen las relaciones laborales del personal de base o de confianza, así como los recursos públicos económicos, en especie o donativos, que sean entrega (Municipio de Unión de San Antonio, Jalisco) | pilar-07 | 20 | 0 | [mun-union-de-san-antonio-condiciones-trabajo.md](./markdown/jalisco/municipio-union-de-san-antonio/mun-union-de-san-antonio-condiciones-trabajo.md) |
 | `mun-union-de-san-antonio-carrera-policial` | Reglamento del servicio profesional de carrera para los elementos operativos del municipio de Unión de San Antonio. (Municipio de Unión de San Antonio, Jalisco) | pilar-07 | 28 | 0 | [mun-union-de-san-antonio-carrera-policial.md](./markdown/jalisco/municipio-union-de-san-antonio/mun-union-de-san-antonio-carrera-policial.md) |
 
-### `jalisco/municipio-union-de-tula` (19)
+### `jalisco/municipio-union-de-tula` (20)
 
 | ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
 | :--- | :--- | :--- | ---: | ---: | :--- |
@@ -2091,6 +2140,7 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-union-de-tula-contraloria` | REGLAMENTO DE LA CONTRALORÍA MUNICIPAL DE UNIÓN DE TVLA, JALISCO (Municipio de Unión de Tula, Jalisco) | pilar-08, pilar-15 | 9 | 0 | [mun-union-de-tula-contraloria.md](./markdown/jalisco/municipio-union-de-tula/mun-union-de-tula-contraloria.md) |
 | `mun-union-de-tula-archivo` | REGLAMENTO DE ARCHIVO Y CRÓNICA MUNICIPAL DE UNIÓN DE TVLA, JALISCO (Municipio de Unión de Tula, Jalisco) | pilar-16 | 9 | 0 | [mun-union-de-tula-archivo.md](./markdown/jalisco/municipio-union-de-tula/mun-union-de-tula-archivo.md) |
 | `mun-union-de-tula-justicia-civica` | REGLAMENTO DE POLICIA Y BUEN GOBIERNO (Municipio de Unión de Tula, Jalisco) | pilar-02, pilar-06 | 12 | 0 | [mun-union-de-tula-justicia-civica.md](./markdown/jalisco/municipio-union-de-tula/mun-union-de-tula-justicia-civica.md) |
+| `mun-union-de-tula-ingresos-2027` | Ley de Ingresos del Municipio de Unión de Tula, Jalisco, para el ejercicio fiscal 2027 | pilar-02, pilar-05, pilar-06 | 129 | 0 | [mun-union-de-tula-ingresos-2027.md](./markdown/jalisco/municipio-union-de-tula/mun-union-de-tula-ingresos-2027.md) |
 
 ### `jalisco/municipio-valle-de-guadalupe` (16)
 
@@ -2160,7 +2210,7 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-villa-guerrero-justicia-civica` | REGLAMENTO DE POLICIA Y GOBIERNO DEL MUNICIPIO DE VILLA GRO 20190226_0105 (Municipio de Villa Guerrero, Jalisco) | pilar-02, pilar-06 | 15 | 0 | [mun-villa-guerrero-justicia-civica.md](./markdown/jalisco/municipio-villa-guerrero/mun-villa-guerrero-justicia-civica.md) |
 | `mun-villa-guerrero-carrera-policial` | REGLAMENTO DE POLICIA PREVENTIVA DEL MUNICIPIO DE VILLA GRO 20190226_0106 (Municipio de Villa Guerrero, Jalisco) | pilar-07 | 24 | 0 | [mun-villa-guerrero-carrera-policial.md](./markdown/jalisco/municipio-villa-guerrero/mun-villa-guerrero-carrera-policial.md) |
 
-### `jalisco/municipio-villa-hidalgo` (6)
+### `jalisco/municipio-villa-hidalgo` (7)
 
 | ID | Titulo Oficial | Pilares | Pags. | Capturas | Transcripcion Markdown |
 | :--- | :--- | :--- | ---: | ---: | :--- |
@@ -2170,6 +2220,7 @@ python scripts/query_normativa.py --read conac-nor-01-07-001 --page 1-2
 | `mun-villa-hidalgo-rastro` | Reglamento del Rastro Municipal Villa Hidalgo, Jalisco (Municipio de Villa Hidalgo, Jalisco) | pilar-02, pilar-06 | 10 | 0 | [mun-villa-hidalgo-rastro.md](./markdown/jalisco/municipio-villa-hidalgo/mun-villa-hidalgo-rastro.md) |
 | `mun-villa-hidalgo-aseo` | Reglamento del Aseo Público Villa Hidalgo, Jalisco (Municipio de Villa Hidalgo, Jalisco) | pilar-02, pilar-06 | 7 | 0 | [mun-villa-hidalgo-aseo.md](./markdown/jalisco/municipio-villa-hidalgo/mun-villa-hidalgo-aseo.md) |
 | `mun-villa-hidalgo-vehiculos` | Reglamento para el Uso y Manejo de Vehículos Oficiales del Municipio de Villa Hidalgo, Jalisco (Municipio de Villa Hidalgo, Jalisco) | pilar-03 | 11 | 0 | [mun-villa-hidalgo-vehiculos.md](./markdown/jalisco/municipio-villa-hidalgo/mun-villa-hidalgo-vehiculos.md) |
+| `mun-villa-hidalgo-ingresos-2027` | Ley de Ingresos del Municipio de Villa Hidalgo, Jalisco, para el ejercicio fiscal 2027 | pilar-02, pilar-05, pilar-06 | 108 | 0 | [mun-villa-hidalgo-ingresos-2027.md](./markdown/jalisco/municipio-villa-hidalgo/mun-villa-hidalgo-ingresos-2027.md) |
 
 ### `jalisco/municipio-villa-purificacion` (16)
 

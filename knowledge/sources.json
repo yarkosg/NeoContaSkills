@@ -33361,6 +33361,1077 @@
       "pillars": [
         "pilar-07"
       ]
+    },
+    {
+      "id": "mun-cuquio-ingresos-2027",
+      "title": "Ley de Ingresos del Municipio de Cuquío, Jalisco, para el ejercicio fiscal 2027",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "periodico",
+      "url": "https://periodicooficial.jalisco.gob.mx/seccion/periodico/26563",
+      "fecha_publicacion": "2026-12-24",
+      "ocr": true,
+      "topics": [
+        "ingresos",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-cuquio",
+      "pillars": [
+        "pilar-02",
+        "pilar-05",
+        "pilar-06"
+      ]
+    },
+    {
+      "id": "mun-guadalajara-ingresos-2027",
+      "title": "Ley de Ingresos del Municipio de Guadalajara, Jalisco, para el ejercicio fiscal 2027",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "periodico",
+      "url": "https://periodicooficial.jalisco.gob.mx/seccion/periodico/26565",
+      "fecha_publicacion": "2026-12-24",
+      "ocr": true,
+      "topics": [
+        "ingresos",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-guadalajara",
+      "pillars": [
+        "pilar-02",
+        "pilar-05",
+        "pilar-06"
+      ]
+    },
+    {
+      "id": "mun-huejuquilla-el-alto-ingresos-2027",
+      "title": "Ley de Ingresos del Municipio de Huejuquilla el Alto, Jalisco, para el ejercicio fiscal 2027",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "periodico",
+      "url": "https://periodicooficial.jalisco.gob.mx/seccion/periodico/26559",
+      "fecha_publicacion": "2026-12-24",
+      "ocr": true,
+      "topics": [
+        "ingresos",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-huejuquilla-el-alto",
+      "pillars": [
+        "pilar-02",
+        "pilar-05",
+        "pilar-06"
+      ]
+    },
+    {
+      "id": "mun-ixtlahuacan-del-rio-ingresos-2027",
+      "title": "Ley de Ingresos del Municipio de Ixtlahuacán del Río, Jalisco, para el ejercicio fiscal 2027",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "periodico",
+      "url": "https://periodicooficial.jalisco.gob.mx/seccion/periodico/26561",
+      "fecha_publicacion": "2026-12-24",
+      "ocr": true,
+      "topics": [
+        "ingresos",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-ixtlahuacan-del-rio",
+      "pillars": [
+        "pilar-02",
+        "pilar-05",
+        "pilar-06"
+      ]
+    },
+    {
+      "id": "mun-jalostotitlan-ingresos-2027",
+      "title": "Ley de Ingresos del Municipio de Jalostotitlán, Jalisco, para el ejercicio fiscal 2027",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "periodico",
+      "url": "https://periodicooficial.jalisco.gob.mx/seccion/periodico/26562",
+      "fecha_publicacion": "2026-12-24",
+      "ocr": true,
+      "topics": [
+        "ingresos",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-jalostotitlan",
+      "pillars": [
+        "pilar-02",
+        "pilar-05",
+        "pilar-06"
+      ]
+    },
+    {
+      "id": "mun-jamay-ingresos-2027",
+      "title": "Ley de Ingresos del Municipio de Jamay, Jalisco, para el ejercicio fiscal 2027",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "periodico",
+      "url": "https://periodicooficial.jalisco.gob.mx/seccion/periodico/26566",
+      "fecha_publicacion": "2026-12-24",
+      "ocr": true,
+      "topics": [
+        "ingresos",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-jamay",
+      "pillars": [
+        "pilar-02",
+        "pilar-05",
+        "pilar-06"
+      ]
+    },
+    {
+      "id": "mun-jesus-maria-ingresos-2027",
+      "title": "Ley de Ingresos del Municipio de Jesús María, Jalisco, para el ejercicio fiscal 2027",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "periodico",
+      "url": "https://periodicooficial.jalisco.gob.mx/seccion/periodico/26574",
+      "fecha_publicacion": "2026-12-24",
+      "ocr": true,
+      "topics": [
+        "ingresos",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-jesus-maria",
+      "pillars": [
+        "pilar-02",
+        "pilar-05",
+        "pilar-06"
+      ]
+    },
+    {
+      "id": "mun-jilotlan-de-los-dolores-ingresos-2027",
+      "title": "Ley de Ingresos del Municipio de Jilotlán de los Dolores, Jalisco, para el ejercicio fiscal 2027",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "periodico",
+      "url": "https://periodicooficial.jalisco.gob.mx/seccion/periodico/26570",
+      "fecha_publicacion": "2026-12-24",
+      "ocr": true,
+      "topics": [
+        "ingresos",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-jilotlan-de-los-dolores",
+      "pillars": [
+        "pilar-02",
+        "pilar-05",
+        "pilar-06"
+      ]
+    },
+    {
+      "id": "mun-jocotepec-ingresos-2027",
+      "title": "Ley de Ingresos del Municipio de Jocotepec, Jalisco, para el ejercicio fiscal 2027",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "periodico",
+      "url": "https://periodicooficial.jalisco.gob.mx/seccion/periodico/26575",
+      "fecha_publicacion": "2026-12-24",
+      "ocr": true,
+      "topics": [
+        "ingresos",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-jocotepec",
+      "pillars": [
+        "pilar-02",
+        "pilar-05",
+        "pilar-06"
+      ]
+    },
+    {
+      "id": "mun-juanacatlan-ingresos-2027",
+      "title": "Ley de Ingresos del Municipio de Juanacatlán, Jalisco, para el ejercicio fiscal 2027",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "periodico",
+      "url": "https://periodicooficial.jalisco.gob.mx/seccion/periodico/26569",
+      "fecha_publicacion": "2026-12-24",
+      "ocr": true,
+      "topics": [
+        "ingresos",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-juanacatlan",
+      "pillars": [
+        "pilar-02",
+        "pilar-05",
+        "pilar-06"
+      ]
+    },
+    {
+      "id": "mun-juchitlan-ingresos-2027",
+      "title": "Ley de Ingresos del Municipio de Juchitlán, Jalisco, para el ejercicio fiscal 2027",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "periodico",
+      "url": "https://periodicooficial.jalisco.gob.mx/seccion/periodico/26539",
+      "fecha_publicacion": "2026-12-24",
+      "ocr": true,
+      "topics": [
+        "ingresos",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-juchitlan",
+      "pillars": [
+        "pilar-02",
+        "pilar-05",
+        "pilar-06"
+      ]
+    },
+    {
+      "id": "mun-la-barca-ingresos-2027",
+      "title": "Ley de Ingresos del Municipio de La Barca, Jalisco, para el ejercicio fiscal 2027",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "periodico",
+      "url": "https://periodicooficial.jalisco.gob.mx/seccion/periodico/26538",
+      "fecha_publicacion": "2026-12-24",
+      "ocr": true,
+      "topics": [
+        "ingresos",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-la-barca",
+      "pillars": [
+        "pilar-02",
+        "pilar-05",
+        "pilar-06"
+      ]
+    },
+    {
+      "id": "mun-la-huerta-ingresos-2027",
+      "title": "Ley de Ingresos del Municipio de La Huerta, Jalisco, para el ejercicio fiscal 2027",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "periodico",
+      "url": "https://periodicooficial.jalisco.gob.mx/seccion/periodico/26536",
+      "fecha_publicacion": "2026-12-24",
+      "ocr": true,
+      "topics": [
+        "ingresos",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-la-huerta",
+      "pillars": [
+        "pilar-02",
+        "pilar-05",
+        "pilar-06"
+      ]
+    },
+    {
+      "id": "mun-la-manzanilla-de-la-paz-ingresos-2027",
+      "title": "Ley de Ingresos del Municipio de La Manzanilla de la Paz, Jalisco, para el ejercicio fiscal 2027",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "periodico",
+      "url": "https://periodicooficial.jalisco.gob.mx/seccion/periodico/26533",
+      "fecha_publicacion": "2026-12-24",
+      "ocr": true,
+      "topics": [
+        "ingresos",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-la-manzanilla-de-la-paz",
+      "pillars": [
+        "pilar-02",
+        "pilar-05",
+        "pilar-06"
+      ]
+    },
+    {
+      "id": "mun-lagos-de-moreno-ingresos-2027",
+      "title": "Ley de Ingresos del Municipio de Lagos de Moreno, Jalisco, para el ejercicio fiscal 2027",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "periodico",
+      "url": "https://periodicooficial.jalisco.gob.mx/seccion/periodico/26532",
+      "fecha_publicacion": "2026-12-24",
+      "ocr": true,
+      "topics": [
+        "ingresos",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-lagos-de-moreno",
+      "pillars": [
+        "pilar-02",
+        "pilar-05",
+        "pilar-06"
+      ]
+    },
+    {
+      "id": "mun-magdalena-ingresos-2027",
+      "title": "Ley de Ingresos del Municipio de Magdalena, Jalisco, para el ejercicio fiscal 2027",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "periodico",
+      "url": "https://periodicooficial.jalisco.gob.mx/seccion/periodico/26584",
+      "fecha_publicacion": "2026-12-24",
+      "ocr": true,
+      "topics": [
+        "ingresos",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-magdalena",
+      "pillars": [
+        "pilar-02",
+        "pilar-05",
+        "pilar-06"
+      ]
+    },
+    {
+      "id": "mun-mascota-ingresos-2027",
+      "title": "Ley de Ingresos del Municipio de Mascota, Jalisco, para el ejercicio fiscal 2027",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "periodico",
+      "url": "https://periodicooficial.jalisco.gob.mx/seccion/periodico/26585",
+      "fecha_publicacion": "2026-12-24",
+      "ocr": true,
+      "topics": [
+        "ingresos",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-mascota",
+      "pillars": [
+        "pilar-02",
+        "pilar-05",
+        "pilar-06"
+      ]
+    },
+    {
+      "id": "mun-mazamitla-ingresos-2027",
+      "title": "Ley de Ingresos del Municipio de Mazamitla, Jalisco, para el ejercicio fiscal 2027",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "periodico",
+      "url": "https://periodicooficial.jalisco.gob.mx/seccion/periodico/26586",
+      "fecha_publicacion": "2026-12-24",
+      "ocr": true,
+      "topics": [
+        "ingresos",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-mazamitla",
+      "pillars": [
+        "pilar-02",
+        "pilar-05",
+        "pilar-06"
+      ]
+    },
+    {
+      "id": "mun-mexticacan-ingresos-2027",
+      "title": "Ley de Ingresos del Municipio de Mexticacán, Jalisco, para el ejercicio fiscal 2027",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "periodico",
+      "url": "https://periodicooficial.jalisco.gob.mx/seccion/periodico/26588",
+      "fecha_publicacion": "2026-12-24",
+      "ocr": true,
+      "topics": [
+        "ingresos",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-mexticacan",
+      "pillars": [
+        "pilar-02",
+        "pilar-05",
+        "pilar-06"
+      ]
+    },
+    {
+      "id": "mun-mezquitic-ingresos-2027",
+      "title": "Ley de Ingresos del Municipio de Mezquitic, Jalisco, para el ejercicio fiscal 2027",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "periodico",
+      "url": "https://periodicooficial.jalisco.gob.mx/seccion/periodico/26589",
+      "fecha_publicacion": "2026-12-24",
+      "ocr": true,
+      "topics": [
+        "ingresos",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-mezquitic",
+      "pillars": [
+        "pilar-02",
+        "pilar-05",
+        "pilar-06"
+      ]
+    },
+    {
+      "id": "mun-mixtlan-ingresos-2027",
+      "title": "Ley de Ingresos del Municipio de Mixtlán, Jalisco, para el ejercicio fiscal 2027",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "periodico",
+      "url": "https://periodicooficial.jalisco.gob.mx/seccion/periodico/26554",
+      "fecha_publicacion": "2026-12-24",
+      "ocr": true,
+      "topics": [
+        "ingresos",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-mixtlan",
+      "pillars": [
+        "pilar-02",
+        "pilar-05",
+        "pilar-06"
+      ]
+    },
+    {
+      "id": "mun-ocotlan-ingresos-2027",
+      "title": "Ley de Ingresos del Municipio de Ocotlán, Jalisco, para el ejercicio fiscal 2027",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "periodico",
+      "url": "https://periodicooficial.jalisco.gob.mx/seccion/periodico/26556",
+      "fecha_publicacion": "2026-12-24",
+      "ocr": true,
+      "topics": [
+        "ingresos",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-ocotlan",
+      "pillars": [
+        "pilar-02",
+        "pilar-05",
+        "pilar-06"
+      ]
+    },
+    {
+      "id": "mun-ojuelos-de-jalisco-ingresos-2027",
+      "title": "Ley de Ingresos del Municipio de Ojuelos de Jalisco, Jalisco, para el ejercicio fiscal 2027",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "periodico",
+      "url": "https://periodicooficial.jalisco.gob.mx/seccion/periodico/26583",
+      "fecha_publicacion": "2026-12-24",
+      "ocr": true,
+      "topics": [
+        "ingresos",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-ojuelos-de-jalisco",
+      "pillars": [
+        "pilar-02",
+        "pilar-05",
+        "pilar-06"
+      ]
+    },
+    {
+      "id": "mun-pihuamo-ingresos-2027",
+      "title": "Ley de Ingresos del Municipio de Pihuamo, Jalisco, para el ejercicio fiscal 2027",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "periodico",
+      "url": "https://periodicooficial.jalisco.gob.mx/seccion/periodico/26581",
+      "fecha_publicacion": "2026-12-24",
+      "ocr": true,
+      "topics": [
+        "ingresos",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-pihuamo",
+      "pillars": [
+        "pilar-02",
+        "pilar-05",
+        "pilar-06"
+      ]
+    },
+    {
+      "id": "mun-poncitlan-ingresos-2027",
+      "title": "Ley de Ingresos del Municipio de Poncitlán, Jalisco, para el ejercicio fiscal 2027",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "periodico",
+      "url": "https://periodicooficial.jalisco.gob.mx/seccion/periodico/26573",
+      "fecha_publicacion": "2026-12-24",
+      "ocr": true,
+      "topics": [
+        "ingresos",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-poncitlan",
+      "pillars": [
+        "pilar-02",
+        "pilar-05",
+        "pilar-06"
+      ]
+    },
+    {
+      "id": "mun-puerto-vallarta-ingresos-2027",
+      "title": "Ley de Ingresos del Municipio de Puerto Vallarta, Jalisco, para el ejercicio fiscal 2027",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "periodico",
+      "url": "https://periodicooficial.jalisco.gob.mx/seccion/periodico/26557",
+      "fecha_publicacion": "2026-12-24",
+      "ocr": true,
+      "topics": [
+        "ingresos",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-puerto-vallarta",
+      "pillars": [
+        "pilar-02",
+        "pilar-05",
+        "pilar-06"
+      ]
+    },
+    {
+      "id": "mun-quitupan-ingresos-2027",
+      "title": "Ley de Ingresos del Municipio de Quitupan, Jalisco, para el ejercicio fiscal 2027",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "periodico",
+      "url": "https://periodicooficial.jalisco.gob.mx/seccion/periodico/26550",
+      "fecha_publicacion": "2026-12-24",
+      "ocr": true,
+      "topics": [
+        "ingresos",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-quitupan",
+      "pillars": [
+        "pilar-02",
+        "pilar-05",
+        "pilar-06"
+      ]
+    },
+    {
+      "id": "mun-san-cristobal-de-la-barranca-ingresos-2027",
+      "title": "Ley de Ingresos del Municipio de San Cristóbal de la Barranca, Jalisco, para el ejercicio fiscal 2027",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "periodico",
+      "url": "https://periodicooficial.jalisco.gob.mx/seccion/periodico/26551",
+      "fecha_publicacion": "2026-12-24",
+      "ocr": true,
+      "topics": [
+        "ingresos",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-san-cristobal-de-la-barranca",
+      "pillars": [
+        "pilar-02",
+        "pilar-05",
+        "pilar-06"
+      ]
+    },
+    {
+      "id": "mun-san-diego-de-alejandria-ingresos-2027",
+      "title": "Ley de Ingresos del Municipio de San Diego de Alejandría, Jalisco, para el ejercicio fiscal 2027",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "periodico",
+      "url": "https://periodicooficial.jalisco.gob.mx/seccion/periodico/26553",
+      "fecha_publicacion": "2026-12-24",
+      "ocr": true,
+      "topics": [
+        "ingresos",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-san-diego-de-alejandria",
+      "pillars": [
+        "pilar-02",
+        "pilar-05",
+        "pilar-06"
+      ]
+    },
+    {
+      "id": "mun-san-gabriel-ingresos-2027",
+      "title": "Ley de Ingresos del Municipio de San Gabriel, Jalisco, para el ejercicio fiscal 2027",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "periodico",
+      "url": "https://periodicooficial.jalisco.gob.mx/seccion/periodico/26555",
+      "fecha_publicacion": "2026-12-24",
+      "ocr": true,
+      "topics": [
+        "ingresos",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-san-gabriel",
+      "pillars": [
+        "pilar-02",
+        "pilar-05",
+        "pilar-06"
+      ]
+    },
+    {
+      "id": "mun-san-ignacio-cerro-gordo-ingresos-2027",
+      "title": "Ley de Ingresos del Municipio de San Ignacio Cerro Gordo, Jalisco, para el ejercicio fiscal 2027",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "periodico",
+      "url": "https://periodicooficial.jalisco.gob.mx/seccion/periodico/26552",
+      "fecha_publicacion": "2026-12-24",
+      "ocr": true,
+      "topics": [
+        "ingresos",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-san-ignacio-cerro-gordo",
+      "pillars": [
+        "pilar-02",
+        "pilar-05",
+        "pilar-06"
+      ]
+    },
+    {
+      "id": "mun-san-juan-de-los-lagos-ingresos-2027",
+      "title": "Ley de Ingresos del Municipio de San Juan de los Lagos, Jalisco, para el ejercicio fiscal 2027",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "periodico",
+      "url": "https://periodicooficial.jalisco.gob.mx/seccion/periodico/26576",
+      "fecha_publicacion": "2026-12-24",
+      "ocr": true,
+      "topics": [
+        "ingresos",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-san-juan-de-los-lagos",
+      "pillars": [
+        "pilar-02",
+        "pilar-05",
+        "pilar-06"
+      ]
+    },
+    {
+      "id": "mun-san-juanito-de-escobedo-ingresos-2027",
+      "title": "Ley de Ingresos del Municipio de San Juanito de Escobedo, Jalisco, para el ejercicio fiscal 2027",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "periodico",
+      "url": "https://periodicooficial.jalisco.gob.mx/seccion/periodico/26579",
+      "fecha_publicacion": "2026-12-24",
+      "ocr": true,
+      "topics": [
+        "ingresos",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-san-juanito-de-escobedo",
+      "pillars": [
+        "pilar-02",
+        "pilar-05",
+        "pilar-06"
+      ]
+    },
+    {
+      "id": "mun-san-julian-ingresos-2027",
+      "title": "Ley de Ingresos del Municipio de San Julián, Jalisco, para el ejercicio fiscal 2027",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "periodico",
+      "url": "https://periodicooficial.jalisco.gob.mx/seccion/periodico/26580",
+      "fecha_publicacion": "2026-12-24",
+      "ocr": true,
+      "topics": [
+        "ingresos",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-san-julian",
+      "pillars": [
+        "pilar-02",
+        "pilar-05",
+        "pilar-06"
+      ]
+    },
+    {
+      "id": "mun-san-marcos-ingresos-2027",
+      "title": "Ley de Ingresos del Municipio de San Marcos, Jalisco, para el ejercicio fiscal 2027",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "periodico",
+      "url": "https://periodicooficial.jalisco.gob.mx/seccion/periodico/26582",
+      "fecha_publicacion": "2026-12-24",
+      "ocr": true,
+      "topics": [
+        "ingresos",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-san-marcos",
+      "pillars": [
+        "pilar-02",
+        "pilar-05",
+        "pilar-06"
+      ]
+    },
+    {
+      "id": "mun-san-martin-de-bolanos-ingresos-2027",
+      "title": "Ley de Ingresos del Municipio de San Martín de Bolaños, Jalisco, para el ejercicio fiscal 2027",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "periodico",
+      "url": "https://periodicooficial.jalisco.gob.mx/seccion/periodico/26531",
+      "fecha_publicacion": "2026-12-24",
+      "ocr": true,
+      "topics": [
+        "ingresos",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-san-martin-de-bolanos",
+      "pillars": [
+        "pilar-02",
+        "pilar-05",
+        "pilar-06"
+      ]
+    },
+    {
+      "id": "mun-san-martin-de-hidalgo-ingresos-2027",
+      "title": "Ley de Ingresos del Municipio de San Martín de Hidalgo, Jalisco, para el ejercicio fiscal 2027",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "periodico",
+      "url": "https://periodicooficial.jalisco.gob.mx/seccion/periodico/26534",
+      "fecha_publicacion": "2026-12-24",
+      "ocr": true,
+      "topics": [
+        "ingresos",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-san-martin-de-hidalgo",
+      "pillars": [
+        "pilar-02",
+        "pilar-05",
+        "pilar-06"
+      ]
+    },
+    {
+      "id": "mun-san-miguel-el-alto-ingresos-2027",
+      "title": "Ley de Ingresos del Municipio de San Miguel el Alto, Jalisco, para el ejercicio fiscal 2027",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "periodico",
+      "url": "https://periodicooficial.jalisco.gob.mx/seccion/periodico/26537",
+      "fecha_publicacion": "2026-12-24",
+      "ocr": true,
+      "topics": [
+        "ingresos",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-san-miguel-el-alto",
+      "pillars": [
+        "pilar-02",
+        "pilar-05",
+        "pilar-06"
+      ]
+    },
+    {
+      "id": "mun-san-pedro-tlaquepaque-ingresos-2027",
+      "title": "Ley de Ingresos del Municipio de San Pedro Tlaquepaque, Jalisco, para el ejercicio fiscal 2027",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "periodico",
+      "url": "https://periodicooficial.jalisco.gob.mx/seccion/periodico/26540",
+      "fecha_publicacion": "2026-12-24",
+      "ocr": true,
+      "topics": [
+        "ingresos",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-san-pedro-tlaquepaque",
+      "pillars": [
+        "pilar-02",
+        "pilar-05",
+        "pilar-06"
+      ]
+    },
+    {
+      "id": "mun-san-sebastian-del-oeste-ingresos-2027",
+      "title": "Ley de Ingresos del Municipio de San Sebastián del Oeste, Jalisco, para el ejercicio fiscal 2027",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "periodico",
+      "url": "https://periodicooficial.jalisco.gob.mx/seccion/periodico/26544",
+      "fecha_publicacion": "2026-12-24",
+      "ocr": true,
+      "topics": [
+        "ingresos",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-san-sebastian-del-oeste",
+      "pillars": [
+        "pilar-02",
+        "pilar-05",
+        "pilar-06"
+      ]
+    },
+    {
+      "id": "mun-tala-ingresos-2027",
+      "title": "Ley de Ingresos del Municipio de Tala, Jalisco, para el ejercicio fiscal 2027",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "periodico",
+      "url": "https://periodicooficial.jalisco.gob.mx/seccion/periodico/26549",
+      "fecha_publicacion": "2026-12-24",
+      "ocr": true,
+      "topics": [
+        "ingresos",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-tala",
+      "pillars": [
+        "pilar-02",
+        "pilar-05",
+        "pilar-06"
+      ]
+    },
+    {
+      "id": "mun-tamazula-de-gordiano-ingresos-2027",
+      "title": "Ley de Ingresos del Municipio de Tamazula de Gordiano, Jalisco, para el ejercicio fiscal 2027",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "periodico",
+      "url": "https://periodicooficial.jalisco.gob.mx/seccion/periodico/26547",
+      "fecha_publicacion": "2026-12-24",
+      "ocr": true,
+      "topics": [
+        "ingresos",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-tamazula-de-gordiano",
+      "pillars": [
+        "pilar-02",
+        "pilar-05",
+        "pilar-06"
+      ]
+    },
+    {
+      "id": "mun-tecalitlan-ingresos-2027",
+      "title": "Ley de Ingresos del Municipio de Tecalitlán, Jalisco, para el ejercicio fiscal 2027",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "periodico",
+      "url": "https://periodicooficial.jalisco.gob.mx/seccion/periodico/26545",
+      "fecha_publicacion": "2026-12-24",
+      "ocr": true,
+      "topics": [
+        "ingresos",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-tecalitlan",
+      "pillars": [
+        "pilar-02",
+        "pilar-05",
+        "pilar-06"
+      ]
+    },
+    {
+      "id": "mun-techaluta-de-montenegro-ingresos-2027",
+      "title": "Ley de Ingresos del Municipio de Techaluta de Montenegro, Jalisco, para el ejercicio fiscal 2027",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "periodico",
+      "url": "https://periodicooficial.jalisco.gob.mx/seccion/periodico/26542",
+      "fecha_publicacion": "2026-12-24",
+      "ocr": true,
+      "topics": [
+        "ingresos",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-techaluta-de-montenegro",
+      "pillars": [
+        "pilar-02",
+        "pilar-05",
+        "pilar-06"
+      ]
+    },
+    {
+      "id": "mun-tecolotlan-ingresos-2027",
+      "title": "Ley de Ingresos del Municipio de Tecolotlán, Jalisco, para el ejercicio fiscal 2027",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "periodico",
+      "url": "https://periodicooficial.jalisco.gob.mx/seccion/periodico/26541",
+      "fecha_publicacion": "2026-12-24",
+      "ocr": true,
+      "topics": [
+        "ingresos",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-tecolotlan",
+      "pillars": [
+        "pilar-02",
+        "pilar-05",
+        "pilar-06"
+      ]
+    },
+    {
+      "id": "mun-teuchitlan-ingresos-2027",
+      "title": "Ley de Ingresos del Municipio de Teuchitlán, Jalisco, para el ejercicio fiscal 2027",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "periodico",
+      "url": "https://periodicooficial.jalisco.gob.mx/seccion/periodico/26558",
+      "fecha_publicacion": "2026-12-24",
+      "ocr": true,
+      "topics": [
+        "ingresos",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-teuchitlan",
+      "pillars": [
+        "pilar-02",
+        "pilar-05",
+        "pilar-06"
+      ]
+    },
+    {
+      "id": "mun-toliman-ingresos-2027",
+      "title": "Ley de Ingresos del Municipio de Tolimán, Jalisco, para el ejercicio fiscal 2027",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "periodico",
+      "url": "https://periodicooficial.jalisco.gob.mx/seccion/periodico/26560",
+      "fecha_publicacion": "2026-12-24",
+      "ocr": true,
+      "topics": [
+        "ingresos",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-toliman",
+      "pillars": [
+        "pilar-02",
+        "pilar-05",
+        "pilar-06"
+      ]
+    },
+    {
+      "id": "mun-tonala-ingresos-2027",
+      "title": "Ley de Ingresos del Municipio de Tonalá, Jalisco, para el ejercicio fiscal 2027",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "periodico",
+      "url": "https://periodicooficial.jalisco.gob.mx/seccion/periodico/26546",
+      "fecha_publicacion": "2026-12-24",
+      "ocr": true,
+      "topics": [
+        "ingresos",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-tonala",
+      "pillars": [
+        "pilar-02",
+        "pilar-05",
+        "pilar-06"
+      ]
+    },
+    {
+      "id": "mun-tonaya-ingresos-2027",
+      "title": "Ley de Ingresos del Municipio de Tonaya, Jalisco, para el ejercicio fiscal 2027",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "periodico",
+      "url": "https://periodicooficial.jalisco.gob.mx/seccion/periodico/26568",
+      "fecha_publicacion": "2026-12-24",
+      "ocr": true,
+      "topics": [
+        "ingresos",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-tonaya",
+      "pillars": [
+        "pilar-02",
+        "pilar-05",
+        "pilar-06"
+      ]
+    },
+    {
+      "id": "mun-union-de-tula-ingresos-2027",
+      "title": "Ley de Ingresos del Municipio de Unión de Tula, Jalisco, para el ejercicio fiscal 2027",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "periodico",
+      "url": "https://periodicooficial.jalisco.gob.mx/seccion/periodico/26571",
+      "fecha_publicacion": "2026-12-24",
+      "ocr": true,
+      "topics": [
+        "ingresos",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-union-de-tula",
+      "pillars": [
+        "pilar-02",
+        "pilar-05",
+        "pilar-06"
+      ]
+    },
+    {
+      "id": "mun-villa-hidalgo-ingresos-2027",
+      "title": "Ley de Ingresos del Municipio de Villa Hidalgo, Jalisco, para el ejercicio fiscal 2027",
+      "scope": "jalisco",
+      "authority": "Congreso del Estado de Jalisco",
+      "fetch_mode": "periodico",
+      "url": "https://periodicooficial.jalisco.gob.mx/seccion/periodico/26548",
+      "fecha_publicacion": "2026-12-24",
+      "ocr": true,
+      "topics": [
+        "ingresos",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-villa-hidalgo",
+      "pillars": [
+        "pilar-02",
+        "pilar-05",
+        "pilar-06"
+      ]
     }
   ]
 }
