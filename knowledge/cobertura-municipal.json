@@ -7,10 +7,9 @@
         "web": "https://acatic.com.mx/",
         "transparencia": "https://acatic.com.mx/transparencia/",
         "anterior": "",
-        "revisado": "2026-12-28",
-        "paginas": 2,
-        "estado": "sin-respuesta",
-        "detalle": "sin documentos legibles: el portal arma su contenido con JavaScript o no lo publica"
+        "revisado": "2026-12-30",
+        "paginas": 13,
+        "estado": "leido"
       },
       "normas": {
         "adquisiciones": {
@@ -202,10 +201,9 @@
         "web": "https://acatlandejuarez.gob.mx/",
         "transparencia": "https://acatlandejuarez.gob.mx/transparencia/",
         "anterior": "",
-        "revisado": "2026-12-28",
-        "paginas": 0,
-        "estado": "sin-respuesta",
-        "detalle": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+        "revisado": "2026-12-30",
+        "paginas": 34,
+        "estado": "leido"
       },
       "normas": {
         "condiciones-trabajo": {
@@ -235,9 +233,9 @@
         "justicia-civica": {
           "estado": "texto",
           "source_id": "mun-acatlan-de-juarez-justicia-civica",
-          "origen": "compendio-federal",
+          "origen": "portal",
           "anio": null,
-          "url": "http://www.ordenjuridico.gob.mx/./Estatal/JALISCO/Municipios/Acatlan/AcaReg01.pdf",
+          "url": "https://acatlandejuarez.gob.mx/docs_trans/reglamentos/1-0-14.pdf",
           "otros": [
             {
               "titulo": "El Bando De Policía Y Buen Gobierno Del Municipio",
@@ -247,11 +245,6 @@
             {
               "titulo": "Bando de Policía y Buen Gobierno",
               "url": "https://drive.google.com/file/d/19icK1H8lrmFba01eWpMQqb2APNOFgyJg/view?usp=share_link",
-              "origen": "portal"
-            },
-            {
-              "titulo": "Los bandos de policía y gobierno",
-              "url": "https://acatlandejuarez.gob.mx/docs_trans/reglamentos/1-0-14.pdf",
               "origen": "portal"
             }
           ]
@@ -325,6 +318,10 @@
         "https://acatlandejuarez.gob.mx/docs_trans/art8-v/fracc-xlll/xlll-no-info.pdf": [
           "descartado",
           "es una declaracion de inexistencia, no la norma"
+        ],
+        "https://acatlandejuarez.gob.mx/docs_trans/art8-v/inc-e/2011/PLANTILLA%202011.xls": [
+          "solo-enlace",
+          "es del ejercicio 2011; el banco guarda el texto desde 2025"
         ],
         "https://acatlandejuarez.gob.mx/docs_trans/art8-v/inc-e/2013/plantilla-per-2013.pdf": [
           "solo-enlace",
@@ -420,10 +417,9 @@
         "web": "http://www.ahualulcodemercado.gob.mx/",
         "transparencia": "http://transparencia.ahualulcodemercado.gob.mx/",
         "anterior": "",
-        "revisado": "2026-12-28",
-        "paginas": 0,
-        "estado": "sin-respuesta",
-        "detalle": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+        "revisado": "2026-12-30",
+        "paginas": 2,
+        "estado": "leido",
         "ficha": 33
       },
       "normas": {
@@ -679,6 +675,18 @@
         }
       },
       "descartados": {
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//Plantilla%202017_14.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2017; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//Plantilla%202017_15.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2017; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//Plantilla%202017_16.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2017; el banco guarda el texto desde 2025"
+        ],
         "https://transparencia.info.jalisco.gob.mx/sites/default/files//Plantilla%202017_17.pdf": [
           "solo-enlace",
           "es del ejercicio 2017; el banco guarda el texto desde 2025"
@@ -715,6 +723,18 @@
           "descartado",
           "el texto no nombra al municipio"
         ],
+        "https://www.apiservice.mx/sot-ahualulco/api/es-MX/obligacionDets/GetFileObligacionDet/61/46": [
+          "descartado",
+          "la tabla no trae importes"
+        ],
+        "https://www.apiservice.mx/sot-ahualulco/api/es-MX/obligacionDets/GetFileObligacionDet/61/47": [
+          "descartado",
+          "la tabla no trae importes"
+        ],
+        "https://www.apiservice.mx/sot-ahualulco/api/es-MX/obligacionDets/GetFileObligacionDet/61/48": [
+          "descartado",
+          "la tabla no trae importes"
+        ],
         "https://www.apiservice.mx/sot-ahualulco/api/es-MX/obligacionDets/GetFileObligacionDet/61/49": [
           "descartado",
           "la tabla no trae importes"
@@ -735,7 +755,7 @@
         "web": "https://www.amacueca.jalisco.gob.mx/",
         "transparencia": "",
         "anterior": "https://transparencia.info.jalisco.gob.mx/transparencia/municipio/34",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 1,
         "estado": "sin-respuesta",
         "detalle": "URLError: <urlopen error [Errno -2] Name or service not known>",
@@ -1006,7 +1026,7 @@
         "web": "https://amatitan.gob.mx/",
         "transparencia": "http://amatitan.gob.mx/Transparencia/index.html",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 3,
         "estado": "leido",
         "ficha": 35
@@ -1226,6 +1246,22 @@
         }
       },
       "descartados": {
+        "https://app-sapumu.sfo2.digitaloceanspaces.com/amatitan/content/2020/07/1244/BKzadQ4s1R.xlsx": [
+          "solo-enlace",
+          "es del ejercicio 2019; el banco guarda el texto desde 2025"
+        ],
+        "https://app-sapumu.sfo2.digitaloceanspaces.com/amatitan/content/2022/10/16742/6YnnZG2ALe.pdf": [
+          "solo-enlace",
+          "escaneado ilegible para el OCR"
+        ],
+        "https://app-sapumu.sfo2.digitaloceanspaces.com/amatitan/content/2022/10/16743/yys1jEyd5n.pdf": [
+          "solo-enlace",
+          "escaneado ilegible para el OCR"
+        ],
+        "https://app-sapumu.sfo2.digitaloceanspaces.com/amatitan/content/2022/10/16744/GEh4cj1d7a.pdf": [
+          "solo-enlace",
+          "escaneado ilegible para el OCR"
+        ],
         "https://app-sapumu.sfo2.digitaloceanspaces.com/amatitan/content/2022/10/16745/nedlAwAGbL.pdf": [
           "solo-enlace",
           "escaneado ilegible para el OCR"
@@ -1249,6 +1285,14 @@
         "https://app-sapumu.sfo2.digitaloceanspaces.com/amatitan/content/2022/10/16750/EUPBZriFOZ.pdf": [
           "solo-enlace",
           "escaneado ilegible para el OCR"
+        ],
+        "https://app-sapumu.sfo2.digitaloceanspaces.com/amatitan/content/2024/06/34205/PXUi38f6Pg.xlsx": [
+          "solo-enlace",
+          "es del ejercicio 2022; el banco guarda el texto desde 2025"
+        ],
+        "https://app-sapumu.sfo2.digitaloceanspaces.com/amatitan/content/2024/06/34206/GZvcFxlNTj.xlsx": [
+          "solo-enlace",
+          "es del ejercicio 2022; el banco guarda el texto desde 2025"
         ],
         "https://app-sapumu.sfo2.digitaloceanspaces.com/amatitan/content/2024/06/34207/s7f6stoNEZ.xlsx": [
           "solo-enlace",
@@ -1310,7 +1354,7 @@
         "web": "https://www.ameca.gob.mx/",
         "transparencia": "https://www.ameca.gob.mx/transparencia",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 3,
         "estado": "leido"
       },
@@ -1661,10 +1705,9 @@
         "web": "https://www.arandas.gob.mx/",
         "transparencia": "http://transparencia.arandas.gob.mx/",
         "anterior": "",
-        "revisado": "2026-12-28",
-        "paginas": 1,
-        "estado": "sin-respuesta",
-        "detalle": "URLError: <urlopen error [Errno -2] Name or service not known>"
+        "revisado": "2026-12-30",
+        "paginas": 68,
+        "estado": "leido"
       },
       "normas": {
         "adquisiciones": {
@@ -2024,6 +2067,14 @@
           "descartado",
           "el archivo contiene el Reglamento de Mercados, no el bando de policia"
         ],
+        "https://arandas.gob.mx/Transparencia/Articulo%208/Fracci%C3%B3n%20II/D.%20Los%20reglamentos%20federales%2C%20estatales%20y%20municipales/Reglamento%20de%20normas%20tecnicas%20de%20catastro.pdf": [
+          "solo-enlace",
+          "escaneado ilegible para el OCR"
+        ],
+        "https://arandas.gob.mx/Transparencia/Articulo%208/Fracci%C3%B3n%20II/D.%20Los%20reglamentos%20federales%2C%20estatales%20y%20municipales/Reglamentos/2005%20NORMA%20T%C3%89CNICA%20PARA%20TABLAS%20DE%20VALORES%20DE%20CATASTRO%20ARANDAS.pdf": [
+          "solo-enlace",
+          "escaneado ilegible para el OCR"
+        ],
         "https://arandas.gob.mx/Transparencia/Articulo%208/Fracci%C3%B3n%20II/D.%20Los%20reglamentos%20federales%2C%20estatales%20y%20municipales/Reglamentos/2005%20REGLAMENTO%20DE%20NORMAS%20T%C3%89CNICAS%20DE%20CATASTRO%20%20%20%20%20%20%20ARANDAS.pdf": [
           "solo-enlace",
           "escaneado ilegible para el OCR"
@@ -2039,6 +2090,10 @@
         "https://arandas.gob.mx/Transparencia/Articulo%208/Fracci%C3%B3n%20II/D.%20Los%20reglamentos%20federales%2C%20estatales%20y%20municipales/Reglamentos/2008%20certificacion%20de%20la%20modificaci%C3%B3n%20de%20la%20publicacion%20de%20reglamentos%20de%20Rastro.doc": [
           "solo-enlace",
           "es una reforma, no el texto completo de la norma"
+        ],
+        "https://arandas.gob.mx/Transparencia/Articulo%208/Fracci%C3%B3n%20V/E)/2018/PLANTILLA%20DE%20PERSONAL%202018.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2018; el banco guarda el texto desde 2025"
         ],
         "https://arandas.gob.mx/Transparencia/Articulo%208/Fracci%C3%B3n%20V/E)/2019/Plantilla%20de%20Personal%202019.pdf": [
           "solo-enlace",
@@ -2072,10 +2127,10 @@
         "web": "https://atemajac.gob.mx/",
         "transparencia": "https://atemajac.gob.mx/transparencia/",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 0,
         "estado": "sin-respuesta",
-        "detalle": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+        "detalle": "HTTPError: HTTP Error 503: Service Unavailable"
       },
       "normas": {
         "adquisiciones": {
@@ -2364,10 +2419,9 @@
         "web": "http://www.atengo.gob.mx/",
         "transparencia": "http://www.atengo.gob.mx/index.php/transparencia",
         "anterior": "",
-        "revisado": "2026-12-28",
-        "paginas": 0,
-        "estado": "sin-respuesta",
-        "detalle": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+        "revisado": "2026-12-30",
+        "paginas": 3,
+        "estado": "leido"
       },
       "normas": {
         "agua": {
@@ -2542,6 +2596,18 @@
         }
       },
       "descartados": {
+        "https://www.apiservice.mx/sot-atengo/api/es-MX/obligacionDets/GetFileObligacionDet/61/12": [
+          "solo-enlace",
+          "es del ejercicio 2023; el banco guarda el texto desde 2025"
+        ],
+        "https://www.apiservice.mx/sot-atengo/api/es-MX/obligacionDets/GetFileObligacionDet/61/13": [
+          "solo-enlace",
+          "es del ejercicio 2024; el banco guarda el texto desde 2025"
+        ],
+        "https://www.apiservice.mx/sot-atengo/api/es-MX/obligacionDets/GetFileObligacionDet/61/14": [
+          "solo-enlace",
+          "tabla escaneada: el OCR confunde los importes"
+        ],
         "https://www.apiservice.mx/sot-atengo/api/es-MX/obligacionDets/GetFileObligacionDet/61/15": [
           "solo-enlace",
           "tabla escaneada: el OCR confunde los importes"
@@ -2562,11 +2628,11 @@
         "web": "https://www.atenguillo.gob.mx/",
         "transparencia": "https://www.atenguillo.gob.mx/transparencia",
         "anterior": "",
-        "revisado": "2026-12-28",
-        "paginas": 0,
-        "estado": "sin-respuesta",
-        "detalle": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
-        "ficha": 384
+        "revisado": "2026-12-30",
+        "paginas": 70,
+        "ficha": 384,
+        "incrustado": "https://transparencia.atenguillo.gob.mx/articulo8/I/b-el-reglamento-interno.php",
+        "estado": "leido"
       },
       "normas": {
         "condiciones-trabajo": {
@@ -2591,7 +2657,7 @@
         "web": "https://www.atotonilco.gob.mx/",
         "transparencia": "https://www.atotonilco.gob.mx/transparencia/art-8",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 70,
         "estado": "leido"
       },
@@ -2619,7 +2685,7 @@
           "url": "https://atotonilco.gob.mx/images/transparencia/art8/13/2025/atogobmx2427_secretariageneral_8_13_guiadearchivo_2025.pdf",
           "otros": [
             {
-              "titulo": "13 Octubre 2022 15 Octubre 2025 33826 8-13 El catálogo de disposición y guía de archivo documental; 2024 - 2027 Cuadro General de Clasificación Archivística 2025",
+              "titulo": "13 Octubre 2022 15 Octubre 2025 33878 8-13 El catálogo de disposición y guía de archivo documental; 2024 - 2027 Cuadro General de Clasificación Archivística 2025",
               "url": "https://atotonilco.gob.mx/images/transparencia/art8/13/2025/atogobmx2427_secretariageneral_8_13_cuadrogeneraldeclasificaciondearchivo_2025.pdf",
               "origen": "portal"
             },
@@ -2690,6 +2756,18 @@
         }
       },
       "descartados": {
+        "https://atotonilco.gob.mx/images/transparencia/art8/5e/2023/2023_04_2da_plantilla.xlsx": [
+          "solo-enlace",
+          "es del ejercicio 2023; el banco guarda el texto desde 2025"
+        ],
+        "https://atotonilco.gob.mx/images/transparencia/art8/5e/2023/2023_05_1ra_plantilla.xlsx": [
+          "solo-enlace",
+          "es del ejercicio 2023; el banco guarda el texto desde 2025"
+        ],
+        "https://atotonilco.gob.mx/images/transparencia/art8/5e/2023/2023_05_2da_plantilla.xlsx": [
+          "solo-enlace",
+          "es del ejercicio 2023; el banco guarda el texto desde 2025"
+        ],
         "https://atotonilco.gob.mx/images/transparencia/art8/5e/2023/2023_06_1ra_plantilla.xlsx": [
           "solo-enlace",
           "es del ejercicio 2023; el banco guarda el texto desde 2025"
@@ -2726,7 +2804,7 @@
         "web": "http://www.atoyac.jalisco.gob.mx/",
         "transparencia": "",
         "anterior": "https://transparencia.info.jalisco.gob.mx/transparencia/municipio/36",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 0,
         "estado": "sin-respuesta",
         "detalle": "URLError: <urlopen error [Errno -2] Name or service not known>",
@@ -2918,7 +2996,7 @@
         "web": "https://autlan.gob.mx/",
         "transparencia": "https://transparencia.autlan.gob.mx/",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 2,
         "estado": "sin-respuesta",
         "detalle": "sin documentos legibles: el portal arma su contenido con JavaScript o no lo publica"
@@ -3001,7 +3079,7 @@
         "web": "https://ayotlanjalisco.gob.mx/",
         "transparencia": "https://ayotlanjalisco.gob.mx/articulo-8-informacion-fundamental/",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 70,
         "estado": "leido"
       },
@@ -3150,7 +3228,7 @@
         "web": "https://www.ayutla.gob.mx/",
         "transparencia": "http://www.ayutla.gob.mx/transparencia.html",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 41,
         "estado": "leido"
       },
@@ -3270,6 +3348,11 @@
           "solo-enlace",
           "es del ejercicio 2015; el banco guarda el texto desde 2025"
         ],
+        "https://ayutla.gob.mx/ORGANIGRAMA 21-24.pdf": [
+          "descartado",
+          "el texto no trata la materia del titulo",
+          "plantilla"
+        ],
         "https://ayutla.gob.mx/PDF/Lineamientos/1f/lineamientos_para_la_organizacion_y_conservacion_de_los_archivos.doc": [
           "descartado",
           "el texto no nombra al municipio"
@@ -3310,7 +3393,7 @@
         "web": "http://www.municipiodebolanos.gob.mx/work/paginas_municipales/14019_bolanos/index.html",
         "transparencia": "http://www.bolanosjal.gob.mx/transparencia",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 0,
         "estado": "sin-respuesta",
         "detalle": "HTTPError: HTTP Error 403: Forbidden"
@@ -3366,10 +3449,10 @@
         "web": "http://www.cabocorrientes.gob.mx/",
         "transparencia": "http://www.cabocorrientes.gob.mx/transparencia/",
         "anterior": "",
-        "revisado": "2026-12-28",
-        "paginas": 0,
+        "revisado": "2026-12-30",
+        "paginas": 2,
         "estado": "sin-respuesta",
-        "detalle": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+        "detalle": "sin documentos legibles: el portal arma su contenido con JavaScript o no lo publica"
       },
       "normas": {
         "carrera-policial": {
@@ -3416,7 +3499,7 @@
         "web": "https://canadasdeobregon.jalisco.gob.mx/",
         "transparencia": "",
         "anterior": "https://transparencia.info.jalisco.gob.mx/transparencia/municipio/37",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 1,
         "estado": "sin-respuesta",
         "detalle": "sin documentos legibles: el portal arma su contenido con JavaScript o no lo publica",
@@ -3471,6 +3554,14 @@
           "solo-enlace",
           "es del ejercicio 2021; el banco guarda el texto desde 2025"
         ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//Plantilla%20de%20Personal%202020%20CA%C3%91ADAS.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2020; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//Plantilla%20de%20Personal%202020%20junio.xlsx": [
+          "solo-enlace",
+          "es del ejercicio 2020; el banco guarda el texto desde 2025"
+        ],
         "https://transparencia.info.jalisco.gob.mx/sites/default/files//Plantilla%20de%20Personal%202021.xlsx": [
           "solo-enlace",
           "es del ejercicio 2021; el banco guarda el texto desde 2025"
@@ -3499,6 +3590,14 @@
           "solo-enlace",
           "es del ejercicio 2021; el banco guarda el texto desde 2025"
         ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//informacion%20adicional%20egresos.xlsx": [
+          "solo-enlace",
+          "es del ejercicio 2018; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files/PLANTILLA%202019_9.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2019; el banco guarda el texto desde 2025"
+        ],
         "https://transparencia.info.jalisco.gob.mx/sites/default/files/Plantilla%20de%20Personal%202020.pdf": [
           "solo-enlace",
           "es del ejercicio 2021; el banco guarda el texto desde 2025"
@@ -3511,7 +3610,7 @@
         "web": "https://casimirocastillo.gob.mx/",
         "transparencia": "https://casimirocastillo.gob.mx/municipio/transparencias/#articulos",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 2,
         "estado": "sin-respuesta",
         "detalle": "sin documentos legibles: el portal arma su contenido con JavaScript o no lo publica",
@@ -3629,7 +3728,7 @@
         "web": "http://www.chapala.gob.mx/",
         "transparencia": "http://www.chapala.gob.mx/articulo8.html",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 0,
         "estado": "sin-respuesta",
         "detalle": "HTTPError: HTTP Error 403: Forbidden"
@@ -3714,10 +3813,9 @@
         "web": "http://www.chimaltitan.gob.mx/",
         "transparencia": "http://www.transparencia.chimaltitan.gob.mx/",
         "anterior": "",
-        "revisado": "2026-12-28",
-        "paginas": 0,
-        "estado": "sin-respuesta",
-        "detalle": "URLError: <urlopen error [Errno -2] Name or service not known>"
+        "revisado": "2026-12-30",
+        "paginas": 2,
+        "estado": "leido"
       },
       "normas": {
         "carrera-policial": {
@@ -3764,10 +3862,10 @@
         "web": "https://www.chiquilistlan.gob.mx/",
         "transparencia": "https://transparencia.chiquilistlan.gob.mx/",
         "anterior": "",
-        "revisado": "2026-12-28",
-        "paginas": 0,
-        "estado": "sin-respuesta",
-        "detalle": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+        "revisado": "2026-12-30",
+        "paginas": 70,
+        "incrustado": "https://www.transparencia.chiquilistlan.gob.mx/articulo8/I/b-el-reglamento-interno.php",
+        "estado": "leido"
       },
       "normas": {},
       "descartados": {}
@@ -3778,7 +3876,7 @@
         "web": "https://cihuatlan.gob.mx/",
         "transparencia": "https://cihuatlan.gob.mx/municipio/transparencias/#articulos",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 3,
         "estado": "leido"
       },
@@ -3924,6 +4022,18 @@
           "solo-enlace",
           "es del ejercicio 2019; el banco guarda el texto desde 2025"
         ],
+        "https://app-sapumu.sfo2.digitaloceanspaces.com/cihuatlan/content/2019/11/7531/3781u3Z8fw.xlsx": [
+          "solo-enlace",
+          "es del ejercicio 2016; el banco guarda el texto desde 2025"
+        ],
+        "https://app-sapumu.sfo2.digitaloceanspaces.com/cihuatlan/content/2019/11/7532/XanyISsO2V.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2017; el banco guarda el texto desde 2025"
+        ],
+        "https://app-sapumu.sfo2.digitaloceanspaces.com/cihuatlan/content/2019/11/7533/UNqkqnT08w.xlsx": [
+          "solo-enlace",
+          "es del ejercicio 2017; el banco guarda el texto desde 2025"
+        ],
         "https://app-sapumu.sfo2.digitaloceanspaces.com/cihuatlan/content/2019/11/7534/xCCBHiqF31.pdf": [
           "solo-enlace",
           "es del ejercicio 2018; el banco guarda el texto desde 2025"
@@ -3948,10 +4058,9 @@
         "web": "https://cocula.gob.mx/",
         "transparencia": "",
         "anterior": "https://transparencia.info.jalisco.gob.mx/transparencia/municipio/288",
-        "revisado": "2026-12-28",
-        "paginas": 0,
-        "estado": "sin-respuesta",
-        "detalle": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
+        "revisado": "2026-12-30",
+        "paginas": 13,
+        "estado": "leido",
         "ficha": 288
       },
       "normas": {
@@ -4027,18 +4136,18 @@
         },
         "plantilla": {
           "estado": "solo-enlace",
-          "origen": "ficha-estatal",
+          "origen": "portal",
           "anio": 2015,
-          "url": "https://transparencia.info.jalisco.gob.mx/sites/default/files//PLANTILLA%20DE%20PERSONAL%20%202015-2018.PDF",
-          "titulo": "PLANTILLA DE PERSONAL 2015-2018",
+          "url": "https://transparencia.info.jalisco.gob.mx/sites/default/files/PLANTILLA DE PERSONAL  2015-2018.PDF",
+          "titulo": "PLANTILLA DE PERSONAL 2015 2018",
           "motivo": "es del ejercicio 2015; el banco guarda el texto desde 2025"
         },
         "presupuesto-egresos": {
           "estado": "solo-enlace",
-          "origen": "ficha-estatal",
+          "origen": "portal",
           "anio": 2020,
-          "url": "https://transparencia.info.jalisco.gob.mx/sites/default/files//Presupuesto%20anual%202019%2C2020_0.xlsx",
-          "titulo": "PRESUPUESTO ANUAL AÑOS 2019-2020. HACIENDA MUNICIPAL",
+          "url": "https://transparencia.info.jalisco.gob.mx/sites/default/files/Presupuesto anual 2019,2020_0.xlsx",
+          "titulo": "Presupuesto anual 2019,2020 0",
           "motivo": "es del ejercicio 2020; el banco guarda el texto desde 2025"
         },
         "tianguis": {
@@ -4152,6 +4261,14 @@
           "solo-enlace",
           "es del ejercicio 2015; el banco guarda el texto desde 2025"
         ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files/PRESUPUESTO 2013 Comunicación social.xls": [
+          "solo-enlace",
+          "es del ejercicio 2013; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files/PRESUPUESTO EGRESOS 2018.xls": [
+          "solo-enlace",
+          "es del ejercicio 2018; el banco guarda el texto desde 2025"
+        ],
         "https://transparencia.info.jalisco.gob.mx/sites/default/files/PRESUPUESTO MUNICIPAL 2019_0.xlsx": [
           "solo-enlace",
           "es del ejercicio 2019; el banco guarda el texto desde 2025"
@@ -4163,6 +4280,10 @@
         "https://transparencia.info.jalisco.gob.mx/sites/default/files/Presupuesto anual 2019,2020_0.xlsx": [
           "solo-enlace",
           "es del ejercicio 2020; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files/Presupuesto de Egresos del Estado 2018.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2018; el banco guarda el texto desde 2025"
         ]
       }
     },
@@ -4172,10 +4293,9 @@
         "web": "http://www.colotlan.gob.mx/",
         "transparencia": "http://www.transparencia.colotlan.gob.mx/",
         "anterior": "",
-        "revisado": "2026-12-28",
-        "paginas": 2,
-        "estado": "sin-respuesta",
-        "detalle": "URLError: <urlopen error [Errno -2] Name or service not known>"
+        "revisado": "2026-12-30",
+        "paginas": 70,
+        "estado": "leido"
       },
       "normas": {
         "adquisiciones": {
@@ -4439,9 +4559,29 @@
           "descartado",
           "el texto no nombra al municipio"
         ],
+        "https://transparencia.colotlan.gob.mx/images/SAPASCO/ART_8/V_C_Presupuesto_egresos/Presupuesto_egresos_2024.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2024; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.colotlan.gob.mx/images/UTDIF2124/Art.8.V/2023/e/Plantilla_2023.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2023; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.colotlan.gob.mx/images/UTDIF2124/Art.8.V/2024/c/PRESUPUESTO_EGRESOS_2024.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2024; el banco guarda el texto desde 2025"
+        ],
         "https://transparencia.colotlan.gob.mx/images/UTDIF2124/Art.8.V/2024/e/Plantilla_DIF_2024.pdf": [
           "solo-enlace",
           "es del ejercicio 2024; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.colotlan.gob.mx/images/UTDIF2124/Art.8.V/f/plantilla.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2022; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.colotlan.gob.mx/images/transparencia/2022/nominas/plantilla_2022.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2022; el banco guarda el texto desde 2025"
         ],
         "https://transparencia.colotlan.gob.mx/images/transparencia/2023/plantilla_23.pdf": [
           "solo-enlace",
@@ -4455,6 +4595,10 @@
           "solo-enlace",
           "transparencia.colotlan.gob.mx no permite la descarga automatica (robots.txt)"
         ],
+        "https://transparencia.colotlan.gob.mx/images/transparencia/2024/v/presupuesto_24.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2024; el banco guarda el texto desde 2025"
+        ],
         "https://transparencia.colotlan.gob.mx/images/transparencia/2025/Reglamentos/Condiciones_Generales_Trabajo_Administracion15-18.pdf": [
           "solo-enlace",
           "transparencia.colotlan.gob.mx no permite la descarga automatica (robots.txt)"
@@ -4467,7 +4611,19 @@
           "solo-enlace",
           "transparencia.colotlan.gob.mx no permite la descarga automatica (robots.txt)"
         ],
+        "https://transparencia.colotlan.gob.mx/images/transparencia/2025/archivo/2025_CATLOGO_DE_DISPOSICIN_DOCUMENTAL.pdf": [
+          "solo-enlace",
+          "transparencia.colotlan.gob.mx no permite la descarga automatica (robots.txt)"
+        ],
         "https://transparencia.colotlan.gob.mx/images/transparencia/2025/archivo/2025_CUADRO_GENERAL_DE_CLASIFICACIN_ARCHIVSTICA.pdf": [
+          "solo-enlace",
+          "transparencia.colotlan.gob.mx no permite la descarga automatica (robots.txt)"
+        ],
+        "https://transparencia.colotlan.gob.mx/images/transparencia/2025/archivo/cuadro_general.pdf": [
+          "solo-enlace",
+          "transparencia.colotlan.gob.mx no permite la descarga automatica (robots.txt)"
+        ],
+        "https://transparencia.colotlan.gob.mx/images/transparencia/2025/archivo/guia_archi.pdf": [
           "solo-enlace",
           "transparencia.colotlan.gob.mx no permite la descarga automatica (robots.txt)"
         ],
@@ -4499,7 +4655,7 @@
         "web": "https://www.concepciondebuenosaires.jalisco.gob.mx/",
         "transparencia": "",
         "anterior": "http://transparencia.info.jalisco.gob.mx/transparencia/municipio/40",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 1,
         "estado": "sin-respuesta",
         "detalle": "URLError: <urlopen error [Errno -2] Name or service not known>",
@@ -4663,7 +4819,7 @@
         "web": "http://www.cuautitlan-jalisco.gob.mx/Portal/",
         "transparencia": "http://www.cuautitlan-jalisco.gob.mx/UT/",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 3,
         "estado": "leido"
       },
@@ -4768,6 +4924,18 @@
           "solo-enlace",
           "es del ejercicio 2023; el banco guarda el texto desde 2025"
         ],
+        "https://app-sapumu.sfo2.digitaloceanspaces.com/cuautitlan/content/2024/06/8014/v5241wiJAD.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2023; el banco guarda el texto desde 2025"
+        ],
+        "https://app-sapumu.sfo2.digitaloceanspaces.com/cuautitlan/content/2024/06/8015/v1zouYtERN.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2023; el banco guarda el texto desde 2025"
+        ],
+        "https://app-sapumu.sfo2.digitaloceanspaces.com/cuautitlan/content/2024/06/8016/USA683LLya.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2023; el banco guarda el texto desde 2025"
+        ],
         "https://app-sapumu.sfo2.digitaloceanspaces.com/cuautitlan/content/2024/06/8017/3WNbKwtsYU.pdf": [
           "solo-enlace",
           "es del ejercicio 2024; el banco guarda el texto desde 2025"
@@ -4804,7 +4972,7 @@
         "web": "https://cuautlajalisco.gob.mx/",
         "transparencia": "https://cuautlajalisco.gob.mx/transparencia/",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 1,
         "estado": "sin-respuesta",
         "detalle": "HTTPError: HTTP Error 404: Not Found"
@@ -4818,10 +4986,9 @@
         "web": "https://cuquioayuntamiento.gob.mx/",
         "transparencia": "https://cuquioayuntamiento.gob.mx/index.php?option=com_content&view=article&id=60&Itemid=263",
         "anterior": "",
-        "revisado": "2026-12-28",
-        "paginas": 2,
-        "estado": "sin-respuesta",
-        "detalle": "sin documentos legibles: el portal arma su contenido con JavaScript o no lo publica"
+        "revisado": "2026-12-30",
+        "paginas": 23,
+        "estado": "leido"
       },
       "normas": {
         "justicia-civica": {
@@ -4852,7 +5019,7 @@
         "web": "http://degollado.gob.mx/",
         "transparencia": "http://degollado.gob.mx/uteid/",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 7,
         "estado": "leido"
       },
@@ -4989,16 +5156,15 @@
           ]
         },
         "padron-licencias": {
-          "estado": "solo-enlace",
+          "estado": "texto",
+          "source_id": "mun-degollado-padron-licencias",
           "origen": "portal",
-          "anio": 2025,
-          "url": "https://degollado.gob.mx/wp-content/uploads/2025/01/20250109143839504.pdf",
-          "titulo": "Plan Anual Reglamentos, Padrones y Licencias 2025",
-          "motivo": "escaneado ilegible para el OCR",
+          "anio": 2024,
+          "url": "https://degollado.gob.mx/wp-content/uploads/2024/03/REGLAMENTO-DE-LICENCIAS-Y-COMERCIOS-DEL-MUNICIPIO-DE-DEGOLLADO-JALISCO.pdf",
           "otros": [
             {
-              "titulo": "Reglamento de Licencias y Comercios del Municipio de Degollado, Jalisco.",
-              "url": "https://degollado.gob.mx/wp-content/uploads/2024/03/REGLAMENTO-DE-LICENCIAS-Y-COMERCIOS-DEL-MUNICIPIO-DE-DEGOLLADO-JALISCO.pdf",
+              "titulo": "Plan Anual Reglamentos, Padrones y Licencias 2025",
+              "url": "https://degollado.gob.mx/wp-content/uploads/2025/01/20250109143839504.pdf",
               "origen": "portal"
             },
             {
@@ -5066,9 +5232,21 @@
         }
       },
       "descartados": {
+        "http://degollado.gob.mx/wp-content/uploads/2018/10/PRESUPUESTO-ANUAL-2018.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2018; el banco guarda el texto desde 2025"
+        ],
+        "http://degollado.gob.mx/wp-content/uploads/2018/10/PRESUPUESTO-ANUAL-DE-EGRESOS.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2017; el banco guarda el texto desde 2025"
+        ],
         "http://degollado.gob.mx/wp-content/uploads/2018/11/ADMINISTRACION-2018-1.pdf": [
           "descartado",
           "el documento casi no trae texto"
+        ],
+        "http://degollado.gob.mx/wp-content/uploads/2019/02/PRESUPUESTO-EGRESOS-POR-CLASIFICACI%C3%93N-DE-OBJETO-DEL-GASTO-Y-FUENTES-DE-FINANCIAMIENTO-2019-.xlsx": [
+          "solo-enlace",
+          "es del ejercicio 2019; el banco guarda el texto desde 2025"
         ],
         "http://degollado.gob.mx/wp-content/uploads/2021/01/PRESUPUESTO-DE-EGRESOS-PARA-EL-MUNICIPIO-DE-DEGOLLADO-2021.xlsx": [
           "solo-enlace",
@@ -5151,7 +5329,7 @@
         "web": "https://www.ejutlajalisco.com/",
         "transparencia": "https://www.ejutlajalisco.com/transparencia/administracion-2018-2021/",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 47,
         "estado": "leido"
       },
@@ -5240,6 +5418,10 @@
           "descartado",
           "el texto no nombra al municipio"
         ],
+        "https://www.ejutlajalisco.com/wp-content/uploads/2023/10/VOLUMEN-VI.pdf": [
+          "descartado",
+          "el texto no nombra al municipio"
+        ],
         "https://www.ejutlajalisco.com/wp-content/uploads/2023/10/presupuesto-2023.pdf": [
           "solo-enlace",
           "es del ejercicio 2023; el banco guarda el texto desde 2025"
@@ -5263,6 +5445,14 @@
         "https://www.ejutlajalisco.com/wp-content/uploads/2024/03/Presupuesto-de-Egresos-2024-Volumen-IV.pdf": [
           "solo-enlace",
           "es del ejercicio 2024; el banco guarda el texto desde 2025"
+        ],
+        "https://www.ejutlajalisco.com/wp-content/uploads/2024/03/Presupuesto-de-Egresos-del-Estado-2022-Volumen-IV_compressed.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2022; el banco guarda el texto desde 2025"
+        ],
+        "https://www.ejutlajalisco.com/wp-content/uploads/2024/03/Presupuesto-de-Egresos-del-Estado-2022-Volumen-VI.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2022; el banco guarda el texto desde 2025"
         ]
       }
     },
@@ -5272,7 +5462,7 @@
         "web": "https://elarenal.jalisco.gob.mx/",
         "transparencia": "",
         "anterior": "http://transparencia.info.jalisco.gob.mx/transparencia/municipio/41",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 1,
         "estado": "leido",
         "ficha": 41
@@ -5539,7 +5729,7 @@
         "web": "http://elgrullo.gob.mx/",
         "transparencia": "http://elgrullo.gob.mx/Pagina.aspx?id=8502e52d-4751-45fd-8c00-4d5348e57f28",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 68,
         "estado": "leido"
       },
@@ -5668,6 +5858,18 @@
           "solo-enlace",
           "es del ejercicio 2020; el banco guarda el texto desde 2025"
         ],
+        "https://elgrullo.gob.mx/Documentos/Paginas/9cce6f8a-b2ab-4159-836d-96df341d6f22/LTAIPEJM8FV-E2 mzo20.xlsx": [
+          "solo-enlace",
+          "es del ejercicio 2020; el banco guarda el texto desde 2025"
+        ],
+        "https://elgrullo.gob.mx/Documentos/Paginas/9cce6f8a-b2ab-4159-836d-96df341d6f22/LTAIPEJM8FV-E2 nov20.xlsx": [
+          "solo-enlace",
+          "es del ejercicio 2020; el banco guarda el texto desde 2025"
+        ],
+        "https://elgrullo.gob.mx/Documentos/Paginas/9cce6f8a-b2ab-4159-836d-96df341d6f22/LTAIPEJM8FV-E2 oct20.xlsx": [
+          "solo-enlace",
+          "es del ejercicio 2020; el banco guarda el texto desde 2025"
+        ],
         "https://elgrullo.gob.mx/Documentos/Paginas/9cce6f8a-b2ab-4159-836d-96df341d6f22/LTAIPEJM8FV-E2 sep2020.xlsx": [
           "solo-enlace",
           "es del ejercicio 2020; el banco guarda el texto desde 2025"
@@ -5702,7 +5904,7 @@
         "web": "https://ellimon.gob.mx/",
         "transparencia": "https://ellimon.gob.mx/Pagina.aspx?id=a715d29f-b122-4e68-afd7-c4e64cc7b635",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 10,
         "estado": "leido",
         "ficha": 42
@@ -5881,7 +6083,7 @@
         "web": "https://www.elsalto.gob.mx/",
         "transparencia": "https://www.elsalto.gob.mx/normatividad",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 17,
         "estado": "leido"
       },
@@ -5932,8 +6134,8 @@
               "origen": "portal"
             },
             {
-              "titulo": "11 Reglamento de la Policía Preventiva del Municipio de El Salto, Jalisco 29/01/2021 09/02/2021",
-              "url": "https://v2.portal.elsalto.gob.mx/main/download?id=69bd91aa1e86bca2f8b738e5",
+              "titulo": "11 Reglamento de la Policía Preventiva del Municipio de El Salto, Jalisco 29/01/2021 08/03/202 6",
+              "url": "https://v2.portal.elsalto.gob.mx/main/download?id=6b34164689682a1fe02766c9",
               "origen": "portal"
             }
           ]
@@ -6018,6 +6220,10 @@
         }
       },
       "descartados": {
+        "https://v2.portal.elsalto.gob.mx/main/download?id=63d2d49d4d9a3d740fab5fec": [
+          "solo-enlace",
+          "es del ejercicio 2019; el banco guarda el texto desde 2025"
+        ],
         "https://v2.portal.elsalto.gob.mx/main/download?id=63d2d4df4d9a3d740fab5ff3": [
           "solo-enlace",
           "es del ejercicio 2020; el banco guarda el texto desde 2025"
@@ -6029,6 +6235,14 @@
         "https://v2.portal.elsalto.gob.mx/main/download?id=63d2d4e84d9a3d740fab5ff5": [
           "solo-enlace",
           "es del ejercicio 2023; el banco guarda el texto desde 2025"
+        ],
+        "https://v2.portal.elsalto.gob.mx/main/download?id=63d2d5334d9a3d740fab5ffa": [
+          "solo-enlace",
+          "es del ejercicio 2019; el banco guarda el texto desde 2025"
+        ],
+        "https://v2.portal.elsalto.gob.mx/main/download?id=63d2d5364d9a3d740fab5ffb": [
+          "solo-enlace",
+          "es del ejercicio 2018; el banco guarda el texto desde 2025"
         ],
         "https://v2.portal.elsalto.gob.mx/main/download?id=63d2d53b4d9a3d740fab5ffc": [
           "solo-enlace",
@@ -6050,7 +6264,7 @@
         "web": "https://encarnacion.gob.mx/home/",
         "transparencia": "https://encarnacion.gob.mx/home/index.php/transparencia-2/",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 55,
         "estado": "leido"
       },
@@ -6299,10 +6513,9 @@
         "web": "http://etzatlan.gob.mx/",
         "transparencia": "http://etzatlan.gob.mx/transparencia/",
         "anterior": "",
-        "revisado": "2026-12-28",
-        "paginas": 0,
-        "estado": "sin-respuesta",
-        "detalle": "TimeoutError: timed out"
+        "revisado": "2026-12-30",
+        "paginas": 1,
+        "estado": "leido"
       },
       "normas": {
         "adquisiciones": {
@@ -6479,14 +6692,6 @@
           "anio": 2016,
           "url": "https://etzatlan.gob.mx/wp-content/uploads/2016/08/Reglamento-de-Cementerios.pdf"
         },
-        "plantilla": {
-          "estado": "solo-enlace",
-          "origen": "portal",
-          "anio": 2018,
-          "url": "https://etzatlan.gob.mx/wp-content/uploads/2019/02/presupuesto-de-egresesos-estimacion-de-ingresos-y-plantilla-de-personal-pensionados-2018.xlsx",
-          "titulo": "presupuesto de egresesos estimacion de ingresos y plantilla de personal pensionados 2018",
-          "motivo": "es del ejercicio 2018; el banco guarda el texto desde 2025"
-        },
         "presupuesto-egresos": {
           "estado": "texto",
           "source_id": "mun-etzatlan-presupuesto-egresos",
@@ -6535,10 +6740,9 @@
         "web": "https://www.ayuntamientogomezfarias.gob.mx/",
         "transparencia": "https://www.ayuntamientogomezfarias.gob.mx/#transparencia",
         "anterior": "",
-        "revisado": "2026-12-28",
-        "paginas": 0,
-        "estado": "sin-respuesta",
-        "detalle": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+        "revisado": "2026-12-30",
+        "paginas": 1,
+        "estado": "leido",
         "ficha": 44
       },
       "normas": {
@@ -6568,7 +6772,14 @@
           "source_id": "mun-gomez-farias-condiciones-trabajo",
           "origen": "ficha-estatal",
           "anio": null,
-          "url": "https://transparencia.info.jalisco.gob.mx/sites/default/files//Reglamento%20Condiciones%20Generales%20de%20trabajo_0.pdf"
+          "url": "https://transparencia.info.jalisco.gob.mx/sites/default/files//Reglamento%20Condiciones%20Generales%20de%20trabajo_0.pdf",
+          "otros": [
+            {
+              "titulo": "Condiciones Generales de Trabajo",
+              "url": "https://drive.google.com/file/d/13w0BSp84bIfmze6T7N2yvUrXP8INRObk/view",
+              "origen": "portal"
+            }
+          ]
         },
         "contraloria": {
           "estado": "texto",
@@ -6684,9 +6895,21 @@
           "descartado",
           "es el estado analitico del ejercicio, no el presupuesto aprobado"
         ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//PLANTILLA%20DE%20PERSONAL%202015-2018.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2015; el banco guarda el texto desde 2025"
+        ],
         "https://transparencia.info.jalisco.gob.mx/sites/default/files//PLANTILLA%20DEL%20PERSONAL%202021.pdf": [
           "solo-enlace",
           "es del ejercicio 2021; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//Plantilla%20Personal%202014_0.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2014; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//Plantilla%20Personal%202014_2.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2014; el banco guarda el texto desde 2025"
         ],
         "https://transparencia.info.jalisco.gob.mx/sites/default/files//Plantilla%20Personal%202015_0.pdf": [
           "solo-enlace",
@@ -6703,6 +6926,18 @@
         "https://transparencia.info.jalisco.gob.mx/sites/default/files//Presupuesto%202020_0.pdf": [
           "solo-enlace",
           "es del ejercicio 2020; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//Presupuesto%20de%20Egresos%20del%20Estado%202018%20Vol.%20I.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2018; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//Presupuesto%20de%20Egresos%20del%20Estado%202018%20Vol.%20II.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2018; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//Presupuesto%20de%20Egresos%20del%20Estado%202018%20Vol.%20III.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2018; el banco guarda el texto desde 2025"
         ],
         "https://transparencia.info.jalisco.gob.mx/sites/default/files//Presupuesto%20de%20Egresos%20del%20Estado%202018%20Vol.%20IV.pdf": [
           "solo-enlace",
@@ -6740,7 +6975,7 @@
         "web": "http://guachinango.gob.mx/",
         "transparencia": "http://guachinango.gob.mx/index.php/transparencia/",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 70,
         "incrustado": "https://transparencia.guachinango.gob.mx/articulo8/I/b-el-reglamento-interno.php",
         "estado": "sin-respuesta",
@@ -6755,8 +6990,8 @@
         "web": "https://guadalajara.gob.mx/",
         "transparencia": "https://transparencia.guadalajara.gob.mx/",
         "anterior": "",
-        "revisado": "2026-12-28",
-        "paginas": 19,
+        "revisado": "2026-12-30",
+        "paginas": 17,
         "estado": "leido"
       },
       "normas": {
@@ -6967,9 +7202,17 @@
         }
       },
       "descartados": {
+        "https://transparenciagdl.guadalajara.gob.mx/sites/default/files/GacetaTomoIVEjemplar17Julio29-2022.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2022; el banco guarda el texto desde 2025"
+        ],
         "https://transparenciagdl.guadalajara.gob.mx/sites/default/files/GacetaTomoVIEjemplar12Noviembre29-2022.pdf": [
           "solo-enlace",
           "es del ejercicio 2023; el banco guarda el texto desde 2025"
+        ],
+        "https://transparenciagdl.guadalajara.gob.mx/sites/default/files/GacetaTomoVIEjemplar18Diciembre15-2021.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2022; el banco guarda el texto desde 2025"
         ],
         "https://transparenciagdl.guadalajara.gob.mx/sites/default/files/GacetaTomoVIEjemplar18Secc1aDiciembre17-2024.pdf": [
           "solo-enlace",
@@ -6982,6 +7225,10 @@
         "https://transparenciagdl.guadalajara.gob.mx/sites/default/files/GacetaTomoVIEjemplar23Secc1aDiciembre19-2025.pdf": [
           "solo-enlace",
           "texto de 29 MB"
+        ],
+        "https://transparenciagdl.guadalajara.gob.mx/sites/default/files/PresupuestoDeEgresos2021.xlsx": [
+          "solo-enlace",
+          "es del ejercicio 2021; el banco guarda el texto desde 2025"
         ],
         "https://transparenciagdl.guadalajara.gob.mx/sites/default/files/PresupuestoEgresos2022.xlsx": [
           "solo-enlace",
@@ -6999,7 +7246,7 @@
         "web": "https://www.hostotipaquillojalisco.gob.mx/",
         "transparencia": "https://www.hostotipaquillojalisco.gob.mx/transparencia/",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 70,
         "estado": "leido"
       },
@@ -7054,7 +7301,7 @@
         "web": "https://www.huejucar.jalisco.gob.mx/",
         "transparencia": "",
         "anterior": "https://transparencia.info.jalisco.gob.mx/transparencia/municipio/46",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 1,
         "estado": "sin-respuesta",
         "detalle": "URLError: <urlopen error [Errno -2] Name or service not known>",
@@ -7167,6 +7414,10 @@
         }
       },
       "descartados": {
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//03%20PLANTILLA%20DEL%20PERSONAL%20%20MARZO%202021_0.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2021; el banco guarda el texto desde 2025"
+        ],
         "https://transparencia.info.jalisco.gob.mx/sites/default/files//04%20PLANTILLA%20DEL%20PERSONAL%20ABRIL%202021.pdf": [
           "solo-enlace",
           "es del ejercicio 2021; el banco guarda el texto desde 2025"
@@ -7186,6 +7437,10 @@
         "https://transparencia.info.jalisco.gob.mx/sites/default/files//2019%20PRESUPUESTO%20DE%20EGRESOS%20ESTADO.VOL1_.pdf": [
           "solo-enlace",
           "es del ejercicio 2019; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//A%C3%91O%202017%20PLANTILLA%20DEL%20PERSONAL%20DE%20CARACTER%20PERMANENTE.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2017; el banco guarda el texto desde 2025"
         ],
         "https://transparencia.info.jalisco.gob.mx/sites/default/files//A%C3%91O%202020%20PRESUPUESTO%20DE%20EGRESOS%20POR%20CLASIFICACI%C3%93N%20POR%20OBJETO%20DEL%20GASTO%20Y%20FUENTES%20DE%20FINANCIMENTO.pdf": [
           "solo-enlace",
@@ -7215,6 +7470,18 @@
           "solo-enlace",
           "es del ejercicio 2021; el banco guarda el texto desde 2025"
         ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//PRESUPUESTO%20DE%20EGRESOS%20ESTADO%20.2018.VOL4_.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2018; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//PRESUPUESTO%20DE%20EGRESOS%20ESTADO%20.2018.VOL6_.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2018; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//PRESUPUESTO%20DE%20EGRESOS%20ESTADO.2018.VOL2_.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2018; el banco guarda el texto desde 2025"
+        ],
         "https://transparencia.info.jalisco.gob.mx/sites/default/files//PRESUPUESTO%20DE%20EGRESOS%20ESTADO.2018.VOL3_.pdf": [
           "solo-enlace",
           "es del ejercicio 2018; el banco guarda el texto desde 2025"
@@ -7230,6 +7497,10 @@
         "https://transparencia.info.jalisco.gob.mx/sites/default/files//PRESUPUESTO%20DE%20EGRESOS%20ESTADO.2018.VOL_.7.pdf": [
           "solo-enlace",
           "es del ejercicio 2018; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//PRESUSPUESTO%20DE%20EGRESOS%20PLANTILLA%20DE%20CARACTER%20PERMANENTE%20A%C3%91O%202020_0.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2020; el banco guarda el texto desde 2025"
         ]
       }
     },
@@ -7239,7 +7510,7 @@
         "web": "http://huejuquillaelalto.com.mx/",
         "transparencia": "http://huejuquillaelalto.com.mx/tranparencia.html",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 1,
         "estado": "leido",
         "ficha": 350
@@ -7296,12 +7567,11 @@
           "motivo": "es del ejercicio 2024; el banco guarda el texto desde 2025"
         },
         "presupuesto-egresos": {
-          "estado": "solo-enlace",
+          "estado": "texto",
+          "source_id": "mun-huejuquilla-el-alto-presupuesto-egresos",
           "origen": "portal",
-          "anio": 2026,
-          "url": "https://app-sapumu.sfo2.digitaloceanspaces.com/huejuquilla/content/2026/06/1376/TJMqSraMMX.pdf",
-          "titulo": "Presupuesto de egresos 2026",
-          "motivo": "tabla escaneada: el OCR confunde los importes"
+          "anio": 2025,
+          "url": "https://app-sapumu.sfo2.digitaloceanspaces.com/huejuquilla/content/2025/02/1047/hYNqY6l6Aq.xlsx"
         },
         "vehiculos": {
           "estado": "texto",
@@ -7312,6 +7582,18 @@
         }
       },
       "descartados": {
+        "https://app-sapumu.sfo2.digitaloceanspaces.com/huejuquilla/content/2024/12/233/p1fTJaGEpt.xls": [
+          "solo-enlace",
+          "es del ejercicio 2024; el banco guarda el texto desde 2025"
+        ],
+        "https://app-sapumu.sfo2.digitaloceanspaces.com/huejuquilla/content/2024/12/234/OvsVnXPQmH.xls": [
+          "solo-enlace",
+          "es del ejercicio 2024; el banco guarda el texto desde 2025"
+        ],
+        "https://app-sapumu.sfo2.digitaloceanspaces.com/huejuquilla/content/2024/12/235/BBQww932Z9.xls": [
+          "solo-enlace",
+          "es del ejercicio 2024; el banco guarda el texto desde 2025"
+        ],
         "https://app-sapumu.sfo2.digitaloceanspaces.com/huejuquilla/content/2024/12/236/EmkUpbjV7l.xls": [
           "solo-enlace",
           "es del ejercicio 2024; el banco guarda el texto desde 2025"
@@ -7368,10 +7650,9 @@
         "web": "http://www.ixtlahuacandelosmembrillos.gob.mx/",
         "transparencia": "http://utei.imembrillos.gob.mx/index.html",
         "anterior": "",
-        "revisado": "2026-12-28",
-        "paginas": 0,
-        "estado": "sin-respuesta",
-        "detalle": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+        "revisado": "2026-12-30",
+        "paginas": 29,
+        "estado": "leido"
       },
       "normas": {
         "aseo": {
@@ -7508,6 +7789,14 @@
           "solo-enlace",
           "tabla escaneada: el OCR confunde los importes"
         ],
+        "https://utei.imembrillos.gob.mx/documentos/articulo_8/FRACCION V/INCISO C/p_egresos/Presupuesto de Egresos Clasificacion Admtva 2016 general.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2016; el banco guarda el texto desde 2025"
+        ],
+        "https://utei.imembrillos.gob.mx/documentos/articulo_8/FRACCION V/INCISO C/p_egresos/Presupuesto de Egresos Clasificacion Admtva 2017 general.xlsx": [
+          "solo-enlace",
+          "es del ejercicio 2017; el banco guarda el texto desde 2025"
+        ],
         "https://utei.imembrillos.gob.mx/documentos/articulo_8/FRACCION VI/INCISO L/2021_2024/GACETAS_2021_2024/TOMO 01.pdf": [
           "solo-enlace",
           "es una reforma, no el texto completo de la norma"
@@ -7524,7 +7813,7 @@
         "web": "http://www.ixtlahuacandelrio.gob.mx/",
         "transparencia": "http://www.ixtlahuacandelrio.gob.mx/?q=transparencia_articulos",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 0,
         "estado": "sin-respuesta",
         "detalle": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
@@ -7652,7 +7941,7 @@
         "web": "http://www.jalostotitlan.gob.mx/hoy/",
         "transparencia": "http://www.jalostotitlan.gob.mx/hoy/index.php/transparencia",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 70,
         "estado": "leido"
       },
@@ -7996,7 +8285,7 @@
         "web": "http://portal.jamayjalisco.gob.mx/",
         "transparencia": "http://transparencia.jamayjalisco.gob.mx/index-transparencia.php",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 37,
         "incrustado": "https://www.jamay.gob.mx/transparencia/art%C3%ADculo-8/los-reglamentos-federales-estatales-y-municipales",
         "estado": "leido"
@@ -8070,6 +8359,10 @@
           "solo-enlace",
           "alojado en Google Drive, que no permite la descarga automatica"
         ],
+        "https://docs.google.com/spreadsheets/d/19XLKMatc-IJgBRU4osy_KOBgHm_IMoCT/edit?usp=share_link&ouid=108642407973224717584&rtpof=true&sd=true": [
+          "solo-enlace",
+          "es del ejercicio 2023; el banco guarda el texto desde 2025"
+        ],
         "https://drive.google.com/drive/folders/1lVevQv61duVfWOnPS3yoaE4u5oC_-8Tv?usp=drive_link": [
           "solo-enlace",
           "alojado en Google Drive, que no permite la descarga automatica"
@@ -8093,6 +8386,14 @@
         "https://drive.google.com/file/d/1rIeOWWdhHmo5SGfKSHN5lpu1rZGpwdUJ/view": [
           "solo-enlace",
           "alojado en Google Drive, que no permite la descarga automatica"
+        ],
+        "https://periodicooficial.jalisco.gob.mx/sites/periodicooficial.jalisco.gob.mx/files/12-01-22-iii-vol._i_0.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2023; el banco guarda el texto desde 2025"
+        ],
+        "https://periodicooficial.jalisco.gob.mx/sites/periodicooficial.jalisco.gob.mx/files/12-13-22-iii-_vol_vii_0.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2023; el banco guarda el texto desde 2025"
         ],
         "https://periodicooficial.jalisco.gob.mx/sites/periodicooficial.jalisco.gob.mx/files/12-13-22-iii-vol_vi_0.pdf": [
           "solo-enlace",
@@ -8122,7 +8423,7 @@
         "web": "https://jesusmariajalisco.gob.mx/",
         "transparencia": "https://jesusmariajalisco.gob.mx/transparencia.html",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 70,
         "estado": "leido"
       },
@@ -8314,7 +8615,19 @@
           "solo-enlace",
           "alojado en Google Drive, que no permite la descarga automatica"
         ],
+        "https://drive.google.com/file/d/1BJR84HCiSIH3Vx4guFcRT4KPtJCO3f9X/view?usp=drive_link": [
+          "solo-enlace",
+          "es del ejercicio 2024; el banco guarda el texto desde 2025"
+        ],
         "https://drive.google.com/file/d/1Ba-CryHuHkM2s4W3XMCKPdIc_CYPLvMK/view?usp=drive_link": [
+          "solo-enlace",
+          "es del ejercicio 2024; el banco guarda el texto desde 2025"
+        ],
+        "https://drive.google.com/file/d/1D-IM3eGKfmDhSo6HtzI0MrQBJcKgMpE9/view?usp=drive_link": [
+          "solo-enlace",
+          "es del ejercicio 2024; el banco guarda el texto desde 2025"
+        ],
+        "https://drive.google.com/file/d/1G8iX_ukdDd7ffXSYT_v7gnd-m9DE3vYv/view?usp=drive_link": [
           "solo-enlace",
           "es del ejercicio 2024; el banco guarda el texto desde 2025"
         ],
@@ -8342,9 +8655,17 @@
           "solo-enlace",
           "es del ejercicio 2024; el banco guarda el texto desde 2025"
         ],
+        "https://drive.google.com/file/d/1Y91qg6Fo8d_xPjnebu0Wf1ZtPuF51Ju9/view?usp=drive_link": [
+          "solo-enlace",
+          "es del ejercicio 2023; el banco guarda el texto desde 2025"
+        ],
         "https://drive.google.com/file/d/1j2MAVj93SoIHfAfAqwo9-sAJNuTkS2a9/view?usp=drive_link": [
           "solo-enlace",
           "alojado en Google Drive, que no permite la descarga automatica"
+        ],
+        "https://drive.google.com/file/d/1j3PFFQq00mHsmBifd-985nDoBy2He3gt/view?usp=share_link": [
+          "solo-enlace",
+          "es del ejercicio 2023; el banco guarda el texto desde 2025"
         ],
         "https://drive.google.com/file/d/1mR0ZG3wTpBF-kLzqOacaARrCLa2-Ygcg/view?usp=sharing": [
           "solo-enlace",
@@ -8365,6 +8686,10 @@
         "https://drive.google.com/file/d/1qLgOvcSNL9zh5JyXS8CWRQtql23zW5FG/view?usp=drive_link": [
           "solo-enlace",
           "es del ejercicio 2024; el banco guarda el texto desde 2025"
+        ],
+        "https://drive.google.com/file/d/1sNodIeNgeIoLTaEPSohCtH4WAZuHu8CF/view?usp=sharing": [
+          "solo-enlace",
+          "es del ejercicio 2022; el banco guarda el texto desde 2025"
         ],
         "https://drive.google.com/file/d/1yckK2s93836PfrfTCI7KQulNtGOvVZGl/view?usp=drive_link": [
           "solo-enlace",
@@ -8422,7 +8747,7 @@
         "web": "https://jilotlan.gob.mx/",
         "transparencia": "https://jilotlan.gob.mx/transparencia.html",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 0,
         "estado": "sin-respuesta",
         "detalle": "URLError: <urlopen error timed out>"
@@ -8436,7 +8761,7 @@
         "web": "http://jocotepec.gob.mx/",
         "transparencia": "http://www.jocotepec.gob.mx/transparencia/index.php/ayuntamiento/",
         "anterior": "https://portaltransparencia.jocotepec.gob.mx/",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 12,
         "incrustado": "https://jocotepec.gob.mx/la-ley-general-ley-de-transparencia-y-reglamento/",
         "estado": "leido",
@@ -8550,6 +8875,18 @@
           "solo-enlace",
           "es del ejercicio 2017; el banco guarda el texto desde 2025"
         ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//PRESUPUESTO%20DE%20EGRESOS%20ESTADO%20JALISCO%202014%20VOL%20IV.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2014; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//PRESUPUESTO%20DE%20EGRESOS%20ESTADO%20JALISCO%202014%20VOL%20I_0.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2014; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//PRESUPUESTO%20DE%20EGRESOS%20ESTADO%20JALISCO%202014%20VOL%20V.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2014; el banco guarda el texto desde 2025"
+        ],
         "https://transparencia.info.jalisco.gob.mx/sites/default/files//PRESUPUESTO%20DE%20EGRESOS%20ESTADO%20JALISCO%202015%20VOL%20I.pdf": [
           "solo-enlace",
           "es del ejercicio 2015; el banco guarda el texto desde 2025"
@@ -8590,10 +8927,9 @@
         "web": "https://juanacatlan.gob.mx/",
         "transparencia": "https://juanacatlan.gob.mx/transparencia.html",
         "anterior": "",
-        "revisado": "2026-12-28",
-        "paginas": 2,
-        "estado": "sin-respuesta",
-        "detalle": "sin documentos legibles: el portal arma su contenido con JavaScript o no lo publica",
+        "revisado": "2026-12-30",
+        "paginas": 21,
+        "estado": "leido",
         "ficha": 273
       },
       "normas": {
@@ -8638,29 +8974,34 @@
         "archivo": {
           "estado": "texto",
           "source_id": "mun-juanacatlan-archivo",
-          "origen": "ficha-estatal",
-          "anio": null,
-          "url": "https://transparencia.info.jalisco.gob.mx/sites/default/files//REGLAMENTO%20DEL%20ARCHIVO%20MUNICIPAL%20DE%20JUANACATL%C3%81N.doc",
+          "origen": "portal",
+          "anio": 2019,
+          "url": "https://juanacatlan.gob.mx/transparencia_docs/articulo_8/1/G/RESOLUCIONES 2018-2019/2019/abril/acta de sesion ord num 3 comirte de transparencia.pdf",
           "otros": [
             {
-              "titulo": "Manual Operativo CATASTRO (archivo abierto)",
-              "url": "https://transparencia.info.jalisco.gob.mx/sites/default/files//MO-CATAST-2017.docx%20%20MANUAL%20CATASTRO.docx",
-              "origen": "ficha-estatal"
+              "titulo": "Reglamento Atención Personas Discapacidad - archivo/.pdf (412 KB)",
+              "url": "https://juanacatlan.gob.mx/transparencia_docs/articulo_15/VI/adm-2021-2024/Reglamento Atención Personas Discapacidad.pdf",
+              "origen": "portal"
             },
             {
-              "titulo": "Manual Operativo Comunicación Social (archivo abierto)",
-              "url": "https://transparencia.info.jalisco.gob.mx/sites/default/files//MO-COMUNICACI%C3%93N%20SOCIAL.docx",
-              "origen": "ficha-estatal"
+              "titulo": "Reglamento de cultura del municipio de Juanacatlán 2018-2021 archivo/.docx (28 KB)",
+              "url": "https://juanacatlan.gob.mx/transparencia_docs/articulo_15/VI/REGLAMENTO DE CULTURA DEL MUNICIPIO.docx",
+              "origen": "portal"
             },
             {
-              "titulo": "Manual Operativo de Contraloría (archivo abierto)",
-              "url": "https://transparencia.info.jalisco.gob.mx/sites/default/files//MO-%20CONTRALOR%C3%8DA.docx",
-              "origen": "ficha-estatal"
+              "titulo": "Reglamento COMUDE 2012 - 2015 archivo/pdf (1.49 MB)",
+              "url": "https://juanacatlan.gob.mx/transparencia_docs/articulo_15/VI/Reglamento de COMUDE Juanacatlán.pdf",
+              "origen": "portal"
             },
             {
-              "titulo": "Manual Operativo Agua Potable y Alcantarillado (Archivo abierto)",
-              "url": "https://transparencia.info.jalisco.gob.mx/sites/default/files//MO-%20AGUA%20POTABLE%20Y%20ALCANTARILLADO.docx",
-              "origen": "ficha-estatal"
+              "titulo": "requisitos y reglamentos Instituto de la mujer archivo/pdf (438.06 KB)",
+              "url": "https://juanacatlan.gob.mx/transparencia_docs/articulo_8/2/D/requisitos y reglamentos Instituto de la mujer.pdf",
+              "origen": "portal"
+            },
+            {
+              "titulo": "Reglamento municipal para la igualdad de Mujeres y Hombres archivo/pdf (177.29 KB)",
+              "url": "https://juanacatlan.gob.mx/transparencia_docs/articulo_8/2/D/Reglamento municipal para la igualdad de Mujeres y Hombres.pdf",
+              "origen": "portal"
             }
           ]
         },
@@ -8865,11 +9206,11 @@
         },
         "plantilla": {
           "estado": "solo-enlace",
-          "origen": "ficha-estatal",
-          "anio": 2019,
-          "url": "https://transparencia.info.jalisco.gob.mx/sites/default/files//Plantilla%20de%20personal%202017_0.xls",
-          "titulo": "plantilla personal 2019 el año 2017",
-          "motivo": "es del ejercicio 2019; el banco guarda el texto desde 2025"
+          "origen": "portal",
+          "anio": 2023,
+          "url": "https://juanacatlan.gob.mx/transparencia_docs/articulo_8/5/E/PLANTILLA 2023.pdf",
+          "titulo": "PLANTILLA 2023 - archivo/pdf (820 KB)",
+          "motivo": "es del ejercicio 2023; el banco guarda el texto desde 2025"
         },
         "presupuesto-egresos": {
           "estado": "texto",
@@ -8925,6 +9266,18 @@
           "solo-enlace",
           "es del ejercicio 2023; el banco guarda el texto desde 2025"
         ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//PLANTILLA%202014_11.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2014; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//PLANTILLA%202014_12.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2014; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//PLANTILLA%202015%20FEBRERO.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2015; el banco guarda el texto desde 2025"
+        ],
         "https://transparencia.info.jalisco.gob.mx/sites/default/files//PLANTILLA%202015_1.pdf": [
           "solo-enlace",
           "es del ejercicio 2015; el banco guarda el texto desde 2025"
@@ -8944,6 +9297,21 @@
         "https://transparencia.info.jalisco.gob.mx/sites/default/files//Plantilla%20de%20personal%202017_0.xls": [
           "solo-enlace",
           "es del ejercicio 2019; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//contrato%20154.pdf": [
+          "descartado",
+          "el texto no trata la materia del titulo",
+          "condiciones-trabajo"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//contrato%20155.pdf": [
+          "descartado",
+          "el texto no trata la materia del titulo",
+          "condiciones-trabajo"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//contrato%20156.pdf": [
+          "descartado",
+          "el texto no trata la materia del titulo",
+          "condiciones-trabajo"
         ],
         "https://transparencia.info.jalisco.gob.mx/sites/default/files//contrato%20157.pdf": [
           "descartado",
@@ -8987,10 +9355,9 @@
         "web": "http://www.juchitlan.gob.mx/",
         "transparencia": "http://www.juchitlan.gob.mx/transparencia/",
         "anterior": "",
-        "revisado": "2026-12-28",
-        "paginas": 2,
-        "estado": "sin-respuesta",
-        "detalle": "sin documentos legibles: el portal arma su contenido con JavaScript o no lo publica"
+        "revisado": "2026-12-30",
+        "paginas": 19,
+        "estado": "leido"
       },
       "normas": {
         "plantilla": {
@@ -9015,7 +9382,7 @@
         "web": "http://www.labarca.gob.mx/",
         "transparencia": "http://www.labarca.gob.mx/informacion-fundamental/",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 70,
         "incrustado": "https://www.labarca.gob.mx/archivo-transparencia/art-15/iii-los-bandos-de-polic%C3%ADa-y-gobierno-reglamentos-decretos-acuerdos-cir",
         "estado": "leido"
@@ -9055,10 +9422,10 @@
         "web": "https://lahuerta.gob.mx/",
         "transparencia": "https://lahuerta.gob.mx/municipio/transparencias/#articulos",
         "anterior": "",
-        "revisado": "2026-12-28",
-        "paginas": 0,
-        "estado": "sin-respuesta",
-        "detalle": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+        "revisado": "2026-12-30",
+        "paginas": 70,
+        "incrustado": "https://transparencia.lahuerta.gob.mx/articulo8.php?section=art8-ii-d",
+        "estado": "leido"
       },
       "normas": {},
       "descartados": {}
@@ -9069,7 +9436,7 @@
         "web": "http://www.lamanzanilladelapaz.jalisco.gob.mx/",
         "transparencia": "",
         "anterior": "http://transparencia.info.jalisco.gob.mx/transparencia/municipio/51",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 0,
         "estado": "sin-respuesta",
         "detalle": "URLError: <urlopen error [Errno -2] Name or service not known>",
@@ -9203,13 +9570,37 @@
           "solo-enlace",
           "es del ejercicio 2020; el banco guarda el texto desde 2025"
         ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//PLANTILLA%20PERSONAL%20BASE%20MENSUAL%202018.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2018; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//PLANTILLA%20PERSONAL%20BASE%20MENSUAL%202018_0.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2018; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//PLANTILLA%20PERSONAL%20BASE%20MENSUAL%202019.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2019; el banco guarda el texto desde 2025"
+        ],
         "https://transparencia.info.jalisco.gob.mx/sites/default/files//PRESUPUESTO%202019%20EGRESOS.pdf": [
           "solo-enlace",
           "es del ejercicio 2019; el banco guarda el texto desde 2025"
         ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//PRESUPUESTO%20DE%20EGRESOS%202016_7.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2016; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//PRESUPUESTO%20DE%20EGRESOS%202016_8.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2016; el banco guarda el texto desde 2025"
+        ],
         "https://transparencia.info.jalisco.gob.mx/sites/default/files//PRESUPUESTO%20DE%20EGRESOS%202020_4.pdf": [
           "solo-enlace",
           "es del ejercicio 2020; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//PRESUPUESTO%20DE%20EGRESOS%20CLASIFICACION%20ADMINISTRATIVA%20ENERO%20A%20DICIEMBRE%202017.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2017; el banco guarda el texto desde 2025"
         ],
         "https://transparencia.info.jalisco.gob.mx/sites/default/files//PRESUPUESTO%20DE%20EGRESOS%20CLASIFICACION%20FUNCIONAL%20ENERO%20A%20DICIEMBRE%202017.pdf": [
           "solo-enlace",
@@ -9239,7 +9630,7 @@
         "web": "https://www.ldm.gob.mx/",
         "transparencia": "https://www.ldm.gob.mx/transparencia/",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 70,
         "estado": "leido"
       },
@@ -9392,11 +9783,6 @@
               "origen": "portal"
             },
             {
-              "titulo": "REGLAMENTO de Vacaciones y Licencias para el Personal de la Armada de México. Reformas DOF 25/08/2014",
-              "url": "https://www.diputados.gob.mx/LeyesBiblio/regla/n401_25ago14.doc",
-              "origen": "portal"
-            },
-            {
               "titulo": "REGLAMENTO del Registro Publico de Comercio. Reforma s 30/12/2014",
               "url": "https://www.diputados.gob.mx/LeyesBiblio/regla/n268_30dic14.doc",
               "origen": "portal"
@@ -9404,6 +9790,11 @@
             {
               "titulo": "REGLAMENTO del Registro Publico de Comercio. Reforma s 16/11/2012",
               "url": "https://www.diputados.gob.mx/LeyesBiblio/regla/n268_16nov12.doc",
+              "origen": "portal"
+            },
+            {
+              "titulo": "REGLAMENTO del Registro Publico de Comercio. Reforma s DOF 23/09/2010",
+              "url": "https://www.diputados.gob.mx/LeyesBiblio/regla/n268_23sep10.doc",
               "origen": "portal"
             }
           ]
@@ -9516,7 +9907,15 @@
           "descartado",
           "el texto no nombra al municipio"
         ],
+        "https://www.diputados.gob.mx/LeyesBiblio/regla/n268_16nov12.doc": [
+          "solo-enlace",
+          "es una reforma, no el texto completo de la norma"
+        ],
         "https://www.diputados.gob.mx/LeyesBiblio/regla/n268_20dic16.doc": [
+          "solo-enlace",
+          "es una reforma, no el texto completo de la norma"
+        ],
+        "https://www.diputados.gob.mx/LeyesBiblio/regla/n268_30dic14.doc": [
           "solo-enlace",
           "es una reforma, no el texto completo de la norma"
         ],
@@ -9527,6 +9926,10 @@
         "https://www.diputados.gob.mx/LeyesBiblio/regla/n401_17jul18.doc": [
           "solo-enlace",
           "es una reforma, no el texto completo de la norma"
+        ],
+        "https://www.diputados.gob.mx/LeyesBiblio/regla/n401_25ago14.doc": [
+          "descartado",
+          "el texto no nombra al municipio"
         ],
         "https://www.diputados.gob.mx/LeyesBiblio/regla/n420.doc": [
           "descartado",
@@ -9564,7 +9967,7 @@
         "web": "https://magdalenajalisco.gob.mx/",
         "transparencia": "https://magdalenajalisco.gob.mx/municipio/transparencias/#articulos",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 3,
         "estado": "leido"
       },
@@ -9746,11 +10149,11 @@
         "web": "http://www.mascota.gob.mx/",
         "transparencia": "https://transparencia.mascota.gob.mx/#gsc.tab=0",
         "anterior": "",
-        "revisado": "2026-12-28",
-        "paginas": 0,
-        "estado": "sin-respuesta",
-        "detalle": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
-        "ficha": 52
+        "revisado": "2026-12-30",
+        "paginas": 70,
+        "ficha": 52,
+        "incrustado": "https://transparencia.mascota.gob.mx/articulo8/I/b-el-reglamento-interno.php",
+        "estado": "leido"
       },
       "normas": {
         "adquisiciones": {
@@ -9942,16 +10345,6 @@
               "titulo": "manual de la organizacion reglamentos y licencias",
               "url": "https://transparencia.mascota.gob.mx/articulo 8/fraccion  iv/c)/2020/4/unidad de transparencia/manual de la organizacion reglamentos y licencias.pdf",
               "origen": "portal"
-            },
-            {
-              "titulo": "PERMISOS OTORGADOS OCT_DIC 2018 REGLAMENTOS, PADRÓN Y LICENCIAS",
-              "url": "https://transparencia.info.jalisco.gob.mx/sites/default/files//PERMISOS%20AUTORIZADOS%202018.docx",
-              "origen": "ficha-estatal"
-            },
-            {
-              "titulo": "AGENDA DE ACTIVIDADES DIARIAS REGLAMENTOS, PADRÓN Y LICENCIAS",
-              "url": "https://transparencia.info.jalisco.gob.mx/sites/default/files//AGENDA%20DIARIA%20PADRON%20Y%20LICENCIAS%20OCTUBRE%202018.docx",
-              "origen": "ficha-estatal"
             }
           ]
         },
@@ -9971,11 +10364,11 @@
         },
         "plantilla": {
           "estado": "solo-enlace",
-          "origen": "ficha-estatal",
-          "anio": 2016,
-          "url": "https://transparencia.info.jalisco.gob.mx/sites/default/files//PLANTILLA%20PERSONAL%20ACTUALIZADA_1.xlsx",
-          "titulo": "Plantilla de Personal Enero- Septiembre 2016",
-          "motivo": "es del ejercicio 2016; el banco guarda el texto desde 2025"
+          "origen": "portal",
+          "anio": 2021,
+          "url": "https://transparencia.mascota.gob.mx/articulo 8/fraccion v/e)/2021/4/unidad de transparencia/plantilla personal.pdf",
+          "titulo": "plantilla personal",
+          "motivo": "contiene datos personales"
         },
         "presupuesto-egresos": {
           "estado": "texto",
@@ -10012,6 +10405,18 @@
         "https://transparencia.info.jalisco.gob.mx/sites/default/files//PERMISOS%20AUTORIZADOS%202018.docx": [
           "solo-enlace",
           "contiene datos personales"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//PLANTILLA%20DE%20PERSONAL%202015_11.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2015; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//PLANTILLA%20PERSONAL%202016.xlsx": [
+          "solo-enlace",
+          "es del ejercicio 2016; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//PLANTILLA%20PERSONAL%202016_1.xlsx": [
+          "solo-enlace",
+          "es del ejercicio 2016; el banco guarda el texto desde 2025"
         ],
         "https://transparencia.info.jalisco.gob.mx/sites/default/files//PLANTILLA%20PERSONAL%202016_2.xlsx": [
           "solo-enlace",
@@ -10090,11 +10495,10 @@
         "web": "https://www.mazamitla.gob.mx/",
         "transparencia": "",
         "anterior": "https://transparencia.info.jalisco.gob.mx/transparencia/municipio/272",
-        "revisado": "2026-12-28",
-        "paginas": 0,
-        "estado": "sin-respuesta",
-        "detalle": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
-        "ficha": 272
+        "revisado": "2026-12-30",
+        "paginas": 16,
+        "ficha": 272,
+        "estado": "leido"
       },
       "normas": {
         "archivo": {
@@ -10129,11 +10533,6 @@
             {
               "titulo": "X. Las condiciones generales de trabajo, contratos o convenios que regulen las relaciones laborales del personal de base o ... archivo/pdf (3.68 MB) NOMBRAMIENTOS 2016",
               "url": "https://transparencia.info.jalisco.gob.mx/sites/default/files//NOMBRAMIENTOS%202016.pdf",
-              "origen": "portal"
-            },
-            {
-              "titulo": "X. Las condiciones generales de trabajo, contratos o convenios que regulen las relaciones laborales del personal de base o ... archivo/vnd.openxmlformats-officedocument.wordprocessingml.document (61.09 KB) Nombramientos ",
-              "url": "https://transparencia.info.jalisco.gob.mx/sites/default/files//Nombramientos%202015.pdf",
               "origen": "portal"
             }
           ]
@@ -10247,15 +10646,15 @@
         },
         "plantilla": {
           "estado": "solo-enlace",
-          "origen": "ficha-estatal",
+          "origen": "portal",
           "anio": 2021,
-          "url": "https://transparencia.info.jalisco.gob.mx/sites/default/files//PLANTILLA%202021_3.pdf",
-          "titulo": "V. La información financiera, patrimonial y administrativa. archivo/pdf (4.04 MB) PLANTILLA 2021",
+          "url": "https://transparencia.info.jalisco.gob.mx/sites/default/files//PLANTILLA%20PERSONAL%20%202019-2021.xlsx",
+          "titulo": "PLANTILLA PERSONAL 2019-2021",
           "motivo": "es del ejercicio 2021; el banco guarda el texto desde 2025"
         },
         "presupuesto-egresos": {
           "estado": "solo-enlace",
-          "origen": "ficha-estatal",
+          "origen": "portal",
           "anio": 2021,
           "url": "https://transparencia.info.jalisco.gob.mx/sites/default/files//PRESUPUESTO%20DE%20EGRESOS%20ANUAL%202021_0.pdf",
           "titulo": "PRESUPUESTO DE EGRESOS ANUAL 2021",
@@ -10287,6 +10686,10 @@
         }
       },
       "descartados": {
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//ACTA%205.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2017; el banco guarda el texto desde 2025"
+        ],
         "https://transparencia.info.jalisco.gob.mx/sites/default/files//NOMBRAMIENTOS%202016.pdf": [
           "solo-enlace",
           "contiene datos personales"
@@ -10299,6 +10702,23 @@
           "descartado",
           "el texto no trata la materia del titulo",
           "condiciones-trabajo"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//Nombramientos%202015.pdf": [
+          "descartado",
+          "el texto no trata la materia del titulo",
+          "condiciones-trabajo"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//PLANTILLA%202017%20.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2017; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//PLANTILLA%202018_6.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2018; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//PLANTILLA%202018_7.xlsx": [
+          "solo-enlace",
+          "es del ejercicio 2018; el banco guarda el texto desde 2025"
         ],
         "https://transparencia.info.jalisco.gob.mx/sites/default/files//PLANTILLA%202020_1.pdf": [
           "solo-enlace",
@@ -10320,6 +10740,18 @@
           "solo-enlace",
           "es del ejercicio 2021; el banco guarda el texto desde 2025"
         ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//PLANTILLA%20PERSONAL%202015-2018_0.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2015; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//PLANTILLA%20PERSONAL%202015-2018_2.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2015; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//PLANTILLA%20PERSONAL%202015-2018_3.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2015; el banco guarda el texto desde 2025"
+        ],
         "https://transparencia.info.jalisco.gob.mx/sites/default/files//PLANTILLA%20PERSONAL%202018-2021.pdf": [
           "solo-enlace",
           "es del ejercicio 2018; el banco guarda el texto desde 2025"
@@ -10327,6 +10759,14 @@
         "https://transparencia.info.jalisco.gob.mx/sites/default/files//PLANTILLA%20PERSONAL%202018-2021_0.pdf": [
           "solo-enlace",
           "es del ejercicio 2018; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//PRESUPUESTO%20%202016.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2016; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//PRESUPUESTO%202019.xlsx": [
+          "solo-enlace",
+          "es del ejercicio 2019; el banco guarda el texto desde 2025"
         ],
         "https://transparencia.info.jalisco.gob.mx/sites/default/files//PRESUPUESTO%202020%20MAZAMITLA.xlsx": [
           "solo-enlace",
@@ -10364,6 +10804,10 @@
           "solo-enlace",
           "es del ejercicio 2020; el banco guarda el texto desde 2025"
         ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files/7.-%20PRESUPUESTO%20DE%20EGRESOS%20APROBADO%20%202019-convertido.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2019; el banco guarda el texto desde 2025"
+        ],
         "https://transparencia.info.jalisco.gob.mx/sites/default/files/PLANILLA%202019%20.pdf": [
           "solo-enlace",
           "es del ejercicio 2019; el banco guarda el texto desde 2025"
@@ -10380,7 +10824,7 @@
         "web": "https://mexticacan.jalisco.gob.mx/",
         "transparencia": "",
         "anterior": "https://transparencia.info.jalisco.gob.mx/transparencia/municipio/53",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 1,
         "estado": "sin-respuesta",
         "detalle": "sin documentos legibles: el portal arma su contenido con JavaScript o no lo publica",
@@ -10493,6 +10937,10 @@
           "solo-enlace",
           "es del ejercicio 2015; el banco guarda el texto desde 2025"
         ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//Art%208%20Fracc%20V%20Inciso%20e%29Plantilla%20de%20personal.pdf": [
+          "solo-enlace",
+          "contiene datos personales"
+        ],
         "https://transparencia.info.jalisco.gob.mx/sites/default/files//Mexticac%C3%A1n%20plantilla%20del%20personal%202013.xls": [
           "solo-enlace",
           "es del ejercicio 2013; el banco guarda el texto desde 2025"
@@ -10545,7 +10993,7 @@
         "web": "http://www.mezquitic.gob.mx/website/index.php",
         "transparencia": "http://www.mezquitic.gob.mx/website/index.php/transparencia",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 0,
         "estado": "sin-respuesta",
         "detalle": "HTTPError: HTTP Error 500: Internal Server Error"
@@ -10559,7 +11007,7 @@
         "web": "https://mixtlan.gob.mx/",
         "transparencia": "https://mixtlan.gob.mx/municipio/transparencias/#articulos",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 3,
         "estado": "leido"
       },
@@ -10653,7 +11101,7 @@
         "web": "http://web.ocotlan.gob.mx/",
         "transparencia": "http://transparencia.ocotlan.gob.mx/",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 47,
         "estado": "leido"
       },
@@ -10920,6 +11368,18 @@
           "solo-enlace",
           "es del ejercicio 2018; el banco guarda el texto desde 2025"
         ],
+        "https://portal.ocotlan.gob.mx/downloads/transparencia/art8/fv/e/2025/Plantilla_sep25.xlsx": [
+          "solo-enlace",
+          "contiene datos personales"
+        ],
+        "https://portal.ocotlan.gob.mx/downloads/transparencia/art8/fv/e/2026/Plantilla_abr26.xlsx": [
+          "solo-enlace",
+          "contiene datos personales"
+        ],
+        "https://portal.ocotlan.gob.mx/downloads/transparencia/art8/fv/e/2026/Plantilla_ago26.xlsx": [
+          "solo-enlace",
+          "contiene datos personales"
+        ],
         "https://portal.ocotlan.gob.mx/downloads/transparencia/art8/fv/e/2026/Plantilla_ene26.xlsx": [
           "solo-enlace",
           "contiene datos personales"
@@ -10952,7 +11412,7 @@
         "web": "https://ojuelosdejalisco.gob.mx/GOBIERNOCIUDADANO_XP/",
         "transparencia": "https://ojuelosdejalisco.gob.mx/GOBIERNOCIUDADANO_XP/?page_id=2",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 26,
         "estado": "leido"
       },
@@ -11021,10 +11481,9 @@
         "web": "http://pihuamo.jalisco.gob.mx/",
         "transparencia": "",
         "anterior": "https://transparencia.info.jalisco.gob.mx/transparencia/municipio/54",
-        "revisado": "2026-12-28",
-        "paginas": 0,
-        "estado": "sin-respuesta",
-        "detalle": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
+        "revisado": "2026-12-30",
+        "paginas": 2,
+        "estado": "leido",
         "ficha": 54
       },
       "normas": {
@@ -11076,11 +11535,6 @@
           "url": "https://www.pihuamo.gob.mx/wp-content/uploads/2024/07/REGLAMENTO-DE-LA-POLICIA-PREVENTIVA-Y-VIAL-DEL-MUNICIPIO-DE-PIHUAMO-JALISCO.pdf",
           "otros": [
             {
-              "titulo": "REGLAMENTO INTERNO DE SEGURIDAD PUBLICA",
-              "url": "https://transparencia.info.jalisco.gob.mx/sites/default/files//Reglamento%20Interno%20de%20Seguridad%20P%C3%BAblica-Agosto%2006_0.pdf",
-              "origen": "portal"
-            },
-            {
               "titulo": "REGLAMENTO DE LA POLICÍA PREVENTIVA Y VIAL DEL MUNICIPIO DE PIHUAMO JALISCO Municipal",
               "url": "https://drive.google.com/file/d/1xQTsMkRrpef3fjJf7UiGX_VpbEMr4e_c/view?usp=sharing",
               "origen": "portal"
@@ -11095,18 +11549,8 @@
           "url": "https://transparencia.info.jalisco.gob.mx/sites/default/files//Rtrabajo.pdf",
           "otros": [
             {
-              "titulo": "X. Las condiciones generales de trabajo, contratos o convenios que regulen las relaciones laborales del personal de base o ... archivo/msword (5.10 MB)",
-              "url": "https://transparencia.info.jalisco.gob.mx/sites/default/files//GACETA%209_1.pdf",
-              "origen": "portal"
-            },
-            {
               "titulo": "REGLAMENTO DE LAS CONDICIONES GENERALES DE TRABAJO Municipal",
               "url": "https://drive.google.com/file/d/1hsnpIE_UbGPWjmMgFilv_J880al3Sepr/view?usp=sharing",
-              "origen": "portal"
-            },
-            {
-              "titulo": "X. Las condiciones generales de trabajo, contratos o convenios que regulen las relaciones laborales del personal de base o ... archivo/pdf (1.20 MB)",
-              "url": "https://transparencia.info.jalisco.gob.mx/sites/default/files//GACETA%208_0.doc",
               "origen": "portal"
             }
           ]
@@ -11127,11 +11571,6 @@
           "url": "https://transparencia.info.jalisco.gob.mx/sites/default/files/Reglamento%20Hacienda%20P%C3%BAblica%20Pihuamo.pdf",
           "otros": [
             {
-              "titulo": "Reglamento Hacienda Pública Pihuamo",
-              "url": "https://transparencia.info.jalisco.gob.mx/sites/default/files//Reglamento%20Hacienda%20P%C3%BAblica%20Pihuamo.pdf",
-              "origen": "portal"
-            },
-            {
               "titulo": "REGLAMENTO DE LA HACIENDA PÚBLICA MUNICIPAL DE PIHUAMO JALISCO Municipal",
               "url": "https://drive.google.com/file/d/1Nv9ZuQdirqsugBBtKsgr2qPnU8Nn4hrO/view?usp=sharing",
               "origen": "portal"
@@ -11145,11 +11584,6 @@
           "anio": null,
           "url": "https://transparencia.info.jalisco.gob.mx/sites/default/files//REGLAMENTO%20INTERNO%20DEL%20MUNICIPIO%20DE%20PIHUAMO.docx",
           "otros": [
-            {
-              "titulo": "REGLAMENTO INTERNO DEL MUNICIPIO DE PIHUAMO, JALISCO.",
-              "url": "https://transparencia.info.jalisco.gob.mx/sites/default/files//REGLAMENTO%20INTERNO%20DEL%20MUNICIPIO%20DE%20PIHUAMO%2C%20JALISCO._0.pdf",
-              "origen": "portal"
-            },
             {
               "titulo": "REGLAMENTO INTERNO DEL MUNICIPIO DE PIHUAMO JALISCO Municipal",
               "url": "https://drive.google.com/file/d/1YBYK5D326Fc3dUrvpM7FdQI36hLZkCBB/view?usp=sharing",
@@ -11179,11 +11613,6 @@
           "url": "https://transparencia.info.jalisco.gob.mx/sites/default/files/REGLAMENTO%20DE%20MERCADOS%20DEL%20MUNICIPIO%20DE%20PIHUAMO.pdf",
           "otros": [
             {
-              "titulo": "REGLAMENTO DE MERCADOS DEL MUNICIPIO DE PIHUAMO",
-              "url": "https://transparencia.info.jalisco.gob.mx/sites/default/files//REGLAMENTO%20DE%20MERCADOS%20DEL%20MUNICIPIO%20DE%20PIHUAMO.pdf",
-              "origen": "portal"
-            },
-            {
               "titulo": "REGLAMENTO DE MERCADOS DEL MUNICIPIO DE PIHUAMO Municipal",
               "url": "https://drive.google.com/file/d/1J_g4f5NMXTyQp2SvEkLEA8KGnssNVXEy/view?usp=sharing",
               "origen": "portal"
@@ -11197,16 +11626,6 @@
           "anio": 2022,
           "url": "https://www.pihuamo.gob.mx/wp-content/uploads/2022/10/REGLAMENTO-DE-COMERCIO-Version3.pdf",
           "otros": [
-            {
-              "titulo": "REGLAMENTO DE COMERCIO, FUNCIONAMIENTO DE GIROS DE PRESTACION DE SERVICIOS Y EXHIBICION DE ESPECTACULOS PUBLlCOS PIHUAMO",
-              "url": "https://transparencia.info.jalisco.gob.mx/sites/default/files//REGLAMENTO%20DE%20COMERCIO-Version3.pdf",
-              "origen": "portal"
-            },
-            {
-              "titulo": "REGLAMENTO DE COMERCIO",
-              "url": "https://transparencia.info.jalisco.gob.mx/sites/default/files//RComercio.pdf",
-              "origen": "portal"
-            },
             {
               "titulo": "REGLAMENTO DE COMERCIO, FUNCIONAMIENTO DE GIROS, PRESTACIÓN DE SERVICIOS Y EXHIBICIÓN DE ESPECTÁCULOS PÚBLICOS DEL MUNICIPIO DE PIHUAMO JALISCO Municipal",
               "url": "https://drive.google.com/file/d/1LX2Qe3QDO_KGezxPqug9_sVtCxx-pESe/view?usp=sharing",
@@ -11267,6 +11686,14 @@
           "solo-enlace",
           "es del ejercicio 2016; el banco guarda el texto desde 2025"
         ],
+        "http://transparencia.info.jalisco.gob.mx/sites/default/files/Plantilla%20de%20personal%20base%202015.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2015; el banco guarda el texto desde 2025"
+        ],
+        "http://transparencia.info.jalisco.gob.mx/sites/default/files/Plantilla%20del%20personal%202014.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2014; el banco guarda el texto desde 2025"
+        ],
         "https://drive.google.com/file/d/1xMeEcT2RUIdk6aH-RVveiEwTb0HxHk6k/view?usp=sharing": [
           "solo-enlace",
           "alojado en Google Drive, que no permite la descarga automatica"
@@ -11286,6 +11713,10 @@
         "https://transparencia.info.jalisco.gob.mx/sites/default/files//PLANTILLA%20DEL%20PERSONAL%202015%20ACTUALIZADA.pdf": [
           "solo-enlace",
           "es del ejercicio 2015; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//Plantilla%20DICIEMBRE%202014_0.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2014; el banco guarda el texto desde 2025"
         ],
         "https://transparencia.info.jalisco.gob.mx/sites/default/files//Plantilla%20de%20personal%202016.pdf": [
           "solo-enlace",
@@ -11319,7 +11750,7 @@
         "web": "http://www.poncitlan.gob.mx/",
         "transparencia": "http://www.poncitlan.gob.mx/New/Transparencia.php",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 70,
         "estado": "leido"
       },
@@ -11543,6 +11974,18 @@
           "descartado",
           "el texto no nombra al municipio"
         ],
+        "http://www.poncitlan.gob.mx/images/Transparencia/art8/v/e/24-27/Agosto 2026.docx": [
+          "solo-enlace",
+          "contiene datos personales"
+        ],
+        "http://www.poncitlan.gob.mx/images/Transparencia/art8/v/e/24-27/Enero 2026.docx": [
+          "solo-enlace",
+          "contiene datos personales"
+        ],
+        "http://www.poncitlan.gob.mx/images/Transparencia/art8/v/e/24-27/Febrero 2026.docx": [
+          "solo-enlace",
+          "contiene datos personales"
+        ],
         "http://www.poncitlan.gob.mx/images/Transparencia/art8/v/e/24-27/Julio 2026.docx": [
           "solo-enlace",
           "contiene datos personales"
@@ -11579,7 +12022,7 @@
         "web": "https://www.puertovallarta.gob.mx/",
         "transparencia": "https://transparencia.puertovallarta.gob.mx/transparencia.php",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 70,
         "estado": "leido"
       },
@@ -11907,7 +12350,7 @@
         "web": "http://quitupan.jalisco.gob.mx/",
         "transparencia": "",
         "anterior": "https://transparencia.info.jalisco.gob.mx/transparencia/municipio/55",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 0,
         "estado": "sin-respuesta",
         "detalle": "HTTPError: HTTP Error 500: Internal Server Error",
@@ -11953,6 +12396,10 @@
         }
       },
       "descartados": {
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//PLANTILLA%20DE%20PERSONAL%20MUNICIPIO%20DE%20QUITUPAN%2C%20JALISCO%202019.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2019; el banco guarda el texto desde 2025"
+        ],
         "https://transparencia.info.jalisco.gob.mx/sites/default/files//PLANTILLA%20DE%20PERSONAL%20MUNICIPIO%20DE%20QUITUPAN%2C%20JALISCO%202020_0.pdf": [
           "solo-enlace",
           "es del ejercicio 2020; el banco guarda el texto desde 2025"
@@ -11977,6 +12424,22 @@
           "solo-enlace",
           "es del ejercicio 2021; el banco guarda el texto desde 2025"
         ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//PLANTILLA%20DE%20PERSONAL%20QUITUPAN%202019.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2019; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//PLANTILLA%20DE%20PERSONAL%20QUITUPAN%202019_0.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2019; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//PRESUPUESTO%20DE%20EGRESOS%20%202015%2C%20QUITUPAN%2C%20JALISCO..xlsx": [
+          "solo-enlace",
+          "es del ejercicio 2015; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//PRESUPUESTO%20DE%20EGRESOS%20%202015%2C%20QUITUPAN%2C%20JALISCO._0_0.xlsx": [
+          "solo-enlace",
+          "es del ejercicio 2015; el banco guarda el texto desde 2025"
+        ],
         "https://transparencia.info.jalisco.gob.mx/sites/default/files//PRESUPUESTO%20DE%20EGRESOS%20%202015%2C%20QUITUPAN%2C%20JALISCO._1.xlsx": [
           "solo-enlace",
           "es del ejercicio 2015; el banco guarda el texto desde 2025"
@@ -11992,6 +12455,10 @@
         "https://transparencia.info.jalisco.gob.mx/sites/default/files//PRESUPUESTO%20DE%20EGRESOS%20CLASIFICACION%20POR%20OBJETO%20DEL%20GASTO%20Y%20FUENTES%20DE%20FINANCIAMIENTO%202019%20QUITUPAN%2C%20JALISCO..pdf": [
           "solo-enlace",
           "es del ejercicio 2019; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//PRESUPUESTO%20DE%20EGRESOS%20QUITUPAN%202014_1.xlsx": [
+          "solo-enlace",
+          "es del ejercicio 2014; el banco guarda el texto desde 2025"
         ],
         "https://transparencia.info.jalisco.gob.mx/sites/default/files//Presupuesto%202019%20Quitupan%2C%20Jalisco_0.xlsx": [
           "solo-enlace",
@@ -12017,7 +12484,7 @@
         "web": "https://sancristobaldelabarranca.gob.mx/",
         "transparencia": "",
         "anterior": "https://transparencia.info.jalisco.gob.mx/transparencia/municipio/56",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 58,
         "estado": "leido",
         "ficha": 56
@@ -12119,6 +12586,18 @@
           "el texto no trata la materia del titulo",
           "plantilla"
         ],
+        "https://sancristobaldelabarranca.gob.mx/wp-content/uploads/2020/12/Plantilla-de-personal-2019-1-1.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2019; el banco guarda el texto desde 2025"
+        ],
+        "https://sancristobaldelabarranca.gob.mx/wp-content/uploads/2020/12/Plantilla-de-personal-2019-1.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2019; el banco guarda el texto desde 2025"
+        ],
+        "https://sancristobaldelabarranca.gob.mx/wp-content/uploads/2021/06/PLANTILLA-DEL-PERSONAL-2019.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2019; el banco guarda el texto desde 2025"
+        ],
         "https://sancristobaldelabarranca.gob.mx/wp-content/uploads/2021/06/plantilla-de-personal-2021.pdf": [
           "solo-enlace",
           "es del ejercicio 2021; el banco guarda el texto desde 2025"
@@ -12207,10 +12686,9 @@
         "web": "http://sandiegodealejandria.gob.mx/",
         "transparencia": "http://sandiegodealejandria.gob.mx/transparencia/",
         "anterior": "",
-        "revisado": "2026-12-28",
-        "paginas": 2,
-        "estado": "sin-respuesta",
-        "detalle": "sin documentos legibles: el portal arma su contenido con JavaScript o no lo publica",
+        "revisado": "2026-12-30",
+        "paginas": 70,
+        "estado": "leido",
         "ficha": 57
       },
       "normas": {
@@ -12314,11 +12792,11 @@
         },
         "plantilla": {
           "estado": "solo-enlace",
-          "origen": "ficha-estatal",
-          "anio": 2015,
-          "url": "https://transparencia.info.jalisco.gob.mx/sites/default/files//PLANTILLA%20DE%20PERSONAL%202015_5.xlsx",
-          "titulo": "PLANTILLA DEL PERSONAL 2015",
-          "motivo": "es del ejercicio 2015; el banco guarda el texto desde 2025"
+          "origen": "portal",
+          "anio": 2021,
+          "url": "http://sandiegodealejandria.gob.mx/wp-content/uploads/2024/05/Plantilla-de-Personal-2021.pdf",
+          "titulo": "Plantilla de Personal 2021",
+          "motivo": "es del ejercicio 2021; el banco guarda el texto desde 2025"
         },
         "presupuesto-egresos": {
           "estado": "solo-enlace",
@@ -12345,9 +12823,29 @@
           "solo-enlace",
           "es del ejercicio 2017; el banco guarda el texto desde 2025"
         ],
+        "http://sandiegodealejandria.gob.mx/wp-content/uploads/2019/03/PLANTILLA-PERSONAL-PERMANENTE-2016-IMM-SA.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2016; el banco guarda el texto desde 2025"
+        ],
+        "http://sandiegodealejandria.gob.mx/wp-content/uploads/2019/03/PLANTILLA-PERSONAL-PERMANENTE-IMM-SA-2015.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2015; el banco guarda el texto desde 2025"
+        ],
         "http://sandiegodealejandria.gob.mx/wp-content/uploads/2024/05/Plantilla-de-Personal-2021.pdf": [
           "solo-enlace",
           "es del ejercicio 2021; el banco guarda el texto desde 2025"
+        ],
+        "http://sandiegodealejandria.gob.mx/wp-content/uploads/2025/06/Presupuesto-de-Egresos-2024-Volumen-II.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2024; el banco guarda el texto desde 2025"
+        ],
+        "http://sandiegodealejandria.gob.mx/wp-content/uploads/2025/06/Presupuesto-de-Egresos-2024-Volumen-III.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2024; el banco guarda el texto desde 2025"
+        ],
+        "http://sandiegodealejandria.gob.mx/wp-content/uploads/2025/06/Presupuesto-de-Egresos-2024-Volumen-IV.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2024; el banco guarda el texto desde 2025"
         ],
         "http://sandiegodealejandria.gob.mx/wp-content/uploads/2025/06/Presupuesto-de-Egresos-2025-Volumen-II.pdf": [
           "solo-enlace",
@@ -12384,6 +12882,18 @@
         "https://transparencia.info.jalisco.gob.mx/sites/default/files//PLANTILLA%20DE%20PERSONAL%202015_5.xlsx": [
           "solo-enlace",
           "es del ejercicio 2015; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//PLANTILLA%20DEL%20PERSONAL%202013_0.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2013; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//Plantilla%20del%20personal%202013.docx": [
+          "solo-enlace",
+          "es del ejercicio 2013; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//Plantilla%20del%20personal.docx": [
+          "descartado",
+          "el documento casi no trae texto"
         ]
       }
     },
@@ -12393,7 +12903,7 @@
         "web": "",
         "transparencia": "",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "estado": "sin-portal",
         "ficha": 338
       },
@@ -12562,10 +13072,9 @@
         "web": "http://sanignaciocg.gob.mx/",
         "transparencia": "http://sanignaciocg.gob.mx/transparencia",
         "anterior": "",
-        "revisado": "2026-12-28",
-        "paginas": 2,
-        "estado": "sin-respuesta",
-        "detalle": "sin documentos legibles: el portal arma su contenido con JavaScript o no lo publica"
+        "revisado": "2026-12-30",
+        "paginas": 30,
+        "estado": "leido"
       },
       "normas": {
         "adquisiciones": {
@@ -12776,10 +13285,9 @@
         "web": "http://sanjuandeloslagos.gob.mx/",
         "transparencia": "http://sanjuandeloslagos.gob.mx/transparencia/",
         "anterior": "",
-        "revisado": "2026-12-28",
-        "paginas": 2,
-        "estado": "sin-respuesta",
-        "detalle": "sin documentos legibles: el portal arma su contenido con JavaScript o no lo publica"
+        "revisado": "2026-12-30",
+        "paginas": 39,
+        "estado": "leido"
       },
       "normas": {
         "adquisiciones": {
@@ -13038,6 +13546,18 @@
           "descartado",
           "el texto no nombra al municipio"
         ],
+        "https://sanjuandeloslagos.gob.mx/wp-content/uploads/2023/10/PLANTILLA-DE-PERSONAL-2019.xls": [
+          "solo-enlace",
+          "es del ejercicio 2019; el banco guarda el texto desde 2025"
+        ],
+        "https://sanjuandeloslagos.gob.mx/wp-content/uploads/2023/10/PLANTILLA-DE-PERSONAL-BASE-Y-CONFIANZA-2021-1.xlsx": [
+          "solo-enlace",
+          "es del ejercicio 2021; el banco guarda el texto desde 2025"
+        ],
+        "https://sanjuandeloslagos.gob.mx/wp-content/uploads/2023/10/Plantilla-de-Personal-al-30-de-junio-2020.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2020; el banco guarda el texto desde 2025"
+        ],
         "https://sanjuandeloslagos.gob.mx/wp-content/uploads/2024/01/ACU.REG_.CATASTRO.pdf": [
           "solo-enlace",
           "escaneado ilegible para el OCR"
@@ -13070,7 +13590,7 @@
         "web": "https://sanjuanitodeescobedo.jalisco.gob.mx/",
         "transparencia": "",
         "anterior": "https://transparencia.info.jalisco.gob.mx/transparencia/municipio/58",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 1,
         "estado": "sin-respuesta",
         "detalle": "sin documentos legibles: el portal arma su contenido con JavaScript o no lo publica",
@@ -13216,6 +13736,18 @@
           "solo-enlace",
           "es del ejercicio 2019; el banco guarda el texto desde 2025"
         ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//PLANTILLA%202016_1.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2016; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//PLANTILLA%202017_0.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2017; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//PLANTILLA%202018_0.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2018; el banco guarda el texto desde 2025"
+        ],
         "https://transparencia.info.jalisco.gob.mx/sites/default/files//PLANTILLA%202019_5.pdf": [
           "solo-enlace",
           "es del ejercicio 2019; el banco guarda el texto desde 2025"
@@ -13239,6 +13771,18 @@
         "https://transparencia.info.jalisco.gob.mx/sites/default/files//PLANTILLA%202021.xlsx": [
           "solo-enlace",
           "es del ejercicio 2021; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//PRESUPUESTO%20DE%20EGRESOS%20ANUAL%202016.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2016; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//PRESUPUESTO%20DE%20EGRESOS%20ANUAL%202016.xlsx": [
+          "solo-enlace",
+          "es del ejercicio 2016; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//Pesupuesto%202017%2C%20Mpio.%20San%20Juanito%20de%20Escobedo%2C%20Jalisco._0.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2017; el banco guarda el texto desde 2025"
         ],
         "https://transparencia.info.jalisco.gob.mx/sites/default/files//Presupuesto%20de%20Egresos%20Anual%202018.pdf": [
           "solo-enlace",
@@ -13268,7 +13812,7 @@
         "web": "https://sanjulian.gob.mx/",
         "transparencia": "https://sanjulian.gob.mx/transparencia/",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 0,
         "estado": "sin-respuesta",
         "detalle": "HTTPError: HTTP Error 403: Forbidden"
@@ -13346,10 +13890,9 @@
         "web": "https://sanmarcos.jalisco.gob.mx/inicio",
         "transparencia": "https://gobiernosanmarcos.gob.mx/index.php/transparencia/",
         "anterior": "",
-        "revisado": "2026-12-28",
-        "paginas": 1,
-        "estado": "sin-respuesta",
-        "detalle": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+        "revisado": "2026-12-30",
+        "paginas": 31,
+        "estado": "leido",
         "ficha": 59
       },
       "normas": {
@@ -13369,10 +13912,10 @@
         "web": "https://www.jalisco.gob.mx/es/jalisco/municipios/san-martin-de-bolanos",
         "transparencia": "",
         "anterior": "https://transparencia.info.jalisco.gob.mx/transparencia/municipio/279",
-        "revisado": "2026-12-28",
-        "paginas": 1,
+        "revisado": "2026-12-30",
+        "paginas": 0,
         "estado": "sin-respuesta",
-        "detalle": "sin documentos legibles: el portal arma su contenido con JavaScript o no lo publica",
+        "detalle": "HTTPError: HTTP Error 403: Forbidden",
         "ficha": 279
       },
       "normas": {
@@ -13429,6 +13972,14 @@
         }
       },
       "descartados": {
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//PLANTILLA%20DE%20PERSONAL%202012.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2012; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//PLANTILLA%20DE%20PERSONAL%202012_0.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2012; el banco guarda el texto desde 2025"
+        ],
         "https://transparencia.info.jalisco.gob.mx/sites/default/files//PLANTILLA%20DE%20PERSONAL%202013_0.pdf": [
           "solo-enlace",
           "es del ejercicio 2013; el banco guarda el texto desde 2025"
@@ -13473,10 +14024,9 @@
         "web": "https://www.sanmartindehidalgo.gob.mx/",
         "transparencia": "https://www.sanmartindehidalgo.gob.mx/transparencia",
         "anterior": "",
-        "revisado": "2026-12-28",
-        "paginas": 2,
-        "estado": "sin-respuesta",
-        "detalle": "sin documentos legibles: el portal arma su contenido con JavaScript o no lo publica"
+        "revisado": "2026-12-30",
+        "paginas": 70,
+        "estado": "leido"
       },
       "normas": {
         "adquisiciones": {
@@ -13674,7 +14224,7 @@
         "web": "http://www.sanmiguelelalto.gob.mx/",
         "transparencia": "http://www.sanmiguelelalto.gob.mx/transparencia",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 35,
         "estado": "leido"
       },
@@ -13754,6 +14304,14 @@
         }
       },
       "descartados": {
+        "http://www.sanmiguelelalto.gob.mx/files/8VAE/2024/Volumen V.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2024; el banco guarda el texto desde 2025"
+        ],
+        "http://www.sanmiguelelalto.gob.mx/files/8VAE/2024/Volumen VI.pdf": [
+          "solo-enlace",
+          "tabla escaneada: el OCR confunde los importes"
+        ],
         "http://www.sanmiguelelalto.gob.mx/files/lineamientos/lineamientos para la organizacion y conservacion de los archivos.pdf": [
           "descartado",
           "el texto no nombra al municipio"
@@ -13805,6 +14363,10 @@
         "https://sanmiguelelalto.gob.mx/sistema/v2/upload/transparencia/f46faae7_plantilla-2023pdf.pdf": [
           "solo-enlace",
           "es del ejercicio 2023; el banco guarda el texto desde 2025"
+        ],
+        "https://www.sanmiguelelalto.gob.mx/sistema/v2/upload/transparencia/f985aed3_vol-3-2023pdf.pdf": [
+          "descartado",
+          "el texto no nombra al municipio"
         ]
       }
     },
@@ -13814,7 +14376,7 @@
         "web": "https://www.tlaquepaque.gob.mx/views/",
         "transparencia": "https://transparencia.tlaquepaque.gob.mx/",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 25,
         "estado": "leido"
       },
@@ -14049,6 +14611,10 @@
         }
       },
       "descartados": {
+        "https://apitransparencia.tlaquepaque.gob.mx/assets/biblioteca/8215a3b35e0ef5041512a07a86034533.xlsx": [
+          "solo-enlace",
+          "es del ejercicio 2022; el banco guarda el texto desde 2025"
+        ],
         "https://apitransparencia.tlaquepaque.gob.mx/assets/biblioteca/8e72a092531df1c57f0939617dc34731.xlsx": [
           "solo-enlace",
           "es del ejercicio 2023; el banco guarda el texto desde 2025"
@@ -14056,6 +14622,10 @@
         "https://apitransparencia.tlaquepaque.gob.mx/assets/biblioteca/97d0b3dbe59bf169ddfadfc7ae3393d2.xlsx": [
           "solo-enlace",
           "es del ejercicio 2023; el banco guarda el texto desde 2025"
+        ],
+        "https://apitransparencia.tlaquepaque.gob.mx/assets/biblioteca/bea1475da3a73acc994006eaa32646f3.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2022; el banco guarda el texto desde 2025"
         ],
         "https://apitransparencia.tlaquepaque.gob.mx/assets/biblioteca/e02dad39f8d094f83b27bac240fc2d86.pdf": [
           "solo-enlace",
@@ -14073,6 +14643,18 @@
           "descartado",
           "la tabla no trae importes"
         ],
+        "https://transparencia.tlaquepaque.gob.mx/wp-content/uploads/2016/01/8_V_F-REMUNERACIONES-RECURSOS-HUMANOS-ENERO-2022.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2022; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.tlaquepaque.gob.mx/wp-content/uploads/2016/01/8_V_F-REMUNERACIONES-RECURSOS-HUMANOS-FEB-2022.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2022; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.tlaquepaque.gob.mx/wp-content/uploads/2016/01/8_V_F_-RECURSOS-HUMANOS_OCT2022.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2022; el banco guarda el texto desde 2025"
+        ],
         "https://transparencia.tlaquepaque.gob.mx/wp-content/uploads/2016/01/8_V_F_PLANTILLA_NO-MODIFICACION_FEBRERO_2023.pdf": [
           "solo-enlace",
           "es del ejercicio 2023; el banco guarda el texto desde 2025"
@@ -14080,6 +14662,10 @@
         "https://transparencia.tlaquepaque.gob.mx/wp-content/uploads/2016/01/PLANTILLA-DE-PERSONAL-2023.xlsx": [
           "solo-enlace",
           "es del ejercicio 2023; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.tlaquepaque.gob.mx/wp-content/uploads/2016/03/8-V-C-2DA-MOD.-Anexos-de-Presupuesto-2021_Ayuntamiento.xlsx": [
+          "solo-enlace",
+          "es del ejercicio 2021; el banco guarda el texto desde 2025"
         ],
         "https://transparencia.tlaquepaque.gob.mx/wp-content/uploads/2016/03/8-V-C1-.pdf": [
           "solo-enlace",
@@ -14105,11 +14691,11 @@
         "web": "https://sansebastiandeloeste.gob.mx/",
         "transparencia": "https://sansebastiandeloeste.gob.mx/transparencia",
         "anterior": "",
-        "revisado": "2026-12-28",
-        "paginas": 0,
-        "estado": "sin-respuesta",
-        "detalle": "URLError: <urlopen error [Errno 101] Network is unreachable>",
-        "ficha": 353
+        "revisado": "2026-12-30",
+        "paginas": 70,
+        "ficha": 353,
+        "incrustado": "https://transparencia.sansebastiandeloeste.gob.mx/articulo8/I/b-el-reglamento-interno.php",
+        "estado": "leido"
       },
       "normas": {
         "interior-ayuntamiento": {
@@ -14142,10 +14728,10 @@
         "web": "http://www.santamariadelosangeles.gob.mx/",
         "transparencia": "http://www.santamariadelosangeles.gob.mx/mensaje-de-bienvenida-transparencia/",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 2,
         "estado": "sin-respuesta",
-        "detalle": "sin documentos legibles: el portal arma su contenido con JavaScript o no lo publica"
+        "detalle": "HTTPError: HTTP Error 404: Not Found"
       },
       "normas": {},
       "descartados": {}
@@ -14156,10 +14742,9 @@
         "web": "http://santamariadelorojal.com/",
         "transparencia": "",
         "anterior": "http://santamariadelorojal.com/articulo-8.php",
-        "revisado": "2026-12-28",
-        "paginas": 0,
-        "estado": "sin-respuesta",
-        "detalle": "TimeoutError: timed out",
+        "revisado": "2026-12-30",
+        "paginas": 54,
+        "estado": "leido",
         "ficha": 282
       },
       "normas": {
@@ -14310,19 +14895,19 @@
         },
         "plantilla": {
           "estado": "solo-enlace",
-          "origen": "ficha-estatal",
-          "anio": 2016,
-          "url": "https://transparencia.info.jalisco.gob.mx/sites/default/files//PLANTILLA%20DEL%20PERSONAL%20PERMENENTE%202016.pdf",
-          "titulo": "PLANTILLA DEL PERSONAL PERMENENTE 2016",
-          "motivo": "es del ejercicio 2016; el banco guarda el texto desde 2025"
+          "origen": "portal",
+          "anio": 2018,
+          "url": "https://santamariadelorojal.com/articulos/autofiles/8-5-e/ayuntamiento/2018-2021/Archivos/PLANTILLA PERONAL EVENTUAL.pdf",
+          "titulo": "PLANTILLA PERONAL EVENTUAL",
+          "motivo": "contiene datos personales"
         },
         "presupuesto-egresos": {
           "estado": "solo-enlace",
-          "origen": "ficha-estatal",
-          "anio": 2015,
-          "url": "https://transparencia.info.jalisco.gob.mx/sites/default/files//Presupuesto%20de%20Egresos%20del%20Estadodejalisco2015VOL%20III.pdf",
-          "titulo": "Presupuesto de Egresos del Estadodejalisco2015VOL III",
-          "motivo": "es del ejercicio 2015; el banco guarda el texto desde 2025"
+          "origen": "portal",
+          "anio": 2021,
+          "url": "https://santamariadelorojal.com/articulos/autofiles/8-5-c/ayuntamiento/2021-2024/Archivos/D.1.7 Difunde el Presupuesto de Egresos aprobado.pdf",
+          "titulo": "D.1.7 Difunde el Presupuesto de Egresos aprobado",
+          "motivo": "tabla escaneada: el OCR confunde los importes"
         },
         "rastro": {
           "estado": "texto",
@@ -14355,6 +14940,11 @@
         }
       },
       "descartados": {
+        "https://santamariadelorojal.com/articulos/autofiles/15-3/ayuntamiento/2012-2015/Archivos/Reglamento de Policia y Buen Gobierno del Municipio de Santa Maria del Oro, Jalisco._1.pdf": [
+          "descartado",
+          "el texto no trata la materia del titulo",
+          "justicia-civica"
+        ],
         "https://santamariadelorojal.com/articulos/autofiles/15-4/ayuntamiento/2012-2018/Archivos/reglamento del ayuntamiento ex. de mot..pdf": [
           "descartado",
           "el documento no trae articulado"
@@ -14377,10 +14967,32 @@
           "el texto no trata la materia del titulo",
           "justicia-civica"
         ],
+        "https://santamariadelorojal.com/articulos/autofiles/8-2-d/dif/Reglamentos/Del periodo/Reglamento de Policia y Buen Gobierno del Municipio de Santa Maria del Oro, Jalisco._3.pdf": [
+          "descartado",
+          "el texto no trata la materia del titulo",
+          "justicia-civica"
+        ],
         "https://santamariadelorojal.com/articulos/autofiles/8-2-e/ayuntamiento/2015-2018/Archivos/Reglamento de Policia y Buen Gobierno del Municipio de Santa Maria del Oro, Jalisco._0.pdf": [
           "descartado",
           "el texto no trata la materia del titulo",
           "justicia-civica"
+        ],
+        "https://santamariadelorojal.com/articulos/autofiles/8-2-e/dif/Reglamentos/Del periodo/Reglamento de Policia y Buen Gobierno del Municipio de Santa Maria del Oro, Jalisco._0_0.pdf": [
+          "descartado",
+          "el texto no trata la materia del titulo",
+          "justicia-civica"
+        ],
+        "https://santamariadelorojal.com/articulos/autofiles/8-5-c/ayuntamiento/2018-2021/Archivos/7.- PRESUPUESTO DE EGRESOS APROBADO 2019.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2019; el banco guarda el texto desde 2025"
+        ],
+        "https://santamariadelorojal.com/articulos/autofiles/8-5-c/ayuntamiento/2018-2021/Archivos/PRESUPUESTO 2019. POR PARTIDAS Y CONCEPTOS. SANTA MARIA DEL ORO..pdf": [
+          "solo-enlace",
+          "es del ejercicio 2019; el banco guarda el texto desde 2025"
+        ],
+        "https://santamariadelorojal.com/articulos/autofiles/8-5-c/ayuntamiento/2018-2021/Archivos/PRESUPUESTO 2019.xlsx": [
+          "solo-enlace",
+          "es del ejercicio 2019; el banco guarda el texto desde 2025"
         ],
         "https://santamariadelorojal.com/articulos/autofiles/8-5-c/ayuntamiento/2021-2024/Archivos/B.2.5 ETAPAS DEL PRESUPUESTO DE EGRESOS EJERCIDA.pdf": [
           "descartado",
@@ -14395,6 +15007,18 @@
           "solo-enlace",
           "es del ejercicio 2019; el banco guarda el texto desde 2025"
         ],
+        "https://santamariadelorojal.com/articulos/autofiles/8-5-e/ayuntamiento/2015-2018/Archivos/&07PLANTILLA DEL PERSONAL EVENTUAL JUNIO 2016.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2016; el banco guarda el texto desde 2025"
+        ],
+        "https://santamariadelorojal.com/articulos/autofiles/8-5-e/ayuntamiento/2015-2018/Archivos/&08PLANTILLA DE EVENTUALES AGOSTO 2016.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2016; el banco guarda el texto desde 2025"
+        ],
+        "https://santamariadelorojal.com/articulos/autofiles/8-5-e/ayuntamiento/2015-2018/Archivos/&10PLANTILLA DEL PERSONAL DE CARACTER PERMANENTE OCTUBRE 2016.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2016; el banco guarda el texto desde 2025"
+        ],
         "https://santamariadelorojal.com/articulos/autofiles/8-5-e/ayuntamiento/2015-2018/Archivos/&10PLANTILLA DEL PERSONAL EVENTUAL OCTUBRE 2016.pdf": [
           "solo-enlace",
           "es del ejercicio 2016; el banco guarda el texto desde 2025"
@@ -14406,6 +15030,18 @@
         "https://santamariadelorojal.com/articulos/autofiles/8-5-e/ayuntamiento/2018-2021/Archivos/PLANTILLA PERONAL EVENTUAL.pdf": [
           "solo-enlace",
           "contiene datos personales"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//PLANTILLA%20DEL%20PERSONAL%20DE%20BASE%20MAYO%202016.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2016; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//PLANTILLA%20DEL%20PERSONAL%20DE%20CARACTER%20PERMANENTE%20JULIO%202016_0.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2016; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//PLANTILLA%20DEL%20PERSONAL%20DE%20CARACTER%20PERMANENTE%20OCTUBRE%202016.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2016; el banco guarda el texto desde 2025"
         ],
         "https://transparencia.info.jalisco.gob.mx/sites/default/files//PLANTILLA%20DEL%20PERSONAL%20EVENTUAL%20JULIO%202016.pdf": [
           "solo-enlace",
@@ -14467,7 +15103,7 @@
         "web": "http://www.sayula.gob.mx/",
         "transparencia": "http://www.sayula.gob.mx/transparencia.html",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 22,
         "estado": "leido"
       },
@@ -14604,12 +15240,11 @@
           "motivo": "contiene datos personales"
         },
         "presupuesto-egresos": {
-          "estado": "solo-enlace",
+          "estado": "texto",
+          "source_id": "mun-sayula-presupuesto-egresos",
           "origen": "portal",
           "anio": 2026,
-          "url": "http://www.sayula.gob.mx/Transparencia/art8/Fraccion5/a/2026/VOLUMEN_VII.pdf",
-          "titulo": "Presupuesto de Egresos 2026.",
-          "motivo": "tabla escaneada: el OCR confunde los importes"
+          "url": "http://www.sayula.gob.mx/Transparencia/art8/Fraccion5/a/2026/MUNICIPAL.xlsx"
         },
         "vehiculos": {
           "estado": "texto",
@@ -14640,6 +15275,10 @@
         "http://www.sayula.gob.mx/Transparencia/art8/Fraccion2/e/2016/DECRETOS/Reglamento Patrimonio.pdf": [
           "solo-enlace",
           "escaneado ilegible para el OCR"
+        ],
+        "http://www.sayula.gob.mx/Transparencia/art8/Fraccion5/a/2026/VOLUMEN V.pdf": [
+          "solo-enlace",
+          "tabla escaneada: el OCR confunde los importes"
         ],
         "http://www.sayula.gob.mx/Transparencia/art8/Fraccion5/a/2026/VOLUMEN_I.pdf": [
           "solo-enlace",
@@ -14681,8 +15320,8 @@
         "web": "https://www.talajalisco.gob.mx/",
         "transparencia": "https://www.talajalisco.gob.mx/transparencia/",
         "anterior": "",
-        "revisado": "2026-12-28",
-        "paginas": 1,
+        "revisado": "2026-12-30",
+        "paginas": 3,
         "estado": "leido"
       },
       "normas": {
@@ -14780,10 +15419,10 @@
         "web": "https://www.talpadeallende.gob.mx/",
         "transparencia": "https://www.talpadeallende.gob.mx/transparencia/",
         "anterior": "",
-        "revisado": "2026-12-28",
-        "paginas": 0,
-        "estado": "sin-respuesta",
-        "detalle": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+        "revisado": "2026-12-30",
+        "paginas": 70,
+        "incrustado": "https://www.transparencia.talpadeallende.gob.mx/articulo8/II/d-los-reglamentos-federales-estatales-y-municipales.php",
+        "estado": "leido"
       },
       "normas": {
         "adquisiciones": {
@@ -14926,11 +15565,6 @@
               "titulo": "Reglamento de Comercio 05-03-2023 02-07-2013",
               "url": "https://drive.google.com/file/d/18XxMlI5x5eNQUkNlUJwiIrc_0MzrmiF5/view",
               "origen": "portal"
-            },
-            {
-              "titulo": "Reglamento de Comercio para el Municipio de Talpa de Allende, Jalisco",
-              "url": "http://www.ordenjuridico.gob.mx/./Documentos/Estatal/Jalisco/Todos los Municipios/wo81036.pdf",
-              "origen": "compendio-federal"
             }
           ]
         },
@@ -15024,6 +15658,10 @@
           "solo-enlace",
           "alojado en Google Drive, que no permite la descarga automatica"
         ],
+        "https://drive.google.com/file/d/1KM5TkEntOLzKFdRDyEtYsRFioaPNbhLL/view": [
+          "solo-enlace",
+          "es del ejercicio 2021; el banco guarda el texto desde 2025"
+        ],
         "https://drive.google.com/file/d/1P8hib_vpw20WTMcXwwgi2yMfLqN7Rpts/view": [
           "solo-enlace",
           "es del ejercicio 2023; el banco guarda el texto desde 2025"
@@ -15048,6 +15686,10 @@
           "solo-enlace",
           "alojado en Google Drive, que no permite la descarga automatica"
         ],
+        "https://drive.google.com/file/d/1oaKLixAWCv8jm3hWV6tO2WYTmu45XVgP/view": [
+          "solo-enlace",
+          "es del ejercicio 2020; el banco guarda el texto desde 2025"
+        ],
         "https://drive.google.com/file/d/1u5MDaIid8ZDrL5JrOnSoJTgOWphv1M-R/view": [
           "solo-enlace",
           "alojado en Google Drive, que no permite la descarga automatica"
@@ -15059,6 +15701,10 @@
         "https://drive.google.com/file/d/1wU5QqaqPgFPmeYWmSgkDb8XTmXC1drZr/view": [
           "solo-enlace",
           "alojado en Google Drive, que no permite la descarga automatica"
+        ],
+        "https://drive.google.com/file/d/1xYEaPTZsnoVFnCbIxksul_G1LBssA_xq/view": [
+          "solo-enlace",
+          "es del ejercicio 2022; el banco guarda el texto desde 2025"
         ]
       }
     },
@@ -15068,10 +15714,9 @@
         "web": "http://www.tamazuladegordiano.gob.mx/new/",
         "transparencia": "http://www.tamazuladegordiano.gob.mx/new/transparencia",
         "anterior": "",
-        "revisado": "2026-12-28",
-        "paginas": 0,
-        "estado": "sin-respuesta",
-        "detalle": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+        "revisado": "2026-12-30",
+        "paginas": 70,
+        "estado": "leido"
       },
       "normas": {
         "adquisiciones": {
@@ -15290,10 +15935,10 @@
         "web": "http://www.tapalpa-gob.com/",
         "transparencia": "http://www.tapalpa-gob.com/transparencia.aspx",
         "anterior": "",
-        "revisado": "2026-12-28",
-        "paginas": 1,
+        "revisado": "2026-12-30",
+        "paginas": 2,
         "estado": "sin-respuesta",
-        "detalle": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+        "detalle": "HTTPError: HTTP Error 429: Too Many Requests"
       },
       "normas": {
         "agua": {
@@ -15434,10 +16079,9 @@
         "web": "https://www.tecalitlan.gob.mx/",
         "transparencia": "https://www.tecalitlan.gob.mx/transparencia.html",
         "anterior": "",
-        "revisado": "2026-12-28",
-        "paginas": 3,
-        "estado": "sin-respuesta",
-        "detalle": "sin documentos legibles: el portal arma su contenido con JavaScript o no lo publica"
+        "revisado": "2026-12-30",
+        "paginas": 51,
+        "estado": "leido"
       },
       "normas": {
         "aseo": {
@@ -15544,7 +16188,7 @@
         "web": "http://techalutademontenegro.jalisco.gob.mx/",
         "transparencia": "",
         "anterior": "https://transparencia.info.jalisco.gob.mx/transparencia/municipio/62",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 0,
         "estado": "sin-respuesta",
         "detalle": "HTTPError: HTTP Error 500: Internal Server Error",
@@ -15691,6 +16335,18 @@
           "solo-enlace",
           "es del ejercicio 2020; el banco guarda el texto desde 2025"
         ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//Presupuesto%20de%20Egresos%20del%20Estado%202017%20Vol.%20IV%20Parte%202.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2017; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//Presupuesto%20de%20Egresos%20del%20Estado%202017%20Vol.%20IV%20Parte%203.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2017; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//Presupuesto%20de%20Egresos%20del%20Estado%202017%20Vol.%20IV%20Parte%204.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2017; el banco guarda el texto desde 2025"
+        ],
         "https://transparencia.info.jalisco.gob.mx/sites/default/files//Presupuesto%20de%20Egresos%20del%20Estado%202017%20Vol.%20V.pdf": [
           "solo-enlace",
           "es del ejercicio 2017; el banco guarda el texto desde 2025"
@@ -15703,7 +16359,7 @@
         "web": "http://tecolotlan.gob.mx/",
         "transparencia": "https://tecolotlan.gob.mx/municipio/transparencias/#articulos",
         "anterior": "http://transparencia.info.jalisco.gob.mx/transparencia/municipio/347",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 3,
         "estado": "leido",
         "ficha": 347
@@ -15975,6 +16631,21 @@
           "descartado",
           "es un oficio de respuesta, no la norma"
         ],
+        "https://app-sapumu.sfo2.digitaloceanspaces.com/tecolotlan/content/2023/11/34231/iL8BgS97Ls.pdf": [
+          "descartado",
+          "el texto no trata la materia del titulo",
+          "adquisiciones"
+        ],
+        "https://app-sapumu.sfo2.digitaloceanspaces.com/tecolotlan/content/2023/11/34296/jUxF6dI8zX.pdf": [
+          "descartado",
+          "el texto no trata la materia del titulo",
+          "adquisiciones"
+        ],
+        "https://app-sapumu.sfo2.digitaloceanspaces.com/tecolotlan/content/2023/11/34356/EA2mmsvRS4.pdf": [
+          "descartado",
+          "el texto no trata la materia del titulo",
+          "adquisiciones"
+        ],
         "https://app-sapumu.sfo2.digitaloceanspaces.com/tecolotlan/content/2023/11/34361/mkoQMYNHzK.pdf": [
           "descartado",
           "el texto no trata la materia del titulo",
@@ -16005,6 +16676,18 @@
           "el texto no trata la materia del titulo",
           "adquisiciones"
         ],
+        "https://app-sapumu.sfo2.digitaloceanspaces.com/tecolotlan/content/2025/04/48724/CsfqUjMj18.pdf": [
+          "solo-enlace",
+          "contiene datos personales"
+        ],
+        "https://app-sapumu.sfo2.digitaloceanspaces.com/tecolotlan/content/2025/04/48726/X2D4xjqefJ.pdf": [
+          "solo-enlace",
+          "contiene datos personales"
+        ],
+        "https://app-sapumu.sfo2.digitaloceanspaces.com/tecolotlan/content/2025/04/48727/RX09aIAYF7.pdf": [
+          "solo-enlace",
+          "contiene datos personales"
+        ],
         "https://app-sapumu.sfo2.digitaloceanspaces.com/tecolotlan/content/2025/04/48728/YRZTQkPoAT.pdf": [
           "solo-enlace",
           "tabla escaneada: el OCR confunde los importes"
@@ -16029,6 +16712,18 @@
           "descartado",
           "el texto no trata la materia del titulo",
           "plantilla"
+        ],
+        "https://app-sapumu.sfo2.digitaloceanspaces.com/tecolotlan/content/2026/12/59525/ZnRtMRzdPg.pdf": [
+          "descartado",
+          "es un oficio de respuesta, no la norma"
+        ],
+        "https://app-sapumu.sfo2.digitaloceanspaces.com/tecolotlan/content/2026/12/59526/C8fNdnUWjL.pdf": [
+          "descartado",
+          "es un oficio de respuesta, no la norma"
+        ],
+        "https://app-sapumu.sfo2.digitaloceanspaces.com/tecolotlan/content/2026/12/59527/eXoV0NgC5S.pdf": [
+          "descartado",
+          "es un oficio de respuesta, no la norma"
         ],
         "https://app-sapumu.sfo2.digitaloceanspaces.com/tecolotlan/content/2026/12/59544/u195QB7T16.pdf": [
           "descartado",
@@ -16074,6 +16769,18 @@
           "solo-enlace",
           "es del ejercicio 2021; el banco guarda el texto desde 2025"
         ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//PLANTILLA%20PERSONAL%20EVENTUAL%20ABRIL%202021_0.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2021; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//PLANTILLA%20PERSONAL%20EVENTUAL%20FEBRERO%202021.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2021; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//PLANTILLA%20PERSONAL%20EVENTUAL%20FEBRERO%202021_0.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2021; el banco guarda el texto desde 2025"
+        ],
         "https://transparencia.info.jalisco.gob.mx/sites/default/files//PLANTILLA%20PERSONAL%20EVENTUAL%20MARZO%202021.pdf": [
           "solo-enlace",
           "es del ejercicio 2021; el banco guarda el texto desde 2025"
@@ -16098,6 +16805,18 @@
           "solo-enlace",
           "es del ejercicio 2021; el banco guarda el texto desde 2025"
         ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//PRESUPUESTO%20EGRESOS%20JALISCO%202020%20VOL.%203.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2020; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//PRESUPUESTO%20EGRESOS%20JALISCO%202020%20VOL.%204.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2020; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//PRESUPUESTO%20EGRESOS%20JALISCO%202020%20VOL.%205.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2020; el banco guarda el texto desde 2025"
+        ],
         "https://transparencia.info.jalisco.gob.mx/sites/default/files//PRESUPUESTO%20EGRESOS%20JALISCO%202020.pdf": [
           "solo-enlace",
           "es del ejercicio 2020; el banco guarda el texto desde 2025"
@@ -16118,7 +16837,7 @@
         "web": "https://tenamaxtlan.gob.mx/",
         "transparencia": "https://tenamaxtlan.gob.mx/transparencia/",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 0,
         "estado": "sin-respuesta",
         "detalle": "URLError: <urlopen error timed out>"
@@ -16295,10 +17014,9 @@
         "web": "https://www.teocaltiche.gob.mx/ayuntamiento/",
         "transparencia": "https://www.teocaltiche.gob.mx/transparencia/",
         "anterior": "",
-        "revisado": "2026-12-28",
-        "paginas": 0,
-        "estado": "sin-respuesta",
-        "detalle": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+        "revisado": "2026-12-30",
+        "paginas": 1,
+        "estado": "leido"
       },
       "normas": {
         "adquisiciones": {
@@ -16422,22 +17140,6 @@
           "origen": "portal",
           "anio": 2025,
           "url": "http://www.teocaltiche.gob.mx/wp-content/uploads/2025/10/Reglamento-de-Patrimonio-del-Municipio-de-Teocaltiche-Jalisco.pdf"
-        },
-        "plantilla": {
-          "estado": "solo-enlace",
-          "origen": "portal",
-          "anio": 2026,
-          "url": "http://www.teocaltiche.gob.mx/wp-content/uploads/2026/11/PLANTILLA-DE-PERSONAL-Y-JUBILADOS-OCTUBRE-2026.pdf",
-          "titulo": "PLANTILLA DE PERSONAL Y JUBILADOS OCTUBRE 2026",
-          "motivo": "contiene datos personales"
-        },
-        "presupuesto-egresos": {
-          "estado": "solo-enlace",
-          "origen": "portal",
-          "anio": 2026,
-          "url": "http://www.teocaltiche.gob.mx/wp-content/uploads/2026/05/Acta-28-1.pdf",
-          "titulo": "GACETA 5.- Presupuesto de Egresos 2026",
-          "motivo": "tabla escaneada: el OCR confunde los importes"
         }
       },
       "descartados": {
@@ -16477,7 +17179,7 @@
         "web": "http://teocuitatlandecorona.jalisco.gob.mx/",
         "transparencia": "",
         "anterior": "http://transparencia.info.jalisco.gob.mx/transparencia/municipio/64",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 0,
         "estado": "sin-respuesta",
         "detalle": "HTTPError: HTTP Error 500: Internal Server Error",
@@ -16559,7 +17261,7 @@
         "web": "https://www.tepatitlan.gob.mx/",
         "transparencia": "https://www.tepatitlan.gob.mx/transparencia/",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 70,
         "estado": "leido"
       },
@@ -16740,6 +17442,18 @@
         }
       },
       "descartados": {
+        "https://www.tepatitlan.gob.mx/transparencia/mas/plantilla/personal/2012.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2012; el banco guarda el texto desde 2025"
+        ],
+        "https://www.tepatitlan.gob.mx/transparencia/mas/plantilla/personal/2013.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2013; el banco guarda el texto desde 2025"
+        ],
+        "https://www.tepatitlan.gob.mx/transparencia/mas/plantilla/personal/2014.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2014; el banco guarda el texto desde 2025"
+        ],
         "https://www.tepatitlan.gob.mx/transparencia/mas/plantilla/personal/2015.pdf": [
           "solo-enlace",
           "es del ejercicio 2015; el banco guarda el texto desde 2025"
@@ -16772,7 +17486,7 @@
         "web": "https://tequilajalisco.gob.mx/",
         "transparencia": "https://tequilajalisco.gob.mx/municipio/transparencias/#articulos",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 3,
         "estado": "leido",
         "ficha": 294
@@ -17242,6 +17956,10 @@
         }
       },
       "descartados": {
+        "https://app-sapumu.sfo2.digitaloceanspaces.com/tequila/content/2020/07/1198/7sekaiC63d.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2017; el banco guarda el texto desde 2025"
+        ],
         "https://app-sapumu.sfo2.digitaloceanspaces.com/tequila/content/2020/07/1199/NXhUZgRxzW.pdf": [
           "solo-enlace",
           "es del ejercicio 2019; el banco guarda el texto desde 2025"
@@ -17298,7 +18016,7 @@
         "web": "http://www.teuchitlan.jalisco.gob.mx",
         "transparencia": "https://transparencia.teuchitlanjal.gob.mx/transparencia/1/LTAIPEJM",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 0,
         "estado": "sin-respuesta",
         "detalle": "URLError: <urlopen error [Errno -2] Name or service not known>"
@@ -17312,10 +18030,10 @@
         "web": "https://www.tizapan-elalto.gob.mx/",
         "transparencia": "",
         "anterior": "http://transparencia.info.jalisco.gob.mx/transparencia/municipio/65",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 0,
         "estado": "sin-respuesta",
-        "detalle": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
+        "detalle": "HTTPError: HTTP Error 429: Too Many Requests",
         "ficha": 65
       },
       "normas": {
@@ -17446,9 +18164,17 @@
           "solo-enlace",
           "es del ejercicio 2019; el banco guarda el texto desde 2025"
         ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//Plantilla%202018_15.xlsx": [
+          "solo-enlace",
+          "es del ejercicio 2018; el banco guarda el texto desde 2025"
+        ],
         "https://transparencia.info.jalisco.gob.mx/sites/default/files//Plantilla%20Personal%202021.pdf": [
           "solo-enlace",
           "es del ejercicio 2021; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//Plantilla%20personal%202019_4.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2019; el banco guarda el texto desde 2025"
         ],
         "https://transparencia.info.jalisco.gob.mx/sites/default/files//Plantilla%20personal%202019_5.pdf": [
           "solo-enlace",
@@ -17470,6 +18196,10 @@
           "solo-enlace",
           "es del ejercicio 2020; el banco guarda el texto desde 2025"
         ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//Plantilla%20personal_3.xlsx": [
+          "solo-enlace",
+          "es del ejercicio 2016; el banco guarda el texto desde 2025"
+        ],
         "https://transparencia.info.jalisco.gob.mx/sites/default/files//Presupuesto%20%20Egresos%202021.pdf": [
           "solo-enlace",
           "es del ejercicio 2021; el banco guarda el texto desde 2025"
@@ -17490,7 +18220,7 @@
         "web": "https://www.tlajomulco.gob.mx/",
         "transparencia": "https://transparencia.tlajomulco.gob.mx/",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 70,
         "estado": "leido"
       },
@@ -17916,6 +18646,13 @@
           "titulo": "Plantilla del personal 2025",
           "motivo": "tabla escaneada: el OCR confunde los importes"
         },
+        "presupuesto-egresos": {
+          "estado": "texto",
+          "source_id": "mun-tlajomulco-de-zuniga-presupuesto-egresos",
+          "origen": "portal",
+          "anio": 2026,
+          "url": "https://www.tlajomulco.gob.mx/sites/default/files/transparencia/presupuestos/Egresos_presupuesto_2026.xlsx"
+        },
         "rastro": {
           "estado": "texto",
           "source_id": "mun-tlajomulco-de-zuniga-rastro",
@@ -17977,6 +18714,18 @@
         "http://tlajomulco.gob.mx/sites/default/files/transparencia/nominas/8Veplantilladelpersonal_2025.pdf": [
           "solo-enlace",
           "tabla escaneada: el OCR confunde los importes"
+        ],
+        "http://www.tlajomulco.gob.mx/sites/default/files/transparencia/nominas/8Veplantilladelpersonal2018.xlsx": [
+          "solo-enlace",
+          "es del ejercicio 2018; el banco guarda el texto desde 2025"
+        ],
+        "http://www.tlajomulco.gob.mx/sites/default/files/transparencia/nominas/8Veplantilladelpersonal2019.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2019; el banco guarda el texto desde 2025"
+        ],
+        "http://www.tlajomulco.gob.mx/sites/default/files/transparencia/nominas/8Veplantilladelpersonal2019.xlsx": [
+          "solo-enlace",
+          "es del ejercicio 2019; el banco guarda el texto desde 2025"
         ],
         "http://www.tlajomulco.gob.mx/sites/default/files/transparencia/nominas/8Veplantilladelpersonal2020.pdf": [
           "solo-enlace",
@@ -18060,7 +18809,7 @@
         "web": "https://www.tolimanjalisco.gob.mx/",
         "transparencia": "https://www.tolimanjalisco.gob.mx/transparencia",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 2,
         "estado": "sin-respuesta",
         "detalle": "sin documentos legibles: el portal arma su contenido con JavaScript o no lo publica"
@@ -18074,10 +18823,10 @@
         "web": "https://www.tomatlanjal.gob.mx/",
         "transparencia": "https://www.tomatlanjal.gob.mx/index.php/transparencia/transparencia.html",
         "anterior": "",
-        "revisado": "2026-12-28",
-        "paginas": 0,
-        "estado": "sin-respuesta",
-        "detalle": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+        "revisado": "2026-12-30",
+        "paginas": 70,
+        "incrustado": "https://transparencia.tomatlanjal.gob.mx/articulo8/I/b-el-reglamento-interno.php",
+        "estado": "leido"
       },
       "normas": {
         "adquisiciones": {
@@ -18145,8 +18894,8 @@
         "web": "https://tonala.gob.mx/portal/",
         "transparencia": "http://transparencia.tonala.gob.mx/",
         "anterior": "",
-        "revisado": "2026-12-28",
-        "paginas": 4,
+        "revisado": "2026-12-30",
+        "paginas": 41,
         "estado": "leido"
       },
       "normas": {
@@ -18372,6 +19121,22 @@
             }
           ]
         },
+        "plantilla": {
+          "estado": "solo-enlace",
+          "origen": "portal",
+          "anio": 2026,
+          "url": "https://portal-transparencia.tonala.gob.mx/wp-content/uploads/2025/12/ACUERDO-363-PRESUPUESTO-DE-EGRESOS-Y-PLANTILLA-LABORAL-EJERCICIO-FISCAL-2026-1.pdf",
+          "titulo": "Acuerdo 363 Presupuesto de Egresos y Plantilla Laboral Ejercicio Fiscal 2026 – 16 diciembre de 2025",
+          "motivo": "tabla escaneada: el OCR confunde los importes"
+        },
+        "presupuesto-egresos": {
+          "estado": "solo-enlace",
+          "origen": "portal",
+          "anio": 2026,
+          "url": "https://portal-transparencia.tonala.gob.mx/wp-content/uploads/2026/01/Presupuesto-de-Egresos-2026-Volumen-VII.pdf",
+          "titulo": "Presupuesto de Egresos 2026 – Volumen Vll",
+          "motivo": "tabla escaneada: el OCR confunde los importes"
+        },
         "rastro": {
           "estado": "texto",
           "source_id": "mun-tonala-rastro",
@@ -18400,6 +19165,18 @@
         }
       },
       "descartados": {
+        "https://portal-transparencia.tonala.gob.mx/wp-content/uploads/2023/09/XII.b.-Plantilla-por-Jornada-Nivel-Plazas-y-Horas.pdf": [
+          "descartado",
+          "el texto no nombra al municipio"
+        ],
+        "https://portal-transparencia.tonala.gob.mx/wp-content/uploads/2023/09/XIII.a.-Tabulador-de-Sueldos-Servidores-Publicos.pdf": [
+          "descartado",
+          "el texto no nombra al municipio"
+        ],
+        "https://portal-transparencia.tonala.gob.mx/wp-content/uploads/2023/09/XIII.c.-Tabulador-de-Sueldos-para-Personal-de-la-Secretaria-de-Salud.pdf": [
+          "descartado",
+          "el texto no nombra al municipio"
+        ],
         "https://portal-transparencia.tonala.gob.mx/wp-content/uploads/2024/09/Reglamento-de-compras-2024-reforma-2.docx": [
           "descartado",
           "el texto no trata la materia del titulo",
@@ -18414,6 +19191,18 @@
           "tabla escaneada: el OCR confunde los importes"
         ],
         "https://portal-transparencia.tonala.gob.mx/wp-content/uploads/2025/12/ACUERDO-363-PRESUPUESTO-DE-EGRESOS-Y-PLANTILLA-LABORAL-EJERCICIO-FISCAL-2026-1.pdf": [
+          "solo-enlace",
+          "tabla escaneada: el OCR confunde los importes"
+        ],
+        "https://portal-transparencia.tonala.gob.mx/wp-content/uploads/2026/01/Presupuesto-de-Egresos-2026-Volumen-II.pdf": [
+          "solo-enlace",
+          "tabla escaneada: el OCR confunde los importes"
+        ],
+        "https://portal-transparencia.tonala.gob.mx/wp-content/uploads/2026/01/Presupuesto-de-Egresos-2026-Volumen-III-1.pdf": [
+          "solo-enlace",
+          "tabla escaneada: el OCR confunde los importes"
+        ],
+        "https://portal-transparencia.tonala.gob.mx/wp-content/uploads/2026/01/Presupuesto-de-Egresos-2026-Volumen-IV.pdf": [
           "solo-enlace",
           "tabla escaneada: el OCR confunde los importes"
         ],
@@ -18437,10 +19226,9 @@
         "web": "http://www.tonayajalisco.gob.mx/Portal/",
         "transparencia": "http://www.tonayajalisco.gob.mx/Transparencia/",
         "anterior": "",
-        "revisado": "2026-12-28",
-        "paginas": 0,
-        "estado": "sin-respuesta",
-        "detalle": "TimeoutError: timed out"
+        "revisado": "2026-12-30",
+        "paginas": 5,
+        "estado": "leido"
       },
       "normas": {
         "adquisiciones": {
@@ -18525,14 +19313,6 @@
           "anio": null,
           "url": "http://www.tonayajalisco.gob.mx/REGLAMENTO%20DE%20PANTEON.PDF"
         },
-        "plantilla": {
-          "estado": "solo-enlace",
-          "origen": "portal",
-          "anio": 2015,
-          "url": "http://www.tonayajalisco.gob.mx/DIRECTORIO%20ADM.%202015-2018-1.pdf",
-          "titulo": "e) La plantilla del personal del sujeto obligado, con las modificaciones de cuando menos los últimos tres años;",
-          "motivo": "contiene datos personales"
-        },
         "presupuesto-egresos": {
           "estado": "texto",
           "source_id": "mun-tonaya-presupuesto-egresos",
@@ -18580,7 +19360,7 @@
         "web": "http://hayuntamientotonila.com.mx/",
         "transparencia": "http://hayuntamientotonila.com.mx/transparencia",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 0,
         "estado": "sin-respuesta",
         "detalle": "HTTPError: HTTP Error 403: Forbidden"
@@ -18594,7 +19374,7 @@
         "web": "https://www.totatiche.jalisco.gob.mx/",
         "transparencia": "",
         "anterior": "http://transparencia.info.jalisco.gob.mx/transparencia/municipio/67",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 1,
         "estado": "sin-respuesta",
         "detalle": "URLError: <urlopen error [Errno -2] Name or service not known>",
@@ -18792,9 +19572,33 @@
           "solo-enlace",
           "es del ejercicio 2019; el banco guarda el texto desde 2025"
         ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//VOL%205%20.-%20PRESUPUESTO%20DE%20EGRESOS%20DEL%20ESTADO%202017.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2017; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//VOL%207.-%20PRESUPUESTO%20DE%20EGRESOS%20DEL%20ESTADO%202017.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2017; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//VOL%208.-%20PRESUPUESTO%20DE%20EGRESOS%20DE%20ESTADO%202017.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2017; el banco guarda el texto desde 2025"
+        ],
         "https://transparencia.info.jalisco.gob.mx/sites/default/files//VOL6.-%20PRESUPUESTO%20DE%20EGRESOS%20DEL%20ESTADO%202017.pdf": [
           "solo-enlace",
           "es del ejercicio 2017; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//plantilla%20personal%202015.xlsx": [
+          "solo-enlace",
+          "es del ejercicio 2015; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//plantilla%20personal%202015_0.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2015; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//plantilla%20personal%202015_1.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2015; el banco guarda el texto desde 2025"
         ],
         "https://transparencia.info.jalisco.gob.mx/sites/default/files//plantilla%20personal%202015_2.pdf": [
           "solo-enlace",
@@ -18816,7 +19620,7 @@
         "web": "http://tototlan.jalisco.gob.mx/",
         "transparencia": "",
         "anterior": "http://transparencia.info.jalisco.gob.mx/transparencia/municipio/300",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 11,
         "ficha": 300,
         "estado": "leido"
@@ -19059,6 +19863,30 @@
           "solo-enlace",
           "es del ejercicio 2021; el banco guarda el texto desde 2025"
         ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//Presupuesto%20de%20Egresos%202016_12.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2016; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//Presupuesto%20de%20Egresos%202016_13.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2016; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//Presupuesto%20de%20Egresos%202017_12.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2017; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//Presupuesto%20de%20Egresos%202017_14.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2017; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//Presupuesto%20de%20Egresos%202018_8.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2018; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//Presupuesto%20de%20Egresos%202018_9.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2018; el banco guarda el texto desde 2025"
+        ],
         "https://transparencia.info.jalisco.gob.mx/sites/default/files//Presupuesto%20de%20Egresos%202019%20Aprobaci%C3%B3n.pdf": [
           "solo-enlace",
           "es del ejercicio 2019; el banco guarda el texto desde 2025"
@@ -19107,10 +19935,10 @@
         "web": "http://tuxcacuesco.gob.mx/index.html",
         "transparencia": "http://tuxcacuesco.gob.mx/transparencia.html",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 2,
         "estado": "sin-respuesta",
-        "detalle": "sin documentos legibles: el portal arma su contenido con JavaScript o no lo publica"
+        "detalle": "HTTPError: HTTP Error 404: Not Found"
       },
       "normas": {},
       "descartados": {}
@@ -19121,7 +19949,7 @@
         "web": "http://www.tuxcueca.gob.mx/",
         "transparencia": "http://transparencia.tuxcueca.gob.mx/",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 12,
         "incrustado": "https://www.tuxcueca.gob.mx/transparencia/consultas-p%C3%BAblicas",
         "estado": "leido",
@@ -19203,7 +20031,7 @@
         "web": "http://tuxpan-jal.gob.mx/2018/",
         "transparencia": "http://tuxpan-jal.gob.mx/2018/articulo-8/",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 9,
         "estado": "leido"
       },
@@ -19350,7 +20178,7 @@
         "web": "http://www.uniondesanantonio.gob.mx/",
         "transparencia": "http://www.uniondesanantonio.gob.mx/articulo8.html",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 10,
         "estado": "leido"
       },
@@ -19465,10 +20293,9 @@
         "web": "http://uniondetula.gob.mx/",
         "transparencia": "http://uniondetula.gob.mx/transparencia/",
         "anterior": "",
-        "revisado": "2026-12-28",
-        "paginas": 0,
-        "estado": "sin-respuesta",
-        "detalle": "URLError: <urlopen error timed out>",
+        "revisado": "2026-12-30",
+        "paginas": 70,
+        "estado": "leido",
         "ficha": 69
       },
       "normas": {
@@ -19617,9 +20444,26 @@
         "justicia-civica": {
           "estado": "texto",
           "source_id": "mun-union-de-tula-justicia-civica",
-          "origen": "ficha-estatal",
+          "origen": "portal",
           "anio": null,
-          "url": "https://transparencia.info.jalisco.gob.mx/sites/default/files//REGLAMENTO%20DE%20POLICIA%20Y%20BUEN%20GOBIERNO_3.pdf"
+          "url": "http://uniondetula.gob.mx/filetransparencia/Articulo_8/Fraccion_II/d/Reglamentos%20Municipales/SEGURIDAD%20PÚBLICA/REGLAMENTO%20DE%20POLICÍA%20Y%20BUEN%20GOBIERNO%20PARA%20EL%20MUNICIPIO%20DE%20UNIÓN%20DE%20TVLA%2C%20JALISCO.pdf",
+          "otros": [
+            {
+              "titulo": "Los bandos de policía y gobierno, reglamentos, decretos, acuerdos, circulares y demás disposiciones jurídicas expedidas por el ayuntamiento respectivo",
+              "url": "http://uniondetula.gob.mx/filetransparencia/Articulo_15/Fraccion_III/CIRCULARES%20Seguridad%20Publica/5.%20Circular%20081-DSP-2016.pdf",
+              "origen": "portal"
+            },
+            {
+              "titulo": "REGLAMENTO DE JUSTICIA CÍVICA DEL MUNICIPIO DE UNION DE TVLA, JALISCO",
+              "url": "http://uniondetula.gob.mx/filetransparencia/Articulo_8/Fraccion_II/d/Reglamentos%20Municipales/JUZGADO%20MUNICIPAL/REGLAMENTO%20DE%20JUSTICIA%20CÍVICA%20DEL%20MUNICIPIO%20DE%20UNION%20DE%20TVLA%2C%20JALISCO.pdf",
+              "origen": "portal"
+            },
+            {
+              "titulo": "REGLAMENTO DE POLICIA Y BUEN GOBIERNO 1",
+              "url": "http://uniondetula.gob.mx/filetransparencia/Articulo_15/Fraccion_III/REGLAMENTO%20DE%20POLICIA%20Y%20BUEN%20GOBIERNO_1.pdf",
+              "origen": "portal"
+            }
+          ]
         },
         "mercados": {
           "estado": "texto",
@@ -19651,11 +20495,11 @@
         },
         "plantilla": {
           "estado": "solo-enlace",
-          "origen": "ficha-estatal",
-          "anio": 2012,
-          "url": "https://transparencia.info.jalisco.gob.mx/sites/default/files//Plantilla%20de%20personal%20Seguridad%20Publica%202012-2015%20solo%20cargos_1.pdf",
-          "titulo": "Plantilla de personal Seguridad Publica 2012-2015 solo cargos",
-          "motivo": "es del ejercicio 2012; el banco guarda el texto desde 2025"
+          "origen": "portal",
+          "anio": 2024,
+          "url": "http://uniondetula.gob.mx/filetransparencia/Articulo_8/Fraccion_V/c/2024-2027/PLANTILLA%20DE%20PERSONAL%202024.pdf",
+          "titulo": "PLANTILLA DE PERSONAL 2024",
+          "motivo": "es del ejercicio 2024; el banco guarda el texto desde 2025"
         },
         "presupuesto-egresos": {
           "estado": "texto",
@@ -19687,6 +20531,15 @@
         }
       },
       "descartados": {
+        "http://uniondetula.gob.mx/filetransparencia/Articulo_15/Fraccion_III/CIRCULARES%20Seguridad%20Publica/1.%20Circular%20024-DSP-2015.pdf": [
+          "solo-enlace",
+          "escaneado ilegible para el OCR"
+        ],
+        "http://uniondetula.gob.mx/filetransparencia/Articulo_15/Fraccion_III/CIRCULARES%20Seguridad%20Publica/2.%20Circular%20038-DSP-2015.pdf": [
+          "descartado",
+          "el texto no trata la materia del titulo",
+          "justicia-civica"
+        ],
         "http://uniondetula.gob.mx/filetransparencia/Articulo_15/Fraccion_III/CIRCULARES%20Seguridad%20Publica/3.%20Circular%20066-DSP-2015.pdf": [
           "solo-enlace",
           "escaneado ilegible para el OCR"
@@ -19727,10 +20580,9 @@
         "web": "http://valledeguadalupe.gob.mx/sitevgpe/inicio/",
         "transparencia": "http://valledeguadalupe.gob.mx/sitevgpe/transparencia/",
         "anterior": "",
-        "revisado": "2026-12-28",
-        "paginas": 2,
-        "estado": "sin-respuesta",
-        "detalle": "sin documentos legibles: el portal arma su contenido con JavaScript o no lo publica"
+        "revisado": "2026-12-30",
+        "paginas": 23,
+        "estado": "leido"
       },
       "normas": {
         "adquisiciones": {
@@ -19875,6 +20727,18 @@
           "solo-enlace",
           "contiene datos personales"
         ],
+        "https://valledeguadalupe.gob.mx/sitevgpe/data/Dependencias/OficialiaMayor/Plantilla/2021/PLANTILLA%20DE%20PERSONAL%20DICIEMBRE%202021.xlsx": [
+          "solo-enlace",
+          "es del ejercicio 2021; el banco guarda el texto desde 2025"
+        ],
+        "https://valledeguadalupe.gob.mx/sitevgpe/data/Dependencias/OficialiaMayor/Plantilla/2022/PLANTILLA%20DE%20PERSONAL%20FINAL%20DICIEMBRE%202022.xlsx": [
+          "solo-enlace",
+          "es del ejercicio 2022; el banco guarda el texto desde 2025"
+        ],
+        "https://valledeguadalupe.gob.mx/sitevgpe/data/Dependencias/OficialiaMayor/Plantilla/2023/PLANTILLA%20DE%20PERSONAL%20FINAL%20DICIEMBRE%202023.xlsx": [
+          "solo-enlace",
+          "es del ejercicio 2023; el banco guarda el texto desde 2025"
+        ],
         "https://valledeguadalupe.gob.mx/sitevgpe/data/Dependencias/OficialiaMayor/Plantilla/2024/PLANTILLA%20DE%20PERSONAL%20Diciembre%20%20FINAL%202024.xlsx": [
           "solo-enlace",
           "es del ejercicio 2024; el banco guarda el texto desde 2025"
@@ -19892,10 +20756,9 @@
         "web": "http://www.valledejuarezjalisco.gob.mx/",
         "transparencia": "http://www.valledejuarezjalisco.gob.mx/art8.html",
         "anterior": "",
-        "revisado": "2026-12-28",
-        "paginas": 0,
-        "estado": "sin-respuesta",
-        "detalle": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+        "revisado": "2026-12-30",
+        "paginas": 3,
+        "estado": "leido"
       },
       "normas": {
         "adquisiciones": {
@@ -20022,6 +20885,14 @@
           "solo-enlace",
           "escaneado ilegible para el OCR"
         ],
+        "https://www.apiservice.mx/sot-valle/api/es-MX/obligacionDets/GetFileObligacionDet/57/10": [
+          "solo-enlace",
+          "es del ejercicio 2017; el banco guarda el texto desde 2025"
+        ],
+        "https://www.apiservice.mx/sot-valle/api/es-MX/obligacionDets/GetFileObligacionDet/57/11": [
+          "solo-enlace",
+          "es del ejercicio 2018; el banco guarda el texto desde 2025"
+        ],
         "https://www.apiservice.mx/sot-valle/api/es-MX/obligacionDets/GetFileObligacionDet/57/12": [
           "solo-enlace",
           "es del ejercicio 2019; el banco guarda el texto desde 2025"
@@ -20033,6 +20904,10 @@
         "https://www.apiservice.mx/sot-valle/api/es-MX/obligacionDets/GetFileObligacionDet/57/14": [
           "solo-enlace",
           "es del ejercicio 2021; el banco guarda el texto desde 2025"
+        ],
+        "https://www.apiservice.mx/sot-valle/api/es-MX/obligacionDets/GetFileObligacionDet/57/9": [
+          "solo-enlace",
+          "es del ejercicio 2016; el banco guarda el texto desde 2025"
         ]
       }
     },
@@ -20042,9 +20917,10 @@
         "web": "http://www.villacorona.gob.mx/",
         "transparencia": "http://www.villacorona.gob.mx/transparencia/",
         "anterior": "",
-        "revisado": "2026-12-28",
-        "paginas": 70,
-        "estado": "leido"
+        "revisado": "2026-12-30",
+        "paginas": 0,
+        "estado": "sin-respuesta",
+        "detalle": "HTTPError: HTTP Error 522: <none>"
       },
       "normas": {
         "agua": {
@@ -20222,7 +21098,7 @@
         "web": "https://villaguerrerojal.com.mx/",
         "transparencia": "https://villaguerrerojal.com.mx/transparencia/",
         "anterior": "http://transparencia.info.jalisco.gob.mx/transparencia/municipio/70",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 0,
         "estado": "sin-respuesta",
         "detalle": "HTTPError: HTTP Error 404: Not Found",
@@ -20265,6 +21141,10 @@
           "solo-enlace",
           "es del ejercicio 2019; el banco guarda el texto desde 2025"
         ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//D.1.7%20Presupuesto%20de%20egresos%20aprobado_1.pdf": [
+          "solo-enlace",
+          "tabla escaneada: el OCR confunde los importes"
+        ],
         "https://transparencia.info.jalisco.gob.mx/sites/default/files//D.3.4%20PRESUPUESTO%20DE%20EGRESOS%20COG_1.pdf": [
           "descartado",
           "es el estado analitico del ejercicio, no el presupuesto aprobado"
@@ -20297,7 +21177,7 @@
         "web": "https://www.villahidalgo.gob.mx/",
         "transparencia": "https://www.villahidalgo.gob.mx/unidaddetransparencia",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 65,
         "estado": "leido"
       },
@@ -20534,6 +21414,10 @@
           "solo-enlace",
           "escaneado ilegible para el OCR"
         ],
+        "https://drive.google.com/file/d/1-EbzXMXYNKQ-c4yZg8sCzom1AIyTJ2uM/view": [
+          "solo-enlace",
+          "es del ejercicio 2015; el banco guarda el texto desde 2025"
+        ],
         "https://drive.google.com/file/d/10g0IoH94h-_np8Lnx-lmQ8Jey_k9Zx55/view?usp=drive_link": [
           "solo-enlace",
           "alojado en Google Drive, que no permite la descarga automatica"
@@ -20542,9 +21426,17 @@
           "solo-enlace",
           "alojado en Google Drive, que no permite la descarga automatica"
         ],
+        "https://drive.google.com/file/d/19FKPB9Ii8Bsi-XaRDC3aGdcCflyNu-nn/view?usp=sharing": [
+          "solo-enlace",
+          "es del ejercicio 2024; el banco guarda el texto desde 2025"
+        ],
         "https://drive.google.com/file/d/1CHykjTz7CRG0iD9ie7Jvk0n5qxrk698G/view?usp=sharing": [
           "solo-enlace",
           "es del ejercicio 2020; el banco guarda el texto desde 2025"
+        ],
+        "https://drive.google.com/file/d/1CaRi7aiNx7sf1xm3Ry9_ki1yOnwZf2NN/view?usp=sharing": [
+          "solo-enlace",
+          "es del ejercicio 2024; el banco guarda el texto desde 2025"
         ],
         "https://drive.google.com/file/d/1EZcqaDzBQ1sMXTdxTlxlkGHv7nieqT0J/view?usp=sharing": [
           "solo-enlace",
@@ -20569,6 +21461,10 @@
         "https://drive.google.com/file/d/1PYWrFOFKsyAL-uUZGSfWRKwTMpJUy4kK/view?usp=sharing": [
           "solo-enlace",
           "alojado en Google Drive, que no permite la descarga automatica"
+        ],
+        "https://drive.google.com/file/d/1QRN7r_0QslUcqeNx18jlP8kGrJTkT8PH/view?usp=sharing": [
+          "solo-enlace",
+          "es del ejercicio 2024; el banco guarda el texto desde 2025"
         ],
         "https://drive.google.com/file/d/1WxuH81C9bGXqVdN1kfJnwVRzw1kR2SP4/view?usp=sharing": [
           "solo-enlace",
@@ -20614,6 +21510,10 @@
           "solo-enlace",
           "es del ejercicio 2024; el banco guarda el texto desde 2025"
         ],
+        "https://drive.google.com/open?id=1-0RLl5-KEva8Ejntsfg0uzoptgMzkZn1": [
+          "solo-enlace",
+          "es del ejercicio 2015; el banco guarda el texto desde 2025"
+        ],
         "https://drive.google.com/open?id=103YzkdiSQ0dZP7eIPvyF21v22j8xZ3wJ": [
           "solo-enlace",
           "alojado en Google Drive, que no permite la descarga automatica"
@@ -20645,6 +21545,10 @@
         "https://drive.google.com/open?id=1DqipNZ675XzNnUHU44BSsE3nV0Yw06f7": [
           "solo-enlace",
           "alojado en Google Drive, que no permite la descarga automatica"
+        ],
+        "https://drive.google.com/open?id=1DwpLnt484GGVp2Ehvq0Ey7D9Ou2CA7xj": [
+          "solo-enlace",
+          "es del ejercicio 2015; el banco guarda el texto desde 2025"
         ],
         "https://drive.google.com/open?id=1EuJCv_4NhomC9iEWP1pYCcBlgqlnr7Pp": [
           "solo-enlace",
@@ -20722,7 +21626,7 @@
         "web": "https://villapurificacion.gob.mx/",
         "transparencia": "https://villapurificacion.gob.mx/municipio/transparencias/#articulos",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 3,
         "estado": "leido"
       },
@@ -20894,6 +21798,18 @@
           "solo-enlace",
           "es del ejercicio 2023; el banco guarda el texto desde 2025"
         ],
+        "https://app-sapumu.sfo2.digitaloceanspaces.com/villapurificacion/content/2026/11/29513/qIWlALadBi.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2017; el banco guarda el texto desde 2025"
+        ],
+        "https://app-sapumu.sfo2.digitaloceanspaces.com/villapurificacion/content/2026/11/29514/lSlla9faw6.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2016; el banco guarda el texto desde 2025"
+        ],
+        "https://app-sapumu.sfo2.digitaloceanspaces.com/villapurificacion/content/2026/11/29515/snL9niWm3p.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2019; el banco guarda el texto desde 2025"
+        ],
         "https://app-sapumu.sfo2.digitaloceanspaces.com/villapurificacion/content/2026/11/29517/KoyKmL87V9.pdf": [
           "solo-enlace",
           "es del ejercicio 2021; el banco guarda el texto desde 2025"
@@ -20918,7 +21834,7 @@
         "web": "http://www.yahualica.gob.mx/",
         "transparencia": "",
         "anterior": "https://transparencia.info.jalisco.gob.mx/transparencia/municipio/301",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 15,
         "ficha": 301,
         "estado": "leido"
@@ -21181,6 +22097,10 @@
         }
       },
       "descartados": {
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//Aprovaci%C3%B3n%20del%20Presupuesto%20de%20Egresos%202018.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2018; el banco guarda el texto desde 2025"
+        ],
         "https://transparencia.info.jalisco.gob.mx/sites/default/files//PRESUPUESTO%202019_1.xlsx": [
           "solo-enlace",
           "es del ejercicio 2019; el banco guarda el texto desde 2025"
@@ -21196,6 +22116,10 @@
         "https://transparencia.info.jalisco.gob.mx/sites/default/files//PRESUPUESTO%202019_6.xlsx": [
           "solo-enlace",
           "es del ejercicio 2019; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//Presupuesto%20anual%20asignado%20%202018.xlsx": [
+          "solo-enlace",
+          "es del ejercicio 2018; el banco guarda el texto desde 2025"
         ],
         "https://transparencia.info.jalisco.gob.mx/sites/default/files//Presupuesto%20anual%20asignado%202019.xlsx": [
           "solo-enlace",
@@ -21229,9 +22153,25 @@
           "solo-enlace",
           "es del ejercicio 2021; el banco guarda el texto desde 2025"
         ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//Punto%20Certificado%20Para%20presupuesto%20de%20egresos%202017.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2017; el banco guarda el texto desde 2025"
+        ],
         "https://transparencia.info.jalisco.gob.mx/sites/default/files//Reglamento%20de%20las%20Condiciones%20Generales%20de%20Trabajo%20%28Firmado%2019-12-2014%29_10_1.pdf": [
           "descartado",
           "el texto no nombra al municipio"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//presupuesto%20egresos%202014%20.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2014; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//presupuesto%20egresos%202014%20_0.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2014; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//presupuesto%20egresos%202014%20_1.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2014; el banco guarda el texto desde 2025"
         ],
         "https://transparencia.info.jalisco.gob.mx:443/sites/default/files/plantilla_4.pdf": [
           "solo-enlace",
@@ -21249,10 +22189,9 @@
         "web": "https://zacoalcodetorres.gob.mx/",
         "transparencia": "https://zacoalcodetorres.gob.mx/transparencia/",
         "anterior": "",
-        "revisado": "2026-12-28",
-        "paginas": 0,
-        "estado": "sin-respuesta",
-        "detalle": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+        "revisado": "2026-12-30",
+        "paginas": 1,
+        "estado": "leido"
       },
       "normas": {
         "adquisiciones": {
@@ -21296,14 +22235,6 @@
               "origen": "portal"
             }
           ]
-        },
-        "condiciones-trabajo": {
-          "estado": "solo-enlace",
-          "origen": "portal",
-          "anio": null,
-          "url": "https://drive.google.com/drive/folders/18_ZN9h2eb6LfelAegQz-VlU7qecBa4f5",
-          "titulo": "X. Las condiciones generales de trabajo, contratos o convenios que regulen las relaciones laborales del personal de base o de confianza, así como los recursos públicos económicos, en especie o donativos, que sean entrega",
-          "motivo": "alojado en Google Drive, que no permite la descarga automatica"
         },
         "contraloria": {
           "estado": "texto",
@@ -21387,22 +22318,6 @@
           "anio": 2022,
           "url": "https://zacoalcodetorres.gob.mx/wp-content/uploads/2022/01/REGLAMENTO-DE-PANTEONES-SECRETARIA.docx"
         },
-        "plantilla": {
-          "estado": "solo-enlace",
-          "origen": "portal",
-          "anio": 2024,
-          "url": "https://zacoalcodetorres.gob.mx/wp-content/uploads/2024/02/PLANTILLA-2024.pdf",
-          "titulo": "Plantillas del Personal 2024",
-          "motivo": "es del ejercicio 2024; el banco guarda el texto desde 2025"
-        },
-        "presupuesto-egresos": {
-          "estado": "solo-enlace",
-          "origen": "portal",
-          "anio": 2025,
-          "url": "https://zacoalcodetorres.gob.mx/wp-content/uploads/2025/09/fraccion-V-INCISO-A-Partida-Presupuesto-de-Egresos-2025.pdf",
-          "titulo": "PARTIDA PRESUPUESTO DE EGRESOS 2025",
-          "motivo": "tabla escaneada: el OCR confunde los importes"
-        },
         "rastro": {
           "estado": "texto",
           "source_id": "mun-zacoalco-de-torres-rastro",
@@ -21459,7 +22374,7 @@
         "web": "https://www.zapopan.gob.mx/v3/",
         "transparencia": "https://www.zapopan.gob.mx/transparencia/",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 70,
         "estado": "leido"
       },
@@ -21696,15 +22611,10 @@
         "interior-ayuntamiento": {
           "estado": "texto",
           "source_id": "mun-zapopan-interior-ayuntamiento",
-          "origen": "compendio-federal",
-          "anio": null,
-          "url": "http://www.ordenjuridico.gob.mx/./Estatal/JALISCO/Municipios/Zapopan/ZPPReg30.pdf",
+          "origen": "portal",
+          "anio": 2026,
+          "url": "https://servicios.zapopan.gob.mx:8000/wwwportal/publicfiles/descargasEnlaces/09-2026/Reglamento%20del%20Ayuntamiento%20de%20Zapopan%2C%20Jalisco._0.pdf",
           "otros": [
-            {
-              "titulo": "Reglamento del Ayuntamiento de Zapopan, Jalisco.",
-              "url": "https://servicios.zapopan.gob.mx:8000/wwwportal/publicfiles/descargasEnlaces/09-2026/Reglamento%20del%20Ayuntamiento%20de%20Zapopan%2C%20Jalisco._0.pdf",
-              "origen": "portal"
-            },
             {
               "titulo": "Se Aprueban Reformas y Adiciones a los Artículos 19, 36 y 37 del Reglamento del Ayuntamiento de Zapopan, Jalisco. Adjuntos:",
               "url": "https://servicios.zapopan.gob.mx:8000/wwwportal/publicfiles/2024-01/Gaceta%20Vol.%20XXX%20No.%20259_opt.pdf",
@@ -21723,6 +22633,11 @@
             {
               "titulo": "Se aprueban reformas y adiciones a los Artículos 13 y 15 del Reglamento Interno del Ayuntamiento y la Administración Pública Municipal de Zapopan, Jalisco. Adjuntos:",
               "url": "https://servicios.zapopan.gob.mx:8000/wwwportal/publicfiles/2022-05/Vol.%20XIV%20No.%2036.pdf",
+              "origen": "portal"
+            },
+            {
+              "titulo": "Reglamento Interno del Ayuntamiento y la Administración Pública Municipal de Zapopan, Jalisco.",
+              "url": "https://servicios.zapopan.gob.mx:8000/wwwportal/publicfiles/descargasEnlaces/Reglamento-Interno-del-Ayuntamiento-y-la-Administraci%C3%B3n-P%C3%BAblica-Municipal-de-Zapopan-Jalisco.pdf",
               "origen": "portal"
             }
           ]
@@ -21914,6 +22829,18 @@
         }
       },
       "descartados": {
+        "https://servicios.zapopan.gob.mx:8000/wwwportal/publicfiles/2021-01/Gaceta%20Vol.%20XXVIII%20No.%201_TIV_opt%20%281%29.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2021; el banco guarda el texto desde 2025"
+        ],
+        "https://servicios.zapopan.gob.mx:8000/wwwportal/publicfiles/2022-02/Gaceta%20Vol.%20XXVIII%20No%20138%20Tomo%20I.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2022; el banco guarda el texto desde 2025"
+        ],
+        "https://servicios.zapopan.gob.mx:8000/wwwportal/publicfiles/2022-02/Gaceta%20Vol.%20XXVIII%20No%20138%20Tomo%20II%20Bis_opt.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2022; el banco guarda el texto desde 2025"
+        ],
         "https://servicios.zapopan.gob.mx:8000/wwwportal/publicfiles/2022-02/Gaceta%20Vol.%20XXVIII%20No%20138%20Tomo%20III_opt.pdf": [
           "solo-enlace",
           "es del ejercicio 2022; el banco guarda el texto desde 2025"
@@ -21962,10 +22889,9 @@
         "web": "http://www.zapotiltic.gob.mx/",
         "transparencia": "http://www.zapotiltic.gob.mx/ley-transparencia/articulo-8-informacion-fundamental.html",
         "anterior": "",
-        "revisado": "2026-12-28",
-        "paginas": 0,
-        "estado": "sin-respuesta",
-        "detalle": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+        "revisado": "2026-12-30",
+        "paginas": 3,
+        "estado": "leido"
       },
       "normas": {
         "agua": {
@@ -22098,6 +23024,18 @@
         "https://www.apiservice.mx/sot-zapotiltic/api/es-MX/obligacionDets/GetFileObligacionDet/61/3": [
           "solo-enlace",
           "es del ejercicio 2024; el banco guarda el texto desde 2025"
+        ],
+        "https://www.apiservice.mx/sot-zapotiltic/api/es-MX/obligacionDets/GetFileObligacionDet/61/4": [
+          "solo-enlace",
+          "es del ejercicio 2019; el banco guarda el texto desde 2025"
+        ],
+        "https://www.apiservice.mx/sot-zapotiltic/api/es-MX/obligacionDets/GetFileObligacionDet/61/5": [
+          "solo-enlace",
+          "es del ejercicio 2020; el banco guarda el texto desde 2025"
+        ],
+        "https://www.apiservice.mx/sot-zapotiltic/api/es-MX/obligacionDets/GetFileObligacionDet/61/6": [
+          "solo-enlace",
+          "es del ejercicio 2021; el banco guarda el texto desde 2025"
         ]
       }
     },
@@ -22107,7 +23045,7 @@
         "web": "https://zapotitlandevadillo.gob.mx/",
         "transparencia": "https://zapotitlandevadillo.gob.mx/transparen",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 2,
         "estado": "leido"
       },
@@ -22176,7 +23114,7 @@
         "web": "http://zapotlandelrey.jalisco.gob.mx/",
         "transparencia": "",
         "anterior": "https://transparencia.info.jalisco.gob.mx/transparencia/municipio/263",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 0,
         "estado": "sin-respuesta",
         "detalle": "HTTPError: HTTP Error 500: Internal Server Error",
@@ -22239,6 +23177,10 @@
           "solo-enlace",
           "es del ejercicio 2016; el banco guarda el texto desde 2025"
         ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//Plantilla%20del%20Personal%20-%20Febrero%202016_0.XLS": [
+          "solo-enlace",
+          "es del ejercicio 2016; el banco guarda el texto desde 2025"
+        ],
         "https://transparencia.info.jalisco.gob.mx/sites/default/files//Plantilla%20del%20Personal%20-%20Marzo%20a%20Abril%202016.XLS": [
           "solo-enlace",
           "es del ejercicio 2016; el banco guarda el texto desde 2025"
@@ -22258,6 +23200,14 @@
         "https://transparencia.info.jalisco.gob.mx/sites/default/files//Plantilla%20del%20Personal%20-%20Septiembre%202016.xlsx": [
           "solo-enlace",
           "es del ejercicio 2016; el banco guarda el texto desde 2025"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//Plantilla%20del%20Personal.XLS": [
+          "solo-enlace",
+          "formato de Office anterior a 2007"
+        ],
+        "https://transparencia.info.jalisco.gob.mx/sites/default/files//Plantilla%20del%20Personal_0.XLS": [
+          "solo-enlace",
+          "formato de Office anterior a 2007"
         ],
         "https://transparencia.info.jalisco.gob.mx/sites/default/files//Reglamento%20de%20Seguridad%20Publica%20Municipal_0.pdf": [
           "descartado",
@@ -22287,7 +23237,7 @@
         "web": "http://www.ciudadguzman.gob.mx/",
         "transparencia": "http://www.ciudadguzman.gob.mx/#transparencia",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 70,
         "estado": "leido"
       },
@@ -22488,6 +23438,14 @@
         }
       },
       "descartados": {
+        "http://ciudadguzman.gob.mx/Documentos/Paginas/6ca64221-310d-43a9-bf47-f15f4766615a/1_dictamen-autorizado-de-presupuesto-de-egresos-2025.pdf": [
+          "solo-enlace",
+          "tabla escaneada: el OCR confunde los importes"
+        ],
+        "http://ciudadguzman.gob.mx/Documentos/Paginas/6ca64221-310d-43a9-bf47-f15f4766615a/3_presupuesto-de-egresos--gaseta2025.pdf": [
+          "solo-enlace",
+          "tabla escaneada: el OCR confunde los importes"
+        ],
         "http://ciudadguzman.gob.mx/Documentos/Paginas/6ca64221-310d-43a9-bf47-f15f4766615a/gaceta.pdf": [
           "solo-enlace",
           "tabla escaneada: el OCR confunde los importes"
@@ -22512,6 +23470,10 @@
           "solo-enlace",
           "tabla escaneada: el OCR confunde los importes"
         ],
+        "http://www.ciudadguzman.gob.mx/Documentos/Paginas/6ca64221-310d-43a9-bf47-f15f4766615a/sesion-n%C2%BA-76-presupuesto.pdf": [
+          "solo-enlace",
+          "es del ejercicio 2024; el banco guarda el texto desde 2025"
+        ],
         "http://www.ciudadguzman.gob.mx/Documentos/Paginas/OFICIO%20MANUALES%202016.pdf": [
           "solo-enlace",
           "escaneado ilegible para el OCR"
@@ -22524,7 +23486,7 @@
         "web": "https://zapotlanejo.gob.mx/2016/",
         "transparencia": "https://zapotlanejo.gob.mx/2016/menu/transparencia",
         "anterior": "",
-        "revisado": "2026-12-28",
+        "revisado": "2026-12-30",
         "paginas": 70,
         "estado": "leido"
       },
@@ -22691,6 +23653,10 @@
           "solo-enlace",
           "escaneado ilegible para el OCR"
         ],
+        "https://zapotlanejo.gob.mx/transparencia/archivos/Copia%20de%20PLANTILLA%20DE%20PERSONAL_AGO_2019.xlsx": [
+          "solo-enlace",
+          "es del ejercicio 2019; el banco guarda el texto desde 2025"
+        ],
         "https://zapotlanejo.gob.mx/transparencia/archivos/Notificacion%20acuerdos%2030.pdf": [
           "descartado",
           "el texto no trata la materia del titulo",
@@ -22714,6 +23680,14 @@
         "https://zapotlanejo.gob.mx/transparencia/archivos/PLANTILLA DE PERSONAL_ene_2019.xlsx": [
           "solo-enlace",
           "es del ejercicio 2019; el banco guarda el texto desde 2025"
+        ],
+        "https://zapotlanejo.gob.mx/transparencia/archivos/Plantilla 2015 - 2018.xlsx": [
+          "solo-enlace",
+          "es del ejercicio 2017; el banco guarda el texto desde 2025"
+        ],
+        "https://zapotlanejo.gob.mx/transparencia/archivos/Plantilla%20de%20Personal%202016.xlsx": [
+          "solo-enlace",
+          "es del ejercicio 2016; el banco guarda el texto desde 2025"
         ]
       }
     }
@@ -22964,5 +23938,5 @@
       ]
     }
   },
-  "ultima_verificacion": "2026-12-28"
+  "ultima_verificacion": "2026-12-30"
 }

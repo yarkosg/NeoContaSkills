@@ -1,985 +1,1052 @@
 ---
 source_id: mun-acatlan-de-juarez-justicia-civica
-title: "Reglamento de Policía y Buen Gobierno (Municipio de Acatlán de Juárez, Jalisco)"
+title: "Los bandos de policía y gobierno (Municipio de Acatlán de Juárez, Jalisco)"
 scope: jalisco
 category: municipio-acatlan-de-juarez
 pillars: pilar-02,pilar-06
 authority: "Ayuntamiento de Acatlán de Juárez"
-url: http://www.ordenjuridico.gob.mx/./Estatal/JALISCO/Municipios/Acatlan/AcaReg01.pdf
-retrieved_at: 2026-12-27T21:11:57Z
-sha256: 8916c72252021b7033f9729048d83b3ea28e23233fd1745b130213ecdeba6f74
-pages: 25
+url: https://acatlandejuarez.gob.mx/docs_trans/reglamentos/1-0-14.pdf
+retrieved_at: 2026-12-30T17:26:47Z
+sha256: 7582697ab85dbfe05a4ddeff800a28a33f3bce8079f53f9a6d01780b58744d26
+pages: 29
 ---
 
-# Reglamento de Policía y Buen Gobierno (Municipio de Acatlán de Juárez, Jalisco)
+# Los bandos de policía y gobierno (Municipio de Acatlán de Juárez, Jalisco)
 
-- **Fuente oficial:** http://www.ordenjuridico.gob.mx/./Estatal/JALISCO/Municipios/Acatlan/AcaReg01.pdf
+- **Fuente oficial:** https://acatlandejuarez.gob.mx/docs_trans/reglamentos/1-0-14.pdf
 - **Categoria:** `jalisco/municipio-acatlan-de-juarez`
 - **Pilares:** `pilar-02,pilar-06`
-- **Publicado en:** http://www.ordenjuridico.gob.mx/fichaOrdenamiento.php?idArchivo=34010&ambito=MUNICIPAL (Orden Jurídico Nacional, Secretaría de Gobernación)
+- **Publicado en:** https://acatlandejuarez.gob.mx/transparencia/articulo-15/ (portal del ayuntamiento)
 - **Año que indica la publicación:** no lo indica
 - **Vigencia no acreditada: es el documento que publica la fuente indicada. Confirma en la gaceta municipal si fue reformado o abrogado.**
+
+> [OCR: CONFIRMAR CIFRA EN LA IMAGEN OFICIAL] Texto leído por OCR de la imagen publicada.
 
 <!-- page: 1 -->
 ## Pagina 1
 
-EL REGLAMENTO DE POLICÍA Y BUEN GOBIERNO  
-   
-  
-El C. Dr. Martín Dávalos Gómez, Presidente Municipal del H. 
-Ayuntamiento Constitucional de Acatlán de Juárez, Jalisco, en 
-cumplimiento a lo dispuesto en el artículo 115 fracción II de la 
-Constitución Política de los Estados Unidos Mexicanos, en relación con el 
-artículo 77 fracción I de la Constitución Política del Estado de Jalisco, así 
-como los preceptos 37 Fracción II y IX, 40 y 41 de la Ley del Gobierno y 
-la Administración Pública Municipal del estado de Jalisco, a todos los 
-habitantes hago saber.  
-   
- 
-Que el Municipio de Acatlán de Juárez, Jalisco; en sesión 
-Ordinaria del Ayuntamiento celebrada el pasado día 29 de Mayo del 
-2002, ha tenido a bien dirigirme al presente:  
-ACUERDO  
-PRIMERO: Se aprueba por  UNANIMIDAD de los miembros del 
-Ayuntamiento, tanto en lo general así como en lo particular el 
-Reglamento de Policía y Buen Gobierno del Municipio de Acatlán de 
-Juárez, Jalisco.  
-TITULO PRIMERO  
- DISPOSICIONES GENERALES  
-ARTICULO 1.- Las disposiciones contenidas en este reglamento 
-son de observancia general e interés público y se expiden con 
-fundamento en lo previsto en la Constitución Política de los estados 
-Unidos Mexicanos en el artículo 115 fracción II, en la constitución 
-Política del Estado de Jalisco en el articulo 77 fracción I, y en la Ley 
-del Gobierno y la Administración Pública Municipal del Estado de 
-Jalisco en sus artículos 37 Fracción II y IX, 40 y 41  
-   
-ARTICULO 2.- Este Reglamento es obligatorio para las autoridades 
-municipales, los habitantes del propio municipio, así como para los 
-visitantes y transeúntes del mismo, sean nacionales o extranjeros.
+PE Si  “MUooiemo r0:;a para ti
+L  Acatlánde Juarez
+|  os
+2010-2012
+Gaceta
+-  Municipal
+Publicación oficial del H, Ayuntamiento de Acatlan de Juárez,  Jalisco
+Reglamento
+Ll]  y
+de Policía y
+Buen GobiLl  erno
+IIA  ESs
+Pidevn acaAtcaltalnánd edej uJausr5ez-gAob.mx  hoi eine  picandesecación. SECRETARIA GENERAL
 
 <!-- page: 2 -->
 ## Pagina 2
 
-ARTICULO 3.- El presente reglamento regirá en el municipio de 
-Acatlán de Juárez, Jalisco, y tiene por objeto:  
-   
-I.          Salvaguardar la integridad y derechos de las personas, así 
-como preservar el orden, la paz pública además de la libertad y las 
-buenas costumbres.  
-II.       Procurar una convivencia armónica entre sus habitantes  
-III.     Establecer las sanciones por las acciones u omisiones que 
-alteren el orden público y la tranquilidad de las personas en su 
-convivencia social.  
-IV.   Promover la participación vecinal y el desarrollo de una 
-cultura cívica, como elementos preventivos que propicien una 
-convivencia  armónica y pacifica en el municipio de Acatlán de 
-Juárez, Jalisco.  
-   
-ARTICULO 4.- El Orden y la Paz Pública estarán a cargo de las 
-autoridades municipales, quienes tomarán las medidas necesarias 
-para evitar que dicho Orden y Paz Pública se vean afectados.  
-CAPITULO II  
-DE LAS AUTORIDADES MUNICIPALES  
-ARTICULO 5.- Para efectos del presente reglamento se consideran 
-Autoridades competentes:  
-I.          EL AYUNTAMIENTO  
-II.       EL PRESIDENTE MUNICIPAL  
-III.     EL SECRETARIO GENERAL Y/0 SINDICO.  
-IV.   EL JUEZ MUNICIPAL  
-V.      EL DIRECTOR DE LA POLICIA PREVENTIVA MUNICIPAL  
-VI.   EL INSPECTOR DE REGLAMENTOS  
-VII. LOS DELEGADOS MUNICIPALES
+GACETA MUNICIPAL  A
+DIRECTORIO
+C. EDGAR SANTIAGO AVIÑA MEJIA
+PRESIDENTE MUNICIPAL
+LIC. FRANCISCO JAVIER GUTIERREZ DE JESUS
+SECRETARIO GENERAL
+La Gaceta Municipal se elaboró en las oficinas de la Secretaria Genaral, en el Palacio de
+Gobierno ubicado en el Portal de López Cotilla * 11, Acallán de Juárez, Jalisco.
+Tel: (387) 772 0505, 772 0004, 772 0128
+E —————  E  RN E E  l
+Reglamentdoe Policiay Buer. Gobierno del Municipio de Scalién de Juárez. Jal  :
 
 <!-- page: 3 -->
 ## Pagina 3
 
-VIII.                     LOS AGENTES MUNICIPALES.  
-   
-ARTICULO 6.- El Presidente Municipal tiene las siguientes 
-atribuciones de:  
-   
-I.          Condonar la multa impuesta al infractor de acuerdo con las 
-condiciones socioeconómicas del infractor y a la gravedad de la 
-infracción, conforme a la atribución estipulada en el Articulo 22 
-fracción III, de Ley de Hacienda Municipal del Estado de Jalisco.  
-II.       Ordenar la publicación de bando de policía y buen gobierno, 
-reglamentos, 
-circulares 
-y 
-disposiciones 
-administrativas 
-de 
-observancia general que expida el Ayuntamiento, cumplirlos y 
-hacerlos cumplir.  
-III.     Cuidar el buen estado y mejoramiento de los bienes que 
-integran el patrimonio municipal.  
-IV.   Auxiliar a las autoridades federales, estatales y municipales 
-en la aplicación y cumplimiento de las disposiciones de la 
-Constitución de los Estados Unidos Mexicanos, La Constitución 
-Política del Estado de Jalisco y Reglamentos Municipales.  
-   
-ARTICULO 7.- Al Secretario y/o sindico le corresponde:  
-I.          Acatar las ordenes del Ayuntamiento.  
-II.       Los demás que le confieran otros ordenamientos.  
-   
-ARTICULO 8.- Son atribuciones de los jueces municipales:  
-I.          Conocer, calificar e imponer las sanciones administrativas 
-municipales que procedan por faltas o infracciones a los 
-ordenamiento municipales, excepto las de carácter fiscal.  
-II.       Conciliar a los vecinos de su adscripción en los conflictos que 
-no sean constitutivos de delito, ni de la competencia de los órganos 
-judiciales o de otras autoridades.
+GACETA MUNICIPAL
+2 A  A A
+Aeglamonte de Policía y Buen Gobierno dol Municipio de Acallán de Juárez. Jal
 
 <!-- page: 4 -->
 ## Pagina 4
 
-III.     Llevar un libro de actuaciones y dar cuenta al Ayuntamiento 
-del desempeño de sus funciones; y  
-IV.   Las demás  que le atribuyan el reglamento de Gobierno y la 
-Administración Pública municipal y los ordenamientos municipales 
-aplicables.  
-   
-ARTICULO 9.- Al Director de la Policía Preventiva Municipal a 
-través de sus elementos le corresponde:  
-I.          Prevenir la comisión de infracciones, mantener la seguridad y 
-el orden publico y la tranquilidad de las personas.  
-II.       Notificar los citatorios emitidos por el Presidente Municipal, el 
-Secretario y/o Sindico, y Juez Municipal.  
-III.     Supervisar y evaluar el desempeño de sus elementos en la 
-aplicación del presente reglamento, considerando el intercambio de 
-información con las autoridades correspondientes.  
-IV.   Incluir en los Programas de formación policial la materia de 
-Justicia Municipal.  
-   
-ARTICULO 10.- Para los efectos de este Reglamento se entiende 
-como Infracción Administrativa, que es el acto u omisión que afecta 
-la integridad y los derechos de las personas. Así como las 
-libertades, el orden y la paz pública, sancionados por la 
-reglamentación vigente cuando se manifiesta en:  
-I.         Lugares Públicos de uso común o de libre transito como 
-plazas, calles, avenidas, pasos a desnivel, vía terrestre de 
-comunicación, paseos, jardines, parques y áreas verdes.  
-II.       Sitios de acceso público como mercados, centros recreativos, 
-deportivos o espectaculares.  
-III.    Inmuebles públicos.  
-IV.   Vehículos destinados al servicio público de transporte.  
-V.     Inmuebles de propiedad particular en lo referente a la emisión 
-de ruidos de humo y olores.
+GACETA MUNICIPAL
+E > y
+REGLAMENTO DE
+POLICIA
+BUEN GOBIERNO DEL
+MUNICIPIO DE ACATLÁN
+DE JUÁREZ, JALISCO.
 
 <!-- page: 5 -->
 ## Pagina 5
 
-VI.   Plazas, áreas verdes, deportivas, jardines, senderos, calles, 
-áreas deportivas de recreo y esparcimiento que formen parte de los 
-inmuebles sujetos al régimen de propiedad en condominio, 
-conforme a lo dispuesto por el Código Civil en el Estado de Jalisco.  
-   
-ARTICULO II.- Son responsabilidades de las infracciones, las personas 
-que lleven a cabo acciones u omisiones que alteren el orden público, la 
-seguridad pública o la tranquilidad de las personas.  
-CAPITULO III  
-DE LAS INFRACCIONES Y DE LAS SANCIONES  
-ARTICULO 12.- Para efectos del presente Reglamento, las 
-Infracciones o faltas son:  
-   
-I.           A las libertades, al orden y paz pública.  
-II.         A la moral pública y a la convivencia social.  
-III.       A la prestación de servicios públicos municipales y bienes de 
-propiedad municipal.  
-    IV.  A la ecología y a la salud.  
-CAPITULO IV  
-DE LAS FALTAS A LAS LIBERTADES, AL ORDEN Y PAZ 
-PÚBLICA.  
-ARTICULO 13.- Se consideran faltas a las libertades, al orden y paz 
-pública:  
-I.          
-Molestar 
-en 
-estado 
-de 
-ebriedad 
-o 
-bajo 
-tóxicos, 
-estupefacientes y sustancias psicotrópicas a las personas.  
-II.       Causar ruidos o sonidos que afecten la tranquilidad de la 
-ciudadanía.  
-III.     Molestar o causar daño a las personas o a sus bienes.
+l  GACETA MUNICIPAL
+Al margen un sello que dice: H. Ayuntamiento Acatlán de Juárez 2010-2072, Secretaria
+General del H. Ayuntamiento Acatlán de Juárez, Jalisco, Estados Unidos Mexicanos,
+Edgar Santiago Aviña Mejía, Presidente Municipal del A. Ayuntamiento de Acatlán de Juárez,
+Jalisco, a los habitantes del mismo hago saber, que por conducto de la Secretaria General
+de esta Entidad se me ha comunicado el siguiente:
+ACUERDO
+Único. 58 aprueba el Reglamento de Policía y Buen Gobierno del municinio de Acatlán de
+Juárez, Jalisco, para quedar como sigue:
+REGLAMENTO DE POLICÍA Y BUEN GOBIERNO
+DEL MUNICIPIO DE ACATLAN DE JUAREZ, JALISCO.
+CAPÍTULO |
+DISPOSICIONES GENERALES
+ARTÍCULO 1. Las disposiciones contenidas en este Reglamento son de observancia general
+e imerés público y se expide con fundamento en lo previsto en la Constitución Politica de
+los Estados Unidos Mexicanos, La Constitución Política del Estado de Jalisco, La Ley del
+Gobierno y la Administración Pública del Estado de Jalisco y sus Municipios así como en el
+Reglamento de la Administración Pública Municipal de Acatlán de Juárez, Jalisco.
+Este Reglamento es obligatorio para las Autoridades Municipales, los habitantes del propio
+Municipio. asi como para los visitantes y transeúntes del mismo, sean Nacionales 0
+Extranjeros.
+ARTÍCULO 2. El presente Reglamento regirá en el Municipio de Acatlán de Juárez y tiene
+parobjeto:
+|. Salvaguardar la imegridad y derechos de las personas, así como preservar las
+libertades. el orden y la paz públicos.
+Il. Procurar una convivencia armónica entre sus habitantes.
+1/1. Establecer las sanciones por las acciones u omisiones que alteren el orden público
+y la tranquilidad de las personas en su convivencia social.
+IV Promover la participación vecinal y el desarrollo de una cultura cívica, como
+elementos preventivos que propicien una convivencia armónica y pacifica en el
+Municipio de Acallán de Juárez;  y no
+4 A
+Reglamento de Policia y Buen Gobiamo dal Mun.cplo de Acallán de Jároz, dal,
 
 <!-- page: 6 -->
 ## Pagina 6
 
-IV.   Utilizar objetos o sustancias de manera que entrañen peligro 
-de causar daño a las persona, excepto aquellos instrumentos 
-propios para el desempeño del trabajo, deporte u oficio.  
-V.      Causar escándalo que moleste a los vecinos, en los lugares 
-públicos o privados.  
-VI.   Conducir, permitir o provocar el transito de animales sin 
-precaución o control en lugares públicos o privados.  
-VII. Conducir en estado de ebriedad en áreas pobladas a una 
-velocidad mayor a 30 Km./hora, o bajo influjo de alguna droga. La 
-velocidad máxima en zona escolar será de 10 Km./hora.  
-VIII.                     Impedir u obstaculizar por cualquier medio el libre 
-tránsito en la vía o lugares públicos sin la autorización 
-correspondientes.  
-IX.   Azuzar perros u otros animales, con la intención de causar 
-daños o molestias a las personas o sus bienes.  
-X.      Estacionar, conducir o permitir que se tripulen vehículos en 
-las banquetas y demás lugares exclusivos para el peatón.  
-XI.   Proferir o expresar insultos contra las instituciones públicas o 
-sus representantes.  
-XII. Oponer resistencia o desacatar un mandato legitimo de la 
-autoridad municipal competente.  
-XIII.                     Solicitar con falsas alarmas los servicios de policía, o 
-bien de otros  servicios de emergencia que existan en el Municipio.  
-XIV.                    Consumir estupefacientes o psicotrópicos e inhalar 
-sustancias 
-tóxicas 
-sin 
-perjuicio 
-de 
-lo 
-previsto 
-en 
-otros 
-ordenamientos.  
-XV.                      Tratar de manera violenta:  
-a)    A los niños.  
-b)    A los ancianos.  
-c)    A personas discapacitadas.
+GACETA MUNICIPAL  ál >  | de
+ARTÍCULO 3. La aplicación de este Reglamento corresponde a:
+|. El Plano del Ayuntamiento;
+IL El Presidente Municipal;  Fair
+Il El Síndico;  5aunar o
+IV. El Director de Seguridad Pública;  (Sentra!
+Vil Los Jueces Municipales; y
+VL Los demás que determinen el Pleno del Ayuntamiento, el Presidente Municipal y
+los ordenamientos vigentes en el Municipio.
+ARTÍCULO 4. Al Presidente Municipal le corresponde:
+|. Proponer al Plenola Convocatoria para desionar Jueces y Secretarios de juzgados
+municipales. Dicha convocatoria señalará los requisitos a cubrir según el caso, el
+día, hora y lugar y será publicada en los medios de información que considere
+pertinentes:
+ll, Dotar de espacios fisicos, recursos humanos, materiales y financieros para la
+eficaz operación de los juzgados;
+lll. Condonar
+las infracciones a los infractores del presente Reglamento, previo estudio
+y análisis del caso en concreto; y
+Iv. Las demás que determine el Pleno del Ayuntamiento u otros ordenamientos de la
+materia,
+ARTÍCULO 5. Al Síndico le corresponde:
+|. Propaner al Presidente Municipal el número de juzgados Municipales que deban
+funcionar,
+Il, Condonar al infractor la multa o arresto de acuerdo a las condiciones
+socioeconómicas del infractor y a la pravedad de la infracción, previa delegación de
+facultades que efectúe el Presidente Municipal.
+111. Emir los lineamientos y criterios de caráctertécnico y jurídico a que se sujetarán
+los Juzgados Municipales.
+IV. Supervisary vigilar el funcionamiento de los Juzgados Municipales a fin de que
+realicen sus funciones conforme a este Reglamento, a las disposiciones legales
+aplicables y a los criterios y lineamientos que establezca.
+W. Recibir para su guarda y destino correspondiente los documentos que le remitan
+los juzgados Municipales.
+YI Corregir en cuanto tenga conocimiento las calificaciones irregulares de
+infracciones y la aplicación indebida de sanciones impuestas por los Jueces
+Municipales en los términos previstos por el presente Reglamento,
+WIL Dictar las bases para investigar las detenciones arbitranas que se cometan y
+¡_Ó<.-  A  5
+Aeglamento ce Policiay Buen Goberño del Municipio de Acatán co Juároz, Jal
 
 <!-- page: 7 -->
 ## Pagina 7
 
-d)    Al Cónyuge.  
-   
-CAPITULO V  
-DE LAS FALTAS A LA MORAL Y A LA CONVIVENCIA SOCIAL.  
-ARTICULO 14.- Son faltas a la moral y a la convivencia social las 
-siguientes:  
-I.          Ingerir bebidas embriagantes o drogarse en la vía pública o 
-en lugares públicos.  
-II.       Agredir a otro verbalmente, en lugares públicos o privados, 
-causando molestias a las personas.  
-III.     Sostener relaciones sexuales o actos de exhibicionismo 
-obsceno en la vía  o lugares públicos, terrenos, baldíos, interiores 
-de vehículos o en lugares  particulares con vista al público.  
-IV.   Inducir, invitar, contribuir o ejercer públicamente la prostitución 
-o  el comercio sexual.  
-V.      Asediar impertinentemente a cualquier persona.  
-VI.   Inducir u obligar que una persona ejerza la mendicidad.  
-VII. Permitir el acceso de menores de edad a centros de diversión 
-desatinados para adultos, como son: Bares, billares, centros 
-nocturnos, centros botaneros y discotheques.  
-VIII.                     Orinar o defecar en cualquier lugar público distinto de 
-los autorizados para esos fines.  
-IX.   Los permisos para fiestas particulares serán solamente hasta 
-las 03:00 a.m.  
-X.      Los permisos para eventos sociales, culturales y deportivos 
-con fines de lucro se solicitaran por escrito para su autorización y 
-pago correspondiente a la Tesorería Municipal.  
-XI.   Los establecimientos de giros restringidos deberán respetar 
-los siguientes horarios: de LUNES a VIERNES para centros
+GACETA MUNICIPAL
+otros abusos de autoridad, promoviendo lo conducente para su sanción y adoptar
+las medidas legales pertinentes para hacer cesar aquéllas o los efectos de los abusos.
+WII, Tomar conocimiento de las quejas sobre demoras, excesos o deficiencias en el
+despacho de los asuntos que son competencia de los Juzgados Municipales.
+IX. Dar Intervención a las autoridades competentes de los hechos del personal de
+los Juzgados Municipales que puedan dar lugar a responsabilidad penal o
+administrativa.
+X. Elaborar, organizar y evaluar los programas propedéuticos destinados a los
+aspirantes a ingresar a los Juzgados Municipales, así como los de actualización y
+profesionalización de Jueces, Secretarios, Supervisores y demás personal de estos
+Juzgados, los cuales deberán contemplar materias jurídicas, administrativas y otras
+de contenido Municipal.
+XI. Practicar los exámenes a los aspirantes a Jueces, Secretarios.
+XIl. Evaluar el desempeño de las funciones de los Jueces, Secretarios y demás
+personal de los Juzgados, asi como el aprovecharmiento en los cursodse actualización
+y profesionalización que les sean impartidos.
+XIIL Publicar la convocatoria para que los aspirantes a Jueces o Secretarios presenten
+el examen correspondiente en el caso de que una o varias plazas estuvieren vacantes
+o se determinara crear más.
+XIV Difundir entre la población porlas medios masivos de comunicación el objeto y
+acance del presente Reglamento;
+XV. Autorizar al Secretario del Juzgado para que realice las funciones de Juez
+Municipal, cuando este se encuentre gozando de vacaciones, permisos o incapacidad
+medica: y
+XVI Las demás que le determinen el Ayuntamiento, el Presidente Municipal y los
+ordenamientos vigentes en el Municipio.
+ARTÍCULO 6. Al Director de Seguridad Pública, a través de sus elementos le corresponde:
+|, Prevenirla comisión de infracciones, mantener la seguridad y el orden público y la
+tranquilidad de las personas;
+Il. Presentar inmediatamente ante el Juez Municipal a los presuntos Infractores, en
+los términos de este Reglamento;
+Il Notificar los citatorios emitidos por el juez municipal;
+l Supervisar y evaluar el desempeño de sus elementos en la aplicación del presente
+Reglamento, considerando el intercambio de información con las autoridades
+correspondientes:
+W Incluir en los programas de formación policial la materia de justicia municipal; y
+VL Las demás que le determinen el Ayuntamiento. el Presidente Municipal y los
+6  A  A A
+Aaglamento de Policia y Buen Gosierno del Munisioio de 4calián ce Juárez, Jal.
 
 <!-- page: 8 -->
 ## Pagina 8
 
-nocturnos, bares, centros botaneros, billares, discotheque, será 
-hasta las 11:00 p.m. FINES DE SEMANA hasta las 24:00 horas.  
-XII. Podrán autorizarse hasta 2 horas extras al horario establecido 
-en la fracción anterior en fines de semana y días festivos, previo 
-pago a la Tesorería Municipal.  
-XIII.                     Los permisos que soliciten las escuelas públicas o 
-privadas  para  realizar eventos o tardadas en la discotheque, o 
-cualquier otro lugar, deberán de solicitarlo por escrito al H. 
-Ayuntamiento, donde vendrá la autorización del Director de la 
-escuela, el Presidente de Padres de familia y la del Asesor del 
-grupo.  
-El permiso para realizar este tipo de eventos solamente será 
-hasta las 8:00 p.m. y sin venta de bebidas alcohólicas.  
-   
-   
-   
-   
-CAPITULO VI  
-DE LAS FALTAS CONTRA LA PRESTACIÓN DE SERVICIOS 
-PÚBLICOS MUNICIPALES.  
-   
-ARTICULO 15.- Se consideran faltas contra la prestación de 
-servicios públicos municipales y bienes de propiedad municipal:  
-I.            Dañar árboles o arbustos, remover flores, tierra y demás 
-objetos de ornamentos.  
-II.         Dañar estatuas, postes, arbotantes, o causar daños en las 
-calles, parques, jardines, plazas o lugares públicos.  
-III.       Destruir o maltratar señales de tránsito o de cualquier otra 
-señal oficial en la vía pública.  
-IV.     Maltratar, ensuciar o hacer uso indebido de las fachadas de 
-edificios públicos.
+GACETA MUNICIPAL  O
+o  E
+ordenamientos vigentes en el Municipio.
+ARTÍCULO 7. Alos Jueces Municipales. les corresponde:
+|, Conocer, Calificar e imponer las infracciones establecidas en el presente
+Reglamento;
+Il, Resolver sobre la responsabilidad a la no responsabilidad de los presuntos
+infractores;
+NL Aplicar las sanciones establecidas en este Reglamento;
+IV. Ejercer de oficio las funciones conciliatorias cuando de la infracción cometida
+deriven daños y perjuicios que deban reclamarse por la vía civil, y en su caso,
+obtener la reparación o dejar a salvo los derechos del ofendido;
+W. Autorizar con su firma y sello del juzgado los informes de policía que sea de su
+competencia:
+VI. Expedir copias certificadas de los informes de policia cuando lo solicite el
+denunciante, el infractor o quien tenga interés legitimo;
+VII Solicitar por escrito a las autoridades competentes, el retiro de objetos que se
+encuentren abandonados en la vía pública;
+WII. Dirigir el personal que integra el juzgado, el cual estará bajo sus órdenes y
+responsabilidad;
+IX. Reportar inmediatamente al servicio de localización telefónica y a sus familiares
+previa valoración del caso la información sobre las personas arrestadas;
+X. Supervisar que los elementos de la policía entreguen a la representación social
+sin demora y debidamente los servicios de su competencia:
+XI. Prestar auxilio al ministerio público y a las autoridades judiciales cuando así se lo
+requieran:
+XII. Poner a disposición de la autoridad competente aquellos asuntos que no sean
+de su competencia;
+XIII. RemitiralEncargado de la Hacienda Municipal en forma semanal y por conducto
+del Secretario del Juzgado el dinero recaudado por concepto de cobros por multas
+administrativas asi como de los recibos oficiales sobrantes que estén  8 su
+disposición: y
+XIV. Las demás que le determinen el Ayuntamienta, el Presidente Municipal y los
+ordenamientos vigentes en el Municipio.
+ARTÍCULO 8. El Juez Municipal y el Secretario del Juzgado, estarán impedidos para
+desempeñar cualquier otro cargo de la Federación, Estado, o Municipio,  a excepción delos
+de carácter docente u honorarios. De igual forma estarán impedidos para litigar por sí 0 por
+interposita persona, los asuntos que se tramiten ante el Juzgado Municipal, salvo los de
+A —————————  A A  A  E  A A!  7
+Raglemento de Policía y Buen Gobiemo del Municipio de Acatlán de Juéraz, Jal
 
 <!-- page: 9 -->
 ## Pagina 9
 
-V.        Fijar propaganda política, comercial, de espectáculos 
-públicos o de  cualquier tipo, fuera de los lugares autorizados.  
-VI.     Desperdiciar el agua, desviarla o impedir su uso a quienes 
-deban tener acceso a ella, en tuberías, tanques o tinacos 
-almacenados.  
-VII.   
-Introducir 
-en 
-lugares 
-públicos 
-sin 
-la 
-autorización 
-correspondiente.  
-VIII.Impedir, dificultar o entorpecer la correcta prestación de los 
-servicios públicos municipales.  
-IX.     La Construcción de aljibes, techos y cualquier tipo de 
-construcción en la vía pública.  
-X.               Causar daños a los bienes de propiedad municipal.  
-CAPITULO VI  
-DE LAS FALTAS A LA ECOLOGÍA Y A LA SALUD.  
-ARTICULO 16.- Son faltas a la ecología y a la salud:  
-I.          Arrojar a la vía o sitios públicos o privados, animales muertos, 
-escombros, basura, desechos orgánicos, sustancias fétidas, 
-flamables, corrosivas, tóxicas o similares.  
-II.       Arrojar en los sistemas de desagüe sin la autorización 
-correspondientes, sustancias a que hace referencia en la fracción 
-anterior.  
-III.     Contaminar el agua.  
-IV.   Incinerar llantas, plásticos y similares cuyo humo cause 
-molestias, altere la salud o trastorne el medio ambiente.  
-V.      Detonar cohetes, encender fuegos pirotécnicos o utilizar 
-combustible o sustancias peligrosas sin el permiso correspondiente 
-de la autoridad competente, así como la anuencia del Presidente 
-Municipal.  
-VI.   Provocar incendios en lugares públicos o privados.
+Í”"  GACETA MUNICIPAL
+causa propia, de su cónyuge, de sus ascendientes o de sus descendientes.
+ARTÍCULO 9.- Para los efectos de este Reglamento, se entenderá por:
+|. AYUNTAMIENTO: Al Gobierno Municipal de Acatlán de Juárez.
+Il, DIRECTOS DE SEGURIDAD PÚBLICA: Al Director dela Policia Preventiva Municipal
+de Acatlán de Juárez,
+Il. JUZGADO: Al Juzgado Municipal.
+MW JUEZ: Al Juez Municipal.
+V, SECRETARIO: Al Secretario del Juzgado Municipal.
+VI. ELEMENTO DE LA POLICIA: Al elemento operativo de la Dirección de Seguridad
+Pública de Acatlán de Juárez.
+Vil. INFRACCIÓN: A la Infracción Administrativa.
+VIIL PRESUNTO INFRACTOR: A la persona a la cual se le imputa una infracción.
+2. SALARIO MINIMO: Al salario mínimo general vigente en el Municipio de Acatián
+de Juárez.
+X. REGLAMENTO: Al presente Ordenamiento.
+XL RECAUDADOR: al Recaudador de quardia de la Hacienda Municipal.
+ARTÍCULO 10. Infracción administrativa, es el acto u omisión que afecta la integridad y los
+derechos de las personas, asi como las libertades, el orden y la paz públicos, sancionados
+por la reglamentación vigente cuando se manifieste:
+I, En Lugares públicos de uso común o libre tránsito, como plazas, calles, avenidas,
+pasos a desnivel, vías terrestres de comunicación, paseos, jardines, parques y
+áreas verdes;
+ll. Sitios de acceso pública como mercados, centros de recreo, deportivos o de
+espectáculos;
+lll. Inmuebles públicos:
+le Vehículos destinados al servicio público de transporte;
+Y. Bienes muebles e inmuebles de propiedad particular, en los casos y términos
+señalados en el presente reglamento; y
+VI. Plazas, áreas verdes y jardines, senderos, calles y avenidas interiores, áreas
+deportivas, de recreo y esparcimiento que formen parte de los inmuebles sujetos al
+régimen de propiedad en condominio, conforme a lo dispuesto por el Código Civil
+en el Estado,
+ARTÍCULO 11. Son responsables de las infracciones, las personas que lleven a cabo acciones
+u omisiones que alteren el orden público, la seguridad pública o la tranquilidad de las
+personas.
+8  E «<Ó - --A<=+=>+áá A
+Reglamento de Policía y duen GobierndoelMunicipio de Acallán de Jiñrez, Lal
 
 <!-- page: 10 -->
 ## Pagina 10
 
-VII. 
-Expender 
-comestibles 
-o 
-bebidas 
-en 
-estado 
-de 
-descomposición, o que implique peligro para la salud.  
-VIII.        Tolerar o permitir a los propietarios vecinos de lotes baldíos 
-que sean utilizados como tiraderos de basura.  
-IX.   Fumar en lugares públicos cerrados.  
-X.      Talar o podar cualquier clase de árbol que se encuentre en la 
-vía pública sin previa autorización del departamento de Obras 
-Públicas.  
-XI.             El que los propietarios de animales y mascotas, permitan que 
-deambulen por la vía pública sin el cuidado respectivo.  
-CAPITULO VIII  
-DE LAS SANCIONES 
-ARTICULO 17.- Para la imposición de las sanciones señaladas en 
-este ordenamientos se tomaran en cuenta las circunstancias 
-siguientes:  
-I.          La situación económica del infractor.  
-II.       Si es la primera vez que se comete la infracción o si el 
-infractor es ya reincidente.  
-III.     Las circunstancias de la comisión de la infracción, así como 
-su gravedad.  
-IV.   Los vínculos del infractor con el ofendido.  
-V.      Si se causaron daños a bienes de propiedad municipal 
-destinados a la prestación de un servicio público.  
-   
-ARTICULO 18.- Las sanciones aplicables a las infracciones son:  
-I.          AMONESTACION VERBAL O POR ESCRITO: es la 
-exhortación pública o privada, que el Juez Municipal hace al 
-infractor.  
-II.       MULTA: Es la cantidad de dinero que el infractor debe pagar 
-a la Tesorería del Ayuntamiento y la cual será de uno a treinta días
+—  GACETAA MUNAICIPAAL  AAA  LDA  a
+No se considerará como infracción el legítimo ejercicio de los derechos de asociación,
+reunión y libre manifestación de las ideas, siempre que se ajusten a los términos establecidos
+en la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del
+Estado de Jalisco y a los demás ordenamientos aplicables. Su ejercicio será considerado
+ilicio cuando se use la violencia, se haga uso de armas o se persiga un objeto ilícito, esto
+és, que pugne contra las buenas costumbres o contra las normas de orden público.
+CAPÍTULO ll
+DE LAS INFRACCIONES Y DE LAS SANCIONES
+ARTÍCULO 12. Para efectos del presente Reglamento, las infracciones o faltas son:
+|. Alas libertades, al orden y paz públicos.
+ILA la moral pública y a la convivencia social.
+111.  Ala prestación de servicios públicos municipales y bienes de propiedad municipal.
+IV. Ala ecología y a la salud.
+SECCIÓN PRIMERA
+DE LAS FALTAS A LAS LIBERTADES, AL ORDEN Y PAZ PUBLICOS
+ARTICULO 13. Se consideran faltas a las libertades, al orden y paz públicos, sancionándase
+con multa en salarios mínimos o arresto, las siguientes:
+|, Molestar en estado de ebriedad o bajo el influjo de  tóxicos, estupefacientes y
+sustancias psicotrópicas a las personas,
+a). De 5 a 15 salarios mínimos o hasta 36 horas de arresto.
+Il. Causar ruidos o sonidos que afecten la tranquilidad de la ciudadanía.
+a). De 5 a15 salaños mínimos 0 arresto de hasta 12 horas.
+Il. Molestar o causar daño a las personas.
+a). De 5 a 12 salarios mínimos o hasta 12 horas de arresto.
+MM Utilizar objetos o sustancias de manera que entrañen peligro de causar daño a
+las personas, excepto aquellos instrumentos propios para el desempeño del trabajo,
+deporte u oficio del portador, o de uso decorativo,
+a). De 5 a 20 salaños mínimos o arresto de hasta 24 horas.
+Y. Causarescándalos que molesten a los vecinos, en lugares públicos o privados.
+a). De 3 a6  salarios mínimos o arresto de hasta 10 horas.
+VI. Provocar falsas alarmas en reuniones públicas o privadas.
+a). De 10 a 50 salarios mínimos o hasta 36 horas de arresto.
+IL. Conducir, permitir o provocar el tránsito de animales sin precaución o control en
+lugares públicos o privados,
+A  A  A  9
+Reglamento de Policia y Buen Goblemo del Muncplo de Acatlán de Juárez, dal.
 
 <!-- page: 11 -->
 ## Pagina 11
 
-de salario mínimo general vigente en el Municipio, según la 
-gravedad del caso, en el momento de la comisión de la infracción.  
-III.     ARRESTO: es la privación de la libertad por un periodo de 36 
-horas, que se cumplirá en lugares diferentes a los destinados a la 
-detención de indiciados, procesados o sentenciados.  
-   
-ARTICULO  19.- Las sanciones a que se refiere el artículo anterior 
-se aplicarán sin prejuicio de la obligación que tiene el infractor de 
-reparar el daño que se haya ocasionado o de cualquier otra 
-responsabilidad civil o penal que le resulte.  
-   
-ARTICULO 20.- La Multa o arresto a que se refiere este 
-Reglamento, podrá ser permutado por una actividad a desarrollar en 
-bien del municipio.  
-   
-ARTICULO 21.- las personas que padezcan alguna enfermedad 
-mental, no serán responsables de las infracciones que se cometan. 
-Pero se apercibirá a quienes legalmente las tengan bajo su custodia 
-para que adopte medidas necesarias con objeto de evitar las 
-infracciones. Tales efectos se tomará como base el examen 
-realizado por el médico municipal.  
-   
-ARTICULO 22.- Si las infracciones a que se refiere este 
-ordenamiento, se comenten en domicilios particulares, para que las 
-autoridades puedan ejercer sus funciones, deberá mediar petición 
-expresa y permiso del ocupante del inmueble para introducirse 
-éstas al mismo.  
-   
-ARTICULO 23.- Las faltas cometidas entre padres e hijos o de 
-cónyuges entre sí, solamente podrán sancionarse a petición 
-expresa del ofendido.  
-   
-ARTICULO 24.- Los invidentes, silentes y demás personas 
-discapacitadas, serán sancionados por las infracciones que
+(<< .._mm_ ———  >>> _  _
+Y  GACETA MUNICIPAL
+a). De 5420 salaños mínimos o hasta 24 horas de arresto.
+VII Impedir, obstaculizar o estorbar de cualquier forma el uso de la vía pública, la
+libertad de tránsito o de acción de las personas, siempre que no exista permiso ni
+causa justificada para ello.
+a). De 10 a20 salarios minimos o hasta 24 horas de arresto,
+IX. Provocar disturbios que alteren la tranquilidad de las personas.
+a). De 5 a 40 salarios mínimos o hasta 36 horas de arresto.
+A. Disparar armas de fuego causando alarma o molestias a los habitantes.
+a). De:10 a 50 salarios mínimos o hasta 36 horas de arresto.
+XI. Azuzar perros u otros animales, con la intención de causar daños o molestias a
+las personas o sus bienes.
+a). De 5 a 20 salario mínimos o hasta 24 horas de arresto.
+XI. Estacionar, conducir o permitir que se tripulen vehículos en las banquetas y
+demás lugares exclusivos para el peatón.
+a). De 10 a 30 salarios mínimos o hasta 24 horas de arresto.
+XIIl.- Estacionar o conducir vehículos de carga de más de ocho toneladas de peso
+en lugares, zonas y horarios no autorizados por la autoridad competente.
+aj De 10 230 salarios mínimos o hasta 24 horas de arresto
+JO. Profenir o expresar insultos contra las instituciones públicas o sus representantes.
+a). De 5 a 25 salarios mínimos o hasta 36 horas de arresto,
+Xv. Oponer resistencia o desacatar un mandato legitimo de la autoridad municipal
+competente.
+a). De 15 245 salarios minimos o hasta 36 horas de arresto.
+AvI. Arrojar a los sitios públicos o privados objetos o sustancias que causen daños
+o molestias a los vecinos a transeúntes.
+a). De 15 220 salarios mínimos a hasta 12 horas de arresto.
+AvIL. Solicitar con falsas alarmas los servicios de policía, ambulancia, bomberos u
+de establecimientos médicos a asistenciales públicos.
+a]. De 10 a 50 salarios mínimos o hasta 36 horas de arresto.
+XAVIL Ofrecer o propiciar la venta de boletos de espectáculos públicos, con precios
+superiores a los autorizados y fuera de los lugares de venta previamente autorizados.
+a). De 10 440 salarios mínimos o hasta 36 horas de arresto.
+XIX. Maltratar animales en lugares públicos o privados.
+a). De 5 2 20 salarios minimos o hasta 18 horas de arresto.
+2 Entorpecer el estacionamiento y el tránsito de los vehículos.
+a). De 15 a 45 salarios mínimos o hasta 24 horas de arresto.
+XL Impedir el uso de los bienes de dominio público de uso común.
+a). De 10 a 20 salarios mínimos o hasta 36 horas de arresto.
+10 A
+Arglamertdoa Policíay Buen Gabuerro del Municipo de Acatán de Juárez, Jal
 
 <!-- page: 12 -->
 ## Pagina 12
 
-cometan, si su insuficiencia no influyó determinadamente sobre su 
-responsabilidad en los hechos.  
-   
-ARTICULO 25.- Cuando una infracción se ejecute con intervención 
-de dos o más personas y no constare la forma en que dichas 
-personas actuaron, pero si su participación en el hecho, a cada uno 
-se le aplicara la sanción que le corresponda de acuerdo a este 
-reglamento  
-   
-ARTICULO 26.- Cuando con una sola conducta se comentan varias 
-infracciones o cuando con diversas conductas se cometan varias 
-infracciones, donde se considere prudente, agravara su sanción.  
-   
-ARTICULO 27.- La autoridad Municipal podrá imponer a los giros 
-comerciales, industriales, de prestación de servicios y de 
-espectáculos públicos, la revocación o cancelación de la Licencia 
-Municipal, y la clausura temporal o definitiva del establecimiento y/o 
-giro comercial.  
-I.          Motivo de Clausura:  
-1. Carecer el giro de licencia o permiso.  
-2. El no refrendar la licencia o permiso, dentro del termino 
-que prevé la  Ley de Ingresos.  
-3. Explotar el giro en actividad distinta de la que ampara la 
-licencia o permiso.  
-4. Proporcionar datos falsos en la solicitud de licencia o 
-permiso.  
-5. Realizar actividades sin autorización sanitaria cuando se 
-requiera.  
-6. La violación reiterada de las normas, acuerdos y 
-circulares municipales.
+GACETA MUNICIPAL  pa
+XXII. Usar las áreas y vías públicas sin contar con la autorización que se requiera
+para ello.
+a). De 10 a 20 salarios mínimos o hasta 24 horas de arresto.
+XX111, Cambiar, de cualquier forma, el uso o destino de áreas o vías públicas, sin la
+autorización correspondiente.
+a). De 10 a 20 salarios mínimos o hasta 36 horas de arresto.
+XXIV. Colocar o promover la colocación en el arroyo vehicular de las vías públicas,
+de enseres u objetos que impidan el libre tránsito de personas o vehiculos.
+a). De 10 a 20 salarios mínimos o hasta De 36 horas de arresto.
+AV. Obstruir o permitir la obstrucción de la vía pública, con motivo de la instalación,
+modificación, cambio o mantenimiento de los elementos constilutivos de un anuncio
+y no exhibir la documentación correspondiente que autorice a realizar dichos trabajos.
+a). De 10 a 20 salarios mínimos o hasta 36 horas de arresto.
+¿WI ingerir bebidas embriagantes en la vía o lugares públicos no autorizados.
+2). De 5 a 15 salarios mínimos o hasta De 12 horas de arresto,
+JOWIL Consumir estupefacientes 0 psicotrópicos e inhalar sustancias tóxicas, sin
+perjuicio de lo previsto en otros ordenamientos.
+a). De 5215 salarios mínimos a hasta 24 horas de arresto.
+JAI. Ejercer cualguier tipo de violencia sobre los niños, los ancianos y/o personas
+discapacitadas.
+a). De 10 a 60 salarios mínimos o hasta De 36 horas de arresto.
+XXIX, Causar daño o afectación material o visual a bienes muebles e inmuebles de
+propiedad pública o particular empleando cualquier medio, que altere su presentación
+u ornamento.
+a). De 50 a 100 salarios mínimos o hasta 36 horas de arresto, sin perjuicio de
+exigirse la reparación del daño causado.
+ARTICULO 14, En el caso de la fracción 041 del artículo antenor, cuando de manera pacifica
+se ingieran bebidas alcohólicas en las afueras del domicilio particular de alguno de los
+presentes, los elementos de la policía los invitaran de manera respetuosa, hasta en dos
+ocasiones, a ingresar al domicilio, procediendo, en caso de negativa, en los términos del
+presente reglamento. Lo anterior no se aplicará en los siguientes casos
+L Guando las personas estén incurriendo en desórdenes y mediz queja de
+un perjudicado.
+Il Guando la conducta de las personas provoque un ambiente hostil.
+IL Cuando se porten armas de fuego, agentes punzocortantes, explosivos 0
+cualquier objeto que pueda causar daño a la seguridad e integridad de las
+personas 0 sus bienes.
+A A  A  A  a A  |  11
+Reglamerto de Pobcíay Buen Goberno del Municipio de Acaán de Juárez, al
 
 <!-- page: 13 -->
 ## Pagina 13
 
-7. Vender, obsequiar o facilitar inhalantes, psicotrópicos, 
-drogas o cualquier otra sustancia análoga para su uso 
-indebido.  
-8. Permitir el ingreso a menores de 18 años en los giros 
-que pos disposición municipal, solo deben funcionar para 
-mayores de edad.  
-9. Vender o permitir el consumo de bebidas embriagantes 
-con  violación a lo establecido en la Ley Estatal de la 
-Materia.  
-10.                   Trabajar fuera del horario que autoriza la licencia 
-o permiso.  
-11.                   Cometer graves faltas contra la moral y las 
-buenas costumbres dentro del establecimiento.  
-12.                   Cambiar de domicilio el giro o traspasar los 
-derechos 
-del 
-mismo, 
-sin 
-la 
-autorización 
-correspondiente.  
-13.                   La reiterada negativa a ingresar al erario 
-municipal, los impuestos que la Ley señala y las multas 
-que en determinado momento aplique la autoridad 
-municipal.  
-14.                   Las demás que establezcan otras Leyes y 
-Reglamentos.  
-     II.  Las Multas que se apliquen con motivo de las infracciones 
-señaladas en la fracción que antecede a este artículo, serán 
-calificadas y cuantificadas por el Presidente Municipal o por el 
-Ayuntamiento, en caso de ser necesario, por el Tesorero Municipal 
-o por el Síndico.  
-TITULO SEGUNDO  
-CAPITULO I  
-DEL PROCEDIMIENTO Y PRESENTACION DE PRESUNTOS INFRACTORES.  
-ARTICULO 28.- Se entenderá que el presunto infractor es 
-sorprendido en flagrancia en los casos siguientes:
+GACETA MUNICIPAL
+SECCIÓN SEGUNDA
+DE LAS FALTAS A LA MORAL PUBLICA Y A LA CONVIVENCIA SOCIAL
+ARTICULO 15. Son faltas a la moral pública y a la convivencia social, sancionándose con
+multa en salarios mínimos o arresto,  las siguientes:
+|, Agredir a otro verbalmente, en lugares públicos o privados, causando molestas
+alas personas.
+aj. De 5 a 12 salarios mínimos, o hasta 24 horas de arresto,
+Il. Exhibir públicamente material pornográfico a intervenir en actos de su
+comercialización o difusión.
+a). De 8 a 15 salarios mínimos, o hasta 24 horas de arresto.
+Ill. Sostener relaciones sexuales o actos de exhibicionismo obscena en la vía 0
+lugares públicos, terrenos baldios, centros de espectáculos, interiores de vehículos,
+o en lugares particulares con vista al público.
+a). De 10 a 25 salarios mínimos o hasta 36 horas de arresto.
+IV. Promover. ejercer, ofrecer o demandar, en forma ostensible o fehaciente, servicios
+de carácter sexual en la vía pública. En ningún caso podrá calificarse esta falla
+basándose la autoridad en la apariencia, vestimenta o modales de las personas.
+a). De 10 a 20 salarios mínimos o hasta 24 horas de arresto.
+Y. Asediar impertinentemente a cualquier persona.
+a). De 5 a 12 salarios mínimos o hasta 24 horas de arresto,
+VI. Inducir u obligar que una persona ejerza la mendicidad.
+aj. De 10 a 36 salarios mínimos o hasta 36 horas de arresto,
+VII, Permitir el acceso de menores de edad a centros de diversión destinados para
+adultos.
+a). De 15 a 45 salarios mínimos o hasta 24 horas de arresto,
+YI. Prestar algún servicio sin que le sea solicitado y coaccionar o amenazar de
+cualquier manera a quien lo reciba para obtener un pago por el mismo.
+aj. De 10 a 20 salarios mínimos o hasta 24 horas de arresto,
+Xx, Orinar o defecar en cualquier lugar público distinto de los autorizados para esos
+fines.
+a). De £ 25 salarios mínimos o hasta 12 horas de arresto,
+X. Repartir cualquier tipo de propaganda que contenga elemenos pornográficos 0
+que se dirija a promover conductas sancionadas porlos ordenamientos municipales.
+aj. De 10 a 23 salarios mínimos o hasta 24 horas de arresto,
+12  EE  AS
+Reglamento de Policia y Suen Goberno ce Municipio de Acabán co Juárez Jal
 
 <!-- page: 14 -->
 ## Pagina 14
 
-I.          Cuando el elemento de la policía presencie la comisión de la 
-infracción.  
-II.       Cuando inmediatamente después de ejecutada la infracción, 
-sea perseguido materialmente y se le detenga.  
-III.     Cuando inmediatamente después de haber cometido la 
-infracción la persona sea señalada como responsable por el 
-ofendido, por algún testigo presencial de los hechos, o por quien 
-sea partícipe en la Comisión de la infracción y se encuentre en su 
-poder el objeto de la misma. El Instrumento con que aparezca 
-cometida, huellas o indicios que hagan presumir fundamentalmente 
-su culpabilidad.  
-IV.   Tratándose de la Comisión de presuntos delitos, se estará a lo 
-dispuesto por el Código de Procedimientos Penales para el Estado 
-de Jalisco.  
-   
-ARTICULO 29.- En los casos de infracción o delito flagrante, 
-cualquier persona puede detener al sujeto poniéndole sin demora a 
-disposición de la policía, la cual se encargará de canalizar al 
-infractor, dependiendo de la infracción o el delito.  
-   
-ARTICULO 30.- Cuando los elementos de la policía en servicio 
-presencien o conozcan de la comisión de una infracción o de un 
-delito, de conformidad a este reglamento, procederán a la detención 
-del presunto infractor, y lo presentarán de inmediato ante el Juez 
-Municipal, y una vez agotado el Procedimiento administrativo, se 
-procederá a elaborar el correspondiente informe de policía, el cual 
-deberá contener por lo menos los siguientes datos:  
-I.          Escudo de la población, número de informe, y la hora de 
-remisión.  
-II.       Autoridad competente.  
-III.     Nombre, edad y domicilio del presunto infractor.  
-IV.   Hora y fecha de arresto.  
-V.      Unidad, domicilio, zona y sub-zona de arresto.
+GACETA MUNICIPAL  pa
+SECCIÓN TERCERA
+DE LAS FALTAS CONTRA LA PRESTACIÓN DE SERVICIOS PUBLICOS
+MUNICIPALES Y BIENES DE PROPIEDAD MUNICIPAL
+ARTICULO 16. Se consideran faltas contra la prestación de servicios públicos municipales
+y bienes de propiedad municipal, sancionándose con multa en salarios mínimos o arresto,
+las siguientes:
+|. Dañar árboles o arbustos, renover flores, tierra y dernás objetos de ornamento,
+a). De 5 a 20 salarios mínimos o hasta 24 horas de arresto.
+Il. Dañar estatuas, postes, arbotantes, o causar daños en calles, parques, jardines,
+plazas o lugares públicos, y además de resarcir el daño.
+a). De 10 a 30 salarios mínimos o hasta 24 horas de arresto.
+III, Destruir o maltratar señales de tránsito o cualquier otra señal oficial en la vía
+pública.
+a). De 10 a 30 salarios mínimos o hasta 24 horas de arresto.
+IV. Remover del sitio en que se hubieren colocado señales públicas.
+a). De 10 a 30 salario mínimos o hasta 24 horas de arresto.
+Y. Destruir o apagar las lámparas, focos o luminarias del alumbrado público,
+a). De 10 a 20 salarios mínimos o hasta 24 horas de arresto, sin perjuicio de que se
+solicite la reparación del daño a o los responsables,
+WI Fijar propaganda política, comercial, de espectáculos públicos o de cualquier
+tino, fuera de los lugares autorizados,
+a). De 5 a 50 salarios mínimos o hasta 24 horas de arresto.
+IL Desperdiciar el aqua, desviarla o impedir su uso a quienes deban tener acceso
+aélla, en tuberías, tanques o tinacos almacenados.
+a). De 20 a 50 salarios mínimos o hasta 24 horas de arresto.
+WII Impedir, dificultar o entorpecer la correcta prestación de los servicios públicos
+municipales.
+a). De 5 a 20 salarios minimos o hasta 24 horas de arresto.
+SECCIÓN CUARTA
+DE LAS FALTAS AL MEDIO AMBIENTE, A LA ECOLOGÍA Y A LA SALUD
+ARTICULO 17. Son faltas al medio ambiente, a la ecología y a la salud, sancionandose con
+multa en salarios mínimos o arresto, las siguientes:
+| Contaminar las vías o sitlos públicos o privados, al arrojar animales muertos, escombros,
+basura, desechos orgánicos, sustancias tétidas, inflamables, corrosivas, explosivas, tóxicas
+o similares.
+q  13
+Reglamento de Policia y Buen Gobiero del Municipio de Acallán de Juárez. Jal
 
 <!-- page: 15 -->
 ## Pagina 15
 
-VI.   Una relación sucinta de la presunta infracción o delito 
-cometido, anotando circunstancias de tiempo, modo y lugar, así 
-como aquellos datos que fuesen necesarios para los fines del 
-procedimiento.  
-VII. La descripción de objetos recogidos en su caso, que tuvieren 
-relación con la presunta infracción o delito.  
-VIII.                     Nombre, domicilio y firma de los quejosos, así como de 
-los testigos si los hubiere.  
-IX.   Nombre, grado y firmas de los elementos que realizaron el 
-servicio.  
-X.      Derivación o calificación del presunto infractor.  
-XI.   Firma, fecha y sello de recibido del informe de policía y del 
-arresto por la autoridad que resulte ser competente del servicio.  
-   
-ARTICULO 31.- Cuando el médico Municipal certifique la 
-expedición de su respectivo parte que el presunto infractor se 
-encuentra en estado de ebriedad o bajo influjo de estupefacientes o 
-sustancias psicotrópicas o tóxicas, el Juez Municipal resolverá de 
-inmediato la situación Jurídica.  
-   
-ARTICULO 32.- Tratándose de presuntos infractores que por su 
-estado físico-mental noten peligrosidad o intención de evadirse de 
-la Justicia, se le tendrá en un área  de seguridad, hasta que se 
-inicie la audiencia.  
-   
-ARTICULO 33.- Cuando el presunto infractor padezca alguna 
-enfermedad mental a consideración del médico municipal, el Juez 
-Municipal suspenderá el procedimiento y citará a las personas 
-obligadas a la custodia del enfermo, de que se hagan cargo de este, 
-y en caso de que se negaren a cumplir con dicha obligación, dará 
-vista al C. Agente del Ministerio público correspondiente, para fines 
-de su representación, y el enfermo se pondrá a disposición de la 
-Dirección de Prevención Social Municipal de Acatlán de Juárez, 
-Jalisco, a fin de que se le proporcione la ayuda asistencial que se 
-requiera en cada caso.
+AAA  o E  IRA  O 5 CH ____R  ECH CCOmA O
+for  GACETAMUNICIPAL
+a). De 15 a 45 salarios minimos o hasta 24 horas de arresto,
+Il. Omitir la Iimpieza de las banquetas y el arroyo de la vía pública al exterior de las
+fincas.
+a). De 3 48  salarios mínimos o hasta 6 horas de arresto.
+lll. Arrojar en los sistemas de desagúe, sin la autorización correspondiente, las
+acelones a que se hace referencia en la fracción  | del presente artículo.
+a). De 20 a 100 salarios mínimos a hasta 36 horas de arresto,
+IV, Contaminar las aguas de las fuentes públicas.
+a). De 5 a 20 salarios mínimos o hasta 24 horas de arresto.
+Y Incinerar llantas, plásticos y similares, que alteran la salud y el medio ambiente,
+a). De 20 a 60 salarios mínimos o hasta 24 horas de arresto.
+VI. Detonar cohetes, encender fuegos pirotécnicos o utilizar combustibles o
+sustancias peligrosas, sin la autorización correspondiente.
+a). De 20 a 80 salarios mínimos o hasta 24 horas de arresto.
+VIL Provocar incendios y derrumbes en sitios públicos o privados.
+a). De 10 a 30 salarios mínimos o hasta 24 horas de arresto.
+VIIL Expender comestibles o bebidas en estado de descomposición o que implique
+peligro para la salud.
+a). De 10 a 50 salarios mínimos o hasta 24 horas de arresto.
+IX, Tolerar o permitir los propietarios o vecinos de lotes baldíos que sean utilizados
+como tiraderos de basura.
+a). Dé 10 a £0 salarios mínimos o hasta 24 horas de arresto.
+X. Talar o podar cualquier clase de árbol que se encuentre en la via pública y/o
+propiedad privada sin cumplir con lo ordenado en el reglamento municipal en materia
+de parques y jardines, se estará a las sanciones que establezca dicho ordenamiento.
+XI. Omitir la recolección, en las vías o lugares públicos, de las heces fecales de un
+animal de su propiedad o bajo su custodia.
+a). De 10 a 20 salarios minimos o hasta 24 horas de arresto,
+SECCION QUINTA
+DE LAS SANCIONES
+ARTÍCULO 18. Para la imposición de las sanciones señaladas en este Ordenamiento, se
+tomarán en cuenta las circunstancias siguientes:
+|. Las características personales del infractor, como su edad, instrucción, su
+pertenencia a una etriía, su acceso a los medios de comunicación y su situación
+económica,
+Il. Sies la primera vez que se comete la infracción o si el infractores ya reincidente.
+14 AAA
+Regamanto de Policiav Buen Goblarno deAl Murvepidse ácallárn de Juárez, al,
 
 <!-- page: 16 -->
 ## Pagina 16
 
-Si el enfermo mental no tiene familiares o se desconoce el paradero 
-de los mismos. Se canalizará de inmediato a la Dirección de 
-Prevención Social de Acatlán de Juárez., Jalisco, a efecto de que se 
-le proporcione la ayuda respectiva.  
-   
-ARTICULO 34.- En el caso de que el presunto infractor sea menor 
-de edad, lo turnara de inmediato al Consejo Paternal de Acatlán de 
-Juárez, Jalisco, donde se aplicaran las medidas respectivas 
-ordenadas por el mismo.  
-Cuando el menor infractor tenga relación con sujetos mayores de 
-edad, que hubiese participado en la comisión de delitos, será 
-privado de la libertad, poniéndolo a disposición del Consejo Paternal 
-de Acatlán de Juárez, Jalisco; El Presidente del Consejo Paternal, 
-determinará en dónde y quién, quedare el cuidado del mismo, a 
-efecto de preservar el interés superior del menor.  
-   
-ARTICULO 35.- Cuando comparezca el presunto infractor ante el 
-Juez Municipal, éste le informará del derecho que tiene de 
-comunicarse con personas de su confianza, que asista y defienda, 
-dándole al efecto las facilidades necesarias y le concederá un plazo 
-que no excederá de dos horas para que presente el defensor o 
-persona que le asista.  
-   
-ARTICULO 36.- El Juez Municipal turnará al ministerio Público, los 
-hechos de que tenga conocimiento con motivo de sus funciones, y 
-que en su concepto pueda constituir delito. Pero previo a ello, el 
-Juez Municipal, escuchará al elemento aprehensor, y en su caso al 
-ofendido, y de ser procedente le remitirá al servicio, a fin de que 
-inicie 
-los 
-tramites 
-legales 
-inherentes 
-a 
-su 
-competencia, 
-elaborándose al efecto el informe de policía respectivo, que será 
-firmado por lo que intervienen en los mismos.  
-Realizando lo anterior el mismo elemento de la policía, procederá personal 
-mente a canalizar el servicio a la representación social correspondiente, a 
-efecto de que las partes involucradas en el mismo, ratifiquen el contenido 
-del informe de policía.  
-CAPITULO II
+GACETA MUNICIPAL  po
+lil. Las circunstancias de la comisión de la infracción, asi corno su gravedad.
+MW. Los vinculos del infractor con el ofendido.
+W. Sise causaron daños a bienes de propiedad municipal destinados a la prestación
+de un servicio público,
+VI. La condición real de extrema pobreza del infractor.
+ARTÍCULO 19. Las sanciones aplicables a las infracciones son:
+|. AMONESTACIÓN VERBAL O POR ESCRITO: es la exhortación, pública o privada,
+que el Juez municipal o la autoridad competente haga al infractor;
+Il. MULTA: es la cantidad de dinero que el infractor debe de pagar a la Hacienda
+Municipal del Ayuntamiento y la cual será de uno a cien días de salario minimo
+general vigente en la zona, en el momento de la comisión de la infracción.
+Ill. ARRESTO: es la privación de la libertad por infringir el presente reglamento y
+será por un período hasta de 36 horas, que se cumplirá en el lugar que para ello
+designe la autoridad, y siempre será distinto a los lugares destinados a la detención
+de indiciados, procesados o sentenciados. de igual manera siempre estarán
+separados los hombres de las mujeres.
+ARTÍCULO 20. Cuando se imponga como sanción el arresto, éste puede ser conmutado
+por trabajo comunitario, siempre que medie solicitud del infractor en el sentido de acogerse
+a esla modalidad. en tal caso, será:
+l.  Por cada hora de trabajo a favor de la comunidad se permuten dos horas de
+arresto,
+ll. El trabajo se realice en el horario y los días que para tal efocto fije el Juez municipal
+o la autoridad competente que conozca del asunto.
+IL El trabajo comunitario podrá consistir en, barrido de calles, jardines, camellones,
+reparación de centros comunitarios, mantenimiento de monumentos asi como de
+bienes muebles e inmuebles públicos y privados o de otras actividades que pueda
+designar el presidente.
+ARTÍCULO 21. Cuando se imponga como sanción el arresto, éste podrá ser conmutado por
+el tratamiento de desintoxicación para las faltas señaladas en las fracciones 16 0011 del
+artículo 13 del presente ordenamiento, siempre que medie solicitud del infractor en el sentido
+de acogerse a esta modalidad, en tal caso será:
+|  El tratamiento deberá cumplirse en el organismo público descentralizado
+denominado DIF Municipal de Acatlán de Juárez.
+Il.  Tratándose de menores de edad, los padres o tutores de éste serán los
+responsables de que el infractor acuda a recibir dicho tratamiento.
+AA AAA A  A  A  15
+Reglamento de Pobcía y Buen Sobiemo dal Muniepio de Acallán de Juérrz, del
 
 <!-- page: 17 -->
 ## Pagina 17
 
-DE LA SUPERVISIÓN  
-ARTICULO 37.- El Síndico, supervisará y vigilará que el 
-funcionamiento 
-del 
-Juzgado 
-Municipal, 
-se 
-apegue 
-a 
-las 
-disposiciones jurídicas aplicables.  
-   
-ARTICULO 38.- La supervisión y vigilancia, se llevará a cabo 
-mediante revisiones ordinarias y especiales cuando lo determine el 
-Síndico.  
-   
-ARTICULO 39.- En las revisiones especiales, el Síndico 
-determinará su alcance y contenido.  
-   
-ARTICULO 40.- En la supervisión y vigilancia a través de revisiones 
-ordinarias, deberá verificarse cuando menos lo siguiente:  
-I.          Que existe un estricto control de los informes de policía.  
-II.       Que las constancias expedidas por el Juez Municipal, se 
-refieran a hechos asentados en sus respectivos informes.  
-III.     Que el entero de las multas impuestas, se realicen en los 
-términos de este Reglamento.  
-IV.   Que en todos los Procedimientos, se respeten los derechos 
-humanos y las garantías constitucionales de los involucrados.  
-CAPITULO III  
-DE LA PREVENCIÓN Y LA CULTURA CÍVICA 
-ARTICULO 41.- El presidente Municipal, en la promoción y fomento de 
-una cultura de convivencia vecinal armónica y pacifica, deberá tomar en 
-cuenta, los siguientes lineamientos:  
-I.          Todo habitante de Acatlán de Juárez, Jalisco; tiene derecho a 
-disfrutar de un ambiente social armónico y pacifico, porque ello 
-favorece el mejoramiento de su calidad de vida.
+GACETA MUNICIPAL
+8mE 0 ,
+IL  Cuando exista reincidencia por parte del infractor, o que habiéndose
+comprometido a someterse a dicho tratamiento no lo hubiere hecho, perderá su
+derecho a esta,
+El tratarniento de desintoxicación es el que procede cuando el sujeto obedézca a la inclinación
+0 abuso de bebidas alcohólicas, estupefacientes, psicolrópicos o sustancias que produzcan
+etectos similares.
+ARTÍCULO 22. La multa o arresto a que se refiere este Reglamento. no excederá del importe
+de un día de salario u ocho horas de arresto respectivamente cuando el infractorsca jornalero,
+obrero o trabajador; de igual forma dicha multa o arresto no excederán del eguivalente de
+un día de ingreso del infractor o de las horas ya mencionadas si este es trabajador no
+asalariado.
+ARTÍCULO 23. Las personas que padezcan alguna enfermedad mental no serán responsables
+de las infracciones que cometan, pero se apercibirá a quienes legalmente las tengan bajo
+su custodia, para que adopten las medidas necesarias con objelo de evitar las infracciones.
+Para tales efectos se tomaré corno base el examen realizado por el Médico Municipal.
+ARTÍCULO 24. Los invidentes, silentes y demás personas discapacitadas, sólo serán
+sancionados por las infracciones que cometan, si su insuficiencia no influyó
+determinantemente sobre su responsabilidad en los hechos.
+ARTÍCULO 25. Cuando una infracción se ejecute con la intervención de dos o más personas
+y no constare la forma en que dichas personas actuaron, pero sí su participación en el
+hecho, a cada uno se le aplicará la sanción que corresponda de acuerdo con este Reglamento.
+El Juez podrá aumentarla sanción sin rebasar el límite máximo señalado en este Reglamenta,
+si apareciera que los infractores se ampararon en la fuerza o anonimato del grupo para
+cometer la infracción.
+CAPÍTULO Il.
+DEL PROCEDIMIENTO ANTE LOS JUZGADOS MUNICIPALES
+SECCIÓN PRIMERA
+DE LA DETENCIÓN Y PRESENTACIÓN DE PRESUNTOS INFRACTORES
+ARTÍCULO 26. Se entenderá que el presunto infractor es sorprendido en flagrancia en los
+casos siguientes:
+16 Aa]
+Arglimanto de Policia y Buen Godierro del Municiolo de Acailán de Jutroz ed
 
 <!-- page: 18 -->
 ## Pagina 18
 
-II.       La Prevención de la comisión de las infracciones y la cultura 
-cívica, son la base de las relaciones armónicas y pacificas de la 
-comunidad.  
-III.     Las autoridades y los particulares deben asumir la 
-responsabilidad de conservar la armonía en las relaciones 
-vecinales. La autoridad administrativa garantizará el cumplimiento 
-de los objetivos planteados a través de la coordinación y 
-funcionamiento de unidades y órganos, así como el fomento de la 
-educación cívica de la comunidad.  
-   
-ARTICULO 42.- El presidente Municipal promoverá la incorporación 
-de los contenidos cívicos en los diversos ciclos de educación, 
-especialmente en el nivel básico, dando mayor atención a alas 
-conductas y a la prevención de las infracciones previstas en este 
-Reglamento.  
-   
-ARTICULO 43.- El Presidente Municipal propiciará programas 
-permanentes para dar fortalecimiento de la conciencia cívica a 
-través de los medios de comunicación.  
-CAPITULO IV  
-DE LA PARTICIPACIÓN VECINAL  
-ARTICULO 44.-El Presidente Municipal, a través del Departamento de 
-Atención Ciudadana, diseñara y promoverá programas de participación 
-vecinal que tendrá lo siguiente:  
-   
-             I.       Establecer vínculos permanentes  con los grupos 
-organizados y los habitantes de Acatlan de Juárez, Jalisco; en 
-general para la capacitación de los problemas y fenómenos 
-sociales que ajena en materia de este reglamento.  
-           II.      Organizar la participación vecinal  para la prevención de 
-las infracciones.  
-        III.      Promover la información, capacitación y difusión de una 
-cultura integral de convivencia armónica.
+GACETA MUNICIPAL  MN =p
+Cuando el elemento de la policia presencie la comisión de la infracción.
+Il, Cuando inmediatamente después de ejecutada la infracción es perseguida
+materialmente y se le detenga.
+III. Cuando inmediatamente después de haber cometido la infracción la persona sea
+señalada como responsable por el ofendido, por algún testigo presencial de los
+hechos o por quien sea coparticipe en la comisión de la infracción y se encuentre
+en su poder el objeto de la misma, el instrumento con que aparezca cometida y
+huellas o indicios que hagan presumir fundadamente su culpabilidad.
+IM. Tratándose de la comisión de presuntos delitos, se estará a lo dispuesto por el
+Código de Procedimientos Penales para el Estado de Jalisco.
+ARTÍCULO 27. Enlos casos de infracción o delito flagrante, cualquier persona puede detener
+al sujeto poniéndolo sin demora a disposición de la policía y ésta con la misma prontitud a
+disposición del Juez municipal, en los casos de su compelencia.
+Tratándose de infracciones, una vez emitida la sanción correspondiente el Juez municipal
+procurará su debido cumplimiento.
+En lo relativo a delitos, una vez elaborado el informe de policia respectivo, el presunto
+responsable, será presentado inmediatamente ante la representación social competente,
+personalmente por el o los elementos que intervengan en el servicio.
+ARTÍCULO 28. Cuando los elementos de la policia en servicio presencien o conozcan de la
+comisión de una infracción o de un delito de conformidad a este Reglamento, procederán a
+la detención del presunto infractor y lo presentarán inmediatamente ante el Juez Municipal,
+ante quien y una vez agotado el procedimiento administrativo, se procederá a elaborar el
+correspondiente informe de policía el cual deberá contener por lo menos los siguientes
+datos:
+|. Escudo de Armas del municipio, núrnero de informe, juzgado y hora de remisión.
+II. Autoridad competente.
+Il. Nombre, edad y domicilio del presunto infractor.
+'. Hora y fecha del arresto.
+Y. Unidad, domicilio, zona o lugar del arresto.
+VL Una relación suscinta de la presunta infracción o delito cometido, anotando
+circunstancias de tiempo, modo y lugar, así como aquellos datos que fuesen
+necesarios para los fines del procedimiento.
+vil. La descripción de objetos recogidos en su caso, que tuvieren relación con la
+presunta infracción o delito.
+HEADS  17
+Reglamento de Policia y Even Gobierno del Municipio de Acarán de Juárez, Jal
 
 <!-- page: 19 -->
 ## Pagina 19
 
-IV.      Convocar e invitar a la sociedad a participar en las 
-acciones de gobierno, dentro de su ámbito de competencia.  
-TITULO TERCERO  
-CAPITULO I  
-DE LOS RECURSOS ADMINISTRATIVOS  
-Disposiciones generales  
-ARTICULO 44.- Se entiende por recurso administrativo todo medio legal 
-de que dispone el particular que se considera afectado en sus derechos o 
-intereses por un acto administrativo.  
-   
-ARTICULO 45.- El particular que considere afectado en sus 
-derechos o interés por un acto de autoridad municipal, podrá 
-interponer como medio de defensa los recursos de revisión o 
-consideración según el caso.  
-CAPITULO II 
-Del recurso de revisión  
-ARTUCULO 46.- En contra de los acuerdos dictados por el Juez 
-Municipal, relativos a calificaciones y sanciones por faltas de cualquiera de 
-las disposiciones de este reglamento procederá el recurso de revisión.  
-   
-ARTICULO 47.-  El recurso de revisión será interpuesto por el 
-afectado dentro de los cinco días siguientes al que hubiese tenido 
-conocimiento del acuerdo o acto que impune.  
-   
-ARTICULO 48 .- El recurso de revisión será interpuesto ante el 
-sindico del H. Ayuntamiento quien deberá integrar el expediente 
-respectivo.  
-   
-ARTICULO 49 .- En el escrito de presentación del recurso de 
-revisión se deberá indicar.
+ma  GACETA MUNICIPAL
+VIII. Nombre, domicilio y firma de los quejosos asi como de los testigos si los
+hubiare.
+IX. Nombre, grado y firmas de los elementos que realizaron el servicio.
+X. Derivación o calificación del presunto infractor.
+XI. Firma, fecha, hora y sello de recibido del informe de policia y del arrestado por el
+alcaide y lá autoridad que resulte ser competente del servicio.
+ARTÍCULO 29. Cuando el médico municipal certifique mediante la expedición de su respectivo
+parte, que el presunto infractor se encuentra en estado de ebriedad o bajo el influjo de
+estupefacientes o sustancias psicotrópicas a tóxicas, el Juez resolverá de inmediato la
+situación jurídica del mismo con la asistencia y anuencia del defensor de oficio.
+ARTÍCULO 30. Tratándose de presuntos infractores que por su estado físico o mental denoten
+peligrosidad o intención de evadirse del juzgado, se les retendrá en un área de seguridad
+hasta que se inicie la audiencia.
+ARTÍCULO 31. Cuando el presunto infractor padezca alguna enfermedad mental a
+consideración del médico municipal, el Juez suspenderá el procedimiento y citará a las
+personas obligadas a la custodia del enfermo a fin de que se hagan cargo de éste, y en
+caso de que se necaren a cumplir cón dicha obligación, dará vista al C. agente del Ministerio
+Publico correspondiente para los fines de su representación social, y al enfermo mental lo
+pondrá a disposición del Director del DIF Municipal a fin de que se le proporcione la ayuda
+asistencial que se requiera en cada Caso.
+si el enfermo mental no tiene familiares o se desconoce el paradero de los mismos, se
+canalizará de inmediato al Director del DIF Municipal a efecto de que se le proporcione la
+ayuda respectiva,
+ARTÍCULO 32. Cuando el presunto infractor no hable español, se le proporcionará un
+intérprete o traductor en forma gratuita.
+ARTÍCULO 33. En caso de que el presunto infractor sea extranjero, una vez presentado ante
+el Juez municipal se dará aviso a las autoridades migratorias para los efectos de su
+competencia, sin perjuicio de que se le siga el procedimiento y se le impongan las sanciones
+que haya lugar, según lo previsto en este Reglamento.
+ARTÍCULO 34. Cuando comparezca el presunto infractor ante el Juez, éste le informara del
+derecho que tiene a comunicarse con persona de su confianza que le asista y defienda.
+Bapiamento cio: Poiclo y Buer Gobierno del Munizielo de Acatén de Juárez. Jel
 
 <!-- page: 20 -->
 ## Pagina 20
 
-I.      El nombre y domicilio del recurrente y en su caso  de 
-quien promueva en su nombre y domicilio del representante 
-común.  
-             II.      La resolución o acto administrativo que se impugna.  
-          III.      La autoridad o autoridades que dictaron el acto que se 
-impugna.  
-         IV.      La constancia de notificación al recurrente impugnado o 
-en su defecto la fecha en que bajo protestad de decir verdad 
-manifieste el recurrente que tuvo conocimiento del acto o de 
-la resolución que se impugna.-  
-           V.      El derecho o interés especifico que le asista.  
-         VI.      Los conceptos de violación o en su caso la objeciones a 
-la resolución o acto impugnado.  
-      VII.      La enumeración de las pruebas que ofrezcan:  
-    VIII.      El lugar y la fecha de promoción.  
-     En el escrito se acompañara los documentos probatorios.  
-   
-ARTICULO 50.- En la tramitación de los recursos será admisible 
-toda clase de pruebas excepto la confecional mediante la 
-absolución de posiciones a cargo de los servidores públicos que 
-haya dictado o ejecutado el acto reclamado.  
-   
-ARTICULO 51.- El sindico del Ayuntamiento resolverá la admisión 
-del recurso si el mismo fuere oscuro e irregular prevendrá al 
-promovente para que se le aclare o corrija o complete en el termino 
-de tres días siguientes a que surta efectos la notificación  señalando 
-los defectos que hubiere y con el apercibimiento.  
-   
-ARTICULO 52.- En el mismo acuerdo de admisión del recurso se 
-fijara fecha para el desahogo de las pruebas ofrecidas por el 
-promovente y que hubiera sido omitidas y en su caso la suspensión 
-del acto reclamado.
+GACETA MUNICIPAL  MN.
+ARTÍCULO 35. El Juez Municipal turnará al Ministerio Público los hechos de que tenga
+conocimiento con motivo de sus funciones y que en su concepto puedan constituir delito,
+pero previo a ello el Juez escuchará al elemento aprehensor y en su caso al ofendido y de
+ser procedente le remitirá el servicio a fin de que éste inicie los trámites legales inherentes
+asu competencia, elaborándose al efecto el informe de policia respeclivo que será firmado
+por los que intervienen en el mismo.
+Realizado lo anterior. el mismo elernento de la policia procederá personalmente a canalizar
+el servicio a la representación social correspondiente a efecto de que las partes involucradas
+en el mismo ratifiquen el contenida del informe de policia.
+ARTÍCULO 36, En caso de que el infractor traiga consigo, al momento de su detención,
+bienes gue por su naturaleza no puedan ser ingresados al interior del separo, la autoridad
+los retendrá temporalmente, previo inventario que de los mismos se realice en presencia
+del infractor, debiendo éste revisar dicho inventario y, en caso de estar de acuerdo con su
+veracidad, manifestario con su múbrica,
+Dichos bienes deberán ser devueltos al infractor al momento de que éste cumpla su sanción
+administrativa. Cuando los bienes retenidos hayan sido utilizados presumiblemente en la
+comisión de un delito u sean objeto del mismo, entonces se pondrán a dispasición de la
+autoridad competente.
+En  el inventario que se levante se deberá establecer una cláusula en la que manifieste el
+infractor su conformidad de donar los muebles retenidas a una institución pública de
+beneficencia, en caso de no reclamarlos en un periodo de 3 meses.
+SECCIÓN SEGUNDA
+DE LA DENUNCIA E INFRACCIONES NO FLAGRANTES
+ARTICULO 37. La denuncia de hechos constitutivos de presuntas infracciones no Fagrantes
+se presentará ante el propio Juez Municipal, el que considerará las caracteristicas personales
+del denunciante y los elementos probatorios que presente y, si lo estima fundado, girará
+citalorio al denunciarte y al presunto infractor. Dicho citatario deberá de contener cuando
+menos los siguientes datos:
+|, Escudo de armas del municipio y folio;
+II. El domicilio del Juzgado Municipal:
+II. Nombre y domicilio del presunto infractor;
+IV. Una relación suscinta de la presunta infracción que se le imputa, así como aquellos
+datos que pudieran interesar para los fines del procedimiento;
+V. Fecha y hora para la celebración de la audiencia;
+¡E  A  19
+Reqlarmería de Policia y Suen Goberra del Municipio de Acaán ds Juáraz, Jal.
 
 <!-- page: 21 -->
 ## Pagina 21
 
-ARTICULO 53.- Una vez que hubieren sido rendidas las pruebas y 
-en su caso recibido el informe justificado de la autoridad señalada 
-como responsable el sindico declarara en acuerdo administrativo la 
-integración del expediente junto con un proyecto de resolución del 
-recurso.  
-CAPITULO III  
-Del recurso de reconsideración  
-ARTICULO 54.- Tratándose de resoluciones definitivas que 
-impongan multas procederá el recurso de reconsideración.  
-   
-ARTICULO 55.- El recurso de reconsideración se interpondrá por el 
-recurrente mediante escrito que presentara ante la autoridad que 
-dicto o ejecuto el acto impugnado en la forma y términos 
-mencionados en el articulo 51 del presente reglamento.  
-   
-ARTICULO 56.- La autoridad impugnada remitirá a su Presidente 
-Municipal el escrito presentado por el recurrente junto con un informe 
-justificado sobre los hechos que le atribuyen en dicho escrito, dentro de los 
-cinco días siguientes, a la recepción del recurso. Si la autoridad impugnada 
-no rinde oportunamente a tiempo un informe, se le tendrá de conforme con 
-los hechos manifestados por el promovente en su escrito de interposición 
-del recurso.  
-   
-ARTICULO 57.- El Presidente Municipal resolverá acerca de la 
-admisión del recurso y pruebas ofrecidas por el recurrente, 
-señalando en el mismo escrito de admisión la fecha de desahogo 
-de las pruebas que así requieren y en su caso la suspensión del 
-acto reclamado.  
-   
-ARTICULO 58.- El Presidente Municipal deberá resolver sobre la 
-confirmación, revocación o modificación del acuerdo recurrido, en 
-un plazo de no mayor de quince días  a partir de la fecha de 
-admisión del recurso.
+dd e  v
+O¡!  lAAA  AA  PAG APEC EPTAIMUNICOIPATL  I IT
+VI. Nombre y firma de la persona que lo recibe; y
+VIL Nombre y firma de quien entregue el citatario.
+ARTICULO 38. Si el Juez Municipal considera que el denunciante no aporta elementos
+suficientes, acordará la improcedencia de la denuncia, expresando las razones que tuvo
+para dictaminar su determinación.
+ARTICULO 39. Si el citado presunto infractor no compareciera al segundo citatorio, el Juez
+Municipal, podrá hacerlo comparecer por medio de la fuerza pública, y procederá conforme
+alo establecido en el artículo 13 fracción XV del presente reglamento. $1 no fuera posible la
+comparecencia del citado, la audiencia se celebrará en su rebeldía y de acreditarse su
+presunta responsabilidad se emitirá la resolución correspondiente.  En caso de que el
+denunciante no compareciere a la audiencia se archivará su reclamación como asunto
+concluido.
+ARTICULO 40. La audiencia ante el Juez Municipal iniciará con la lectura del escrito de
+denuncia.  si lo hubiere, o la declaración del denunciante si estuviera presente, quen en su
+caso podrá ampliarla. Posteriormente dará el uso de la woz al presunto infractor para que
+manifieste lo que a su derecho convenga y ofrezca pruebas.
+ARTICULO 41, Si fuere necesaria la presentación de nuevas pruebas o no fuera posible en
+ese momento desahogar las aceptadas, el Juez Municipal suspenderá la audiencia y fijará
+día y hora para su continuación.
+ARTICULO 42. Si las partes en conflicta no llegasen a una conciliación y de lo actuado por
+el Juez Municipal se desprenden fehacientemente elementos que acrediten la presunta
+responsabilidad del infractor. se emitirá la resolución que corresponda.
+SECCIÓN TERCERA
+DE LAS AUDIENCIAS
+ARTÍCULO 43. Tratándose de infracciones, el procedimiento será oral y público, o privado
+cuando el Juez por motivos graves así lo determine. Tendrá el caracter de sumario
+concretándose a una sola audiencia. Una vez desahogada ésta, se elaborará el respectivo
+informe de policía que será firmado por los gue intervengan en el mismo.
+20  AA  A A
+Repamnento co Polea y Boer Gobierno del Municipio de Aceñilán da Juéraz, Jal.
 
 <!-- page: 22 -->
 ## Pagina 22
 
-CAPITULO IV  
-De la suspensión del acto reclamado  
-ARTUCILO 59.- procederá la suspensión del acto reclamado, si es 
-solicitado al promoverse el recurso y existe a juicio de la autoridad que 
-resuelve sobre su admisión, siempre que al concederse, no se siga un 
-perjuicio al interés social ni se convenga disposiciones de orden público.  
-   
- 
-En el acuerdo de admisión del recurso, la autoridad podrá 
-decretar la suspensión del acto reclamado que tendrá como 
-consecuencia el mantener las cosas en el estado que se 
-encuentren y en el caso de las clausuras, restituirlas temporalmente 
-a la situación que guardaban antes de ejecutarse el acto reclamado, 
-hasta en tanto se resuelve el recurso.  
- 
-Si la resolución reclamada impuso una multa, determino un 
-crédito fiscal a puede ocasionar daños y perjuicios a terceros debe 
-garantizarse debidamente su importe y demás consecuencias 
-legales como requisito previo para conceder la suspensión en forma 
-y términos indicados en la ley de Hacienda.  
-CAPITULO V  
-Del juicio de nulidad  
-ARTICULO 60.- En contra de las resoluciones dictadas por la autoridad 
-municipal al resolver los recursos, podrá interponerse el juicio de nulidad 
-ante el Tribunal Administrativo del Estado de Jalisco.  
-   
-ARTICULOS TRANSITORIOS  
-   
-ARTICULO PRIMERO.- En tanto no se nombre un Juez Municipal su 
-función la recaerá el Sindico.  
-   
-ARTICULO SEGUNDO.- En tanto no se nombre un Director de 
-Seguridad Publica Municipal su función recaerá en el Comandante 
-en turno.
+e  AL
+A  AGA  CEATA AMUNICIAPAL  A  A  >  | “EEn  Ñ|
+|  ARTÍCULO 44. La audiencia se iniciará con la declaración del elememo de la policía que
+|  hubiese practicado el arresto. Dicho servidor público deberá justificar la presentación del
+|  infractor. Si no lo hace incurrirá en responsabilidad en los términos de las leyes aplicables,
+ordenándose la improcedencia del servicio.
+ARTÍCULO 45. Sial principio o después de iniciada la audiencia, el presunto infractor acepta
+la responsabilidad en la comisión de la infracción imputada tal y como se le atribuye,  al
+Juez valorando la confesión del infractor conforme a las reglas de la sana crítica, dictará de
+inmediato su resolución debidamente fundada y molivada. Sel presunto infractor no acepta
+los cargos se continuará el procedimiento, y si resulta responsable se le aplicará al mismo
+la sanción que legalmente le corresponda.
+ARTÍCULO 46. Inmediatamente después de la declaración del policía, continuará la auclencia
+con la intervención que el Juez debe conceder al presunto infractor para que manifieste lo
+que a su derecho convenga y ofrezca pruebas por si, por persona de su confianza o por
+medió de su defensor si estuviera presente.
+ARTÍCULO 47. Para comprobar la responsabilidad o inocencia del presunto infractor, se
+podrán ofrecer todos los medios de prueba contemplados en el Código de Procedimientos
+Penales para el Estado de Jalisco,
+SECCIÓN CUARTA
+DE LA RESOLUCIÓN
+ARTÍCULO 48. Concluida la audiencia, el Juez de inmediato examinará y valorará las pruebas
+presentadas y resolverá si el presunto infractor es o no responsable de las infracciones que
+se le imputan, debiendo fundar y motivar su determinación conforme a este Reglamento,
+así como alos demás ordenamientos aplicables. Lo anteriortendrá lugar en el respectivo
+informe de policia que al efecto se elabore.
+ARTÍCULO 49. Cuando de la infracción cometida se deriven daños y perjuicios que deban
+reclamarse por la vía civil, el Juez, en funciones de conciliador, procurará su satisfacción
+inmediata, lo que tomará en cuenta en favor del infractor para los fines de la individualización
+de la sanción 0 de la conmutación.
+ARTÍCULO 50. En todo caso, al resolwer la imposición de una sanción, el Juez apercibirá al
+infractor para que no reincida haciéndole saber las consecuencias sociales y jurídicas de
+(  __u=orÁzñzh  A  A  21
+Reglamento de Policia y Suen Gobierño del Municipio de Acatán da sñraz, de
 
 <!-- page: 23 -->
 ## Pagina 23
 
-ARTICULO TERCERO.- Este reglamento entrara en vigor al tercer 
-día de su publicación en la gaceta Municipal de Acatlan de Juárez, 
-Jalisco, abrogándose en su totalidad el anterior reglamento.  
-   
-ARTICULO CUARTO.- Una vez publicado el presente reglamento, 
-remítase una copia al Congreso del Estado, para su comprendido 
-en la biblioteca del poder Legislativo en los términos del articulo 42 
-fracción VII, de la Ley del Gobierno y la Administración Publica 
-Municipal del Estado de Jalisco.  
-   
-ARTICULO QUINTO.- Se faculta a los ciudadanos Presidente 
-Municipal y Secretario General y Sindico, a suscribir la 
-documentación inherente al cumplimiento del presente acuerdo.  
-   
- 
-Para su publicación y observancia, promulgo el presente 
-reglamento de Policía y Buen Gobierno de Acatlan de Juárez, 
-Jalisco con fecha del día 29 de Mayo del 2002.  
-   
-SEGUNDO. Este reglamento entrara en vigor el tercer día 
-siguiente a su publicación en al gaceta oficial del municipio.  
-   
-TERCERO. Una vez publicado el presente reglamento 
-remítase a la Biblioteca del Honorable Congreso del 
-Estado, en los términos del articulo 39, fracción I, 
-numeral 3 de la ley Orgánica Municipal de Estado.  
-   
-CUARTO. Se faculta a los ciudadanos Presidente 
-Municipal 
-y 
-Secretario 
-General, 
-a 
-suscribir 
-la 
-documentación inherente al cumplimiento del presente 
-acuerdo.
+FL  E,
+a  GACETA MUNICIPAL
+su conducta, así como de los medios de defensa que le otorgan las disposiciones legales
+para impugnar la resolución.
+ARTÍCULO 51. Emitida la resolución, el Juez la notificará inmediata y personalmente al
+|  presunto infractory al denunciante si lo hubiere o estuviera presente.
+ARTÍCULO 52. Sil presumo infractor resulta no ser responsable de la infracción imputada,
+el Juez resolverá en ese sentido y le autorizará que se retire de inmediato. Si resulta
+responsable, al notificarle la resolución, el Juez le informará que podrá elegir entre cubrir la
+multa o cumplir el arresto que le corresponda: si sólo estuviera an posibilidad de pagar
+parte de la multa, se le recibirá el pago parcial y el Juez le permutará la diferencia por un
+arresto en la proporción que le corresponda a la parte no cubierta, subsistiendo esta
+posibilidad durante el tiempo de arresto del infractor.
+Para la imposición de la sanción, el arresto se compulará desde el momento de la detención
+del infractor.
+ARTICULO 53. Respecto a las resoluciones de responsabilidad que emita el Juez Municipal,
+se notificarán personalmente al infractor para que dé cumplimiento a la misma. En caso
+negativo, la sanción se elevará a la categoría de crédito fiscal para que la Tesorería Municipal.
+en uso de las facultades inferentes a su competencia, haga efectiva la misma,
+En el supuesto de que la determinación del Juez Municipal resulte ser improcedente, se
+notificará la respectiva resolución a las partes en conflicto.
+ARTÍCULO 54. Los jueces inormarán al Sindica y al Director de la Policía de las resoluciones
+que pronuncien.
+ARTÍCULO 55. En el caso de las personas a quienes se haya impuesto una multa, opten por
+impugnaria por los medios de defensa previstos en el presente Reglamento, el pago que se
+hubiere efectuado se entenderá bajo protesta,
+ARTICULO 56. Los Jueces Municipales integrarán un sistema de información en donde
+verificarán los antecedentes de los infractores para los efectos de la individualización de las
+sanciones.
+CAPÍTULO IV
+DE LA INTEGRACIÓN DE LOS JUZGADOS MUNICIPALES
+22 A  A
+Reglamento de Policía y duen Gobiame del Miniapa de Ácallón de Juérrz, «ll
 
 <!-- page: 24 -->
 ## Pagina 24
 
-Para su publicación y observancia, promulgo el 
-presente Reglamento de Policía y Buen Gobierno para 
-el Municipio de Acatlan de Juárez, Jalisco a los 29 días 
-del mes de Mayo del 2002.  
-   
-EL PRESIDENTE MUNICIPAL 
-DE  
-ACATLAN DE JUÁREZ, JAL.  
-   
-DR. MARTÍN DÁVALOS GOMEZ  
-   
-VICE-PRESIDENTE 
- 
- 
- 
- 
-REGIDOR  
-I. Q. JAVIER SALVADOR SAHAGUN G.      ING. HECTOR HERNANDEZ MORENO  
-   
-   
-   
-REGIDOR 
- 
- 
- 
- 
- 
- 
-REGIDOR  
-   
-C. MARTÍN MEDINA VAZQUEZ 
- 
-     C. LORENZO ANDRADE AGUILAR  
-   
-   
-   
-REGIDOR 
- 
- 
- 
- 
- 
- 
-REGIDOR  
-   
-C. MA. ELBA GUTIERREZ RUIZ 
- 
-       C. MA. GPE. PEREZ OCEGUERA
+GACETA MUNICIPAL  MN >
+ARTICULO 57. En el Municipio de Acatlán de Juárez, habrá por lo menos un Juez Municipal
+y un Secretario de Juzgado, que serán Nombrado Por el Pleno del Ayuntamiento.
+ARTICULO 58. Cada Juzgado contara con un Juez, un Secretario y los recursos humanos y
+materiales suficientes para el debido funcionamiento del mismo
+ARTICULO 59. Para ser juez municipal se deben reunir los requisitos establecidos en el
+artículo 57 de la Ley del Gobierno y la Administración Pública Municipal del Estado de
+Jalisco.
+ARTÍCULO 60. Para ser Secretario del juzgado se deben reunir los siguientes requisitos:
+|, Ser mexicano por nacimiento en pleno ejercicio de sus derechos;
+Il, Tener cuando menos 22 años cumplidos al momento de su designación:
+111, Demostrar haber cursado la enseñanza media superior, con documento registrado
+ante la autoridad correspondiente;
+IV. No haber sido condenado en sentencia ejecutoria por delito intencional; y
+Y. Haber aprobado el examen correspondiente en los términos de este Reglamento,
+ARTÍCULO 61. Al Secretario del Juzgado le corresponda:
+|, Suplirlas ausencias del Juez, caso en el cual los informes de policia o certificaciones
+los autorizará con la anotación por ministerio de ley;
+Il Expedir las constancias sobre hechos resueltos que solicite el denunciante, el
+infractor o quien tenga interés legítimo:
+III. Describir detalladamente, retener, custodiary devolver los objetos y valores de
+los presuntos infractores, previo recibo que expida. No podrá devolver los objetos
+que por su naturaleza sean peligrosos, en cuyo caso, deberá remitirlos al lugar que
+determine el Juez municipal, pudiendo ser reclamados ante éste cuando proceda;
+IV. Llevar el control de la correspondencia, archivos y registros del juzgado;
+W. Auxiliar al Juez en el ejercicio de sus funciones:
+WI. Remitir a los infractores arrestados, a los lugares destinados al cumplimiento de
+arrestos, debidamente relacionados y custodiados por elementos de la policia: y
+VIL. Las demás que le asigne el Juez Municipal.
+ARTÍCULO 62. Los jueces podrán solicitara los servidores públicos los datos. informes o
+documentos sobre asuntos de su competencia, para mejor proveer.
+ARTÍCULO 63. El Juez dentro del ámbito de su competencia y bajo su estricta responsabilidad,
+cuidará que se respete la dignidad y los derechos humanos y por tanto, impedirá todo
+A  A  23
+Reglamerño de Policia y Buen Gobierro del Muricipo de Acecán de Juáraz, Jal.
 
 <!-- page: 25 -->
 ## Pagina 25
 
-REGIDOR 
- 
- 
- 
- 
- 
- 
-REGIDOR  
-   
-LIC. ANTONIO LOPEZ RAMIREZ 
- 
-C. SALVADOR VIGIL GALVAN  
-   
-   
-   
-REGIDOR 
- 
- 
- 
- 
- 
- 
-REGIDOR  
-   
-C. AGNES MARICELA MONTES DE OCA 
-      C. JAIME MEDINA GARCIA  
-   
-   
-EL SECRETARIO GENERAL  
-   
-LIC. LUIS GERARDO MADRIGAL RODRIGUEZ
+al  A
+maltrato, abuso físico o verbal, o cualquier tipo de incomunicación, exacción 0 coacción
+moral en agravio de los infractores o personas que comparezcan al juzgado
+ARTÍCULO 64. Para conservar el orden en el juzgado durante el procedimiento, el Juez
+podrá imponer las siguientes correcciones disciplinarias:
+l, Amonestación;
+ll. Multa por el equivalente de uno a treinta días de salario mínimo. Tratándose de
+jornaleros, Obreros, trabajadores no asalariados, personas desempleadas o sin
+ingresos, se estará a lo dispuesto por el artículo 22 de este Reglamento; y
+lll Arresto hasta por 24 horas
+CAPÍTULO V
+DE LA PREVENCIÓN Y LA CULTURA CÍVICA
+ARTÍCULO 65. El Presidente Municipal, en la promoción y fomento de una cultura de
+convivencia vecinal armónicay pacífica, deberá tomaern cuenta los siguientes lineamientos:
+|. Todo habitante de Acatlán de Juárez  tiene derecho a disfrutar de un ambiente
+social armónico y pacífico, porque ello favorece el mejoramiento de su calidad de
+vida;
+Il La prevención de la comisión de infracciones y la cultura cívica, son la base de
+las relaciones armónicas y pacíficas de la comunidad; y
+lll Las autoridades y los particulares deben asumir la responsabilidad de conservar
+la armonía en las relaciones vecinales. La autoridad administrativa garantizará el
+cumplimiento de los objetivos planteados a traves de la coordinación y
+funcionamiento de sus unidades y órganos, así como el fomento de la educación
+cívica de la comunidad.
+ARTICULO 66. El Presidente Municipal promoverá la incorporación de contenidos cívicos
+enlos diversos ciclos educativos, especialmente en el nivel básico, dando mayor atención
+a las conductas y a la prevención de las infracciones previstas en este Reglamento.
+ARTÍCULO 67. Para el fomento de actividades que exaltan los valores cívicos nacionales.
+estatales, regionalesy locales, el Presidente Municipal dispondrá programas permanentes
+para el fortalecimiento de la conciencia patriótica.
+Los propietarios o, en su caso, los poseedores de fincas comerciales o habitacionales
+ubicadas en el municipio de Acatlán de Juárez  participarán de una obligación cívica al
+adomar las fachadas de las mismas con arreglos patrios los días festivos, para lo cual el
+Ayuntamiento deberá difundirlos con la anticipación debida.
+24 AAA
+Aeglemento de Policiay Busn Goblsmo del Municipldos Acatlán de Juérez, Jal.
+
+<!-- page: 26 -->
+## Pagina 26
+
+GACETA MUNICIPAL  Gl = y
+Se consideran días festivos: el DS y 24 de febrero; 21 de marzo; 05 de mayo; 16 de
+septiembre; 20 de noviembre y los demás que disponga las autoridades federal, estacal y
+municipal.
+CAPÍTULO VI
+DE LA PARTICIPACIÓN VECINAL
+ARTÍCULO 68. El Presidente Municipal a través de la Dirección de Desarrollo Social diseñará
+y promoverá programas de participación vecinal que tenderán a lo siguiente:
+L Procurar el acercamiento de los jueces y la comunidad a fin de propiciar una
+mayor comprensión y participación en las funciones que desarrollan:
+IL Establecer vínculos permanentes con los orupos organizados y los habitantes de
+Acatlán de Juárez en general. para la captación de los problemas y fenómenos
+sociales que los aquejan en materia de este Reglamento;
+lll. Organizar la participación vecinal para la prevención de las infracciones: y
+IV Promover la información, canacitación y difusión de una cultura integral de
+convivencia armónica y pacifica.
+CAPÍTULO VII
+DE LOS RECURSOS ADMINISTRATIVOS
+SECCIÓN PRIMERA
+DISPOSICIONES GENERALES
+ARTÍCULO 69. Se entiende por recurso administrativo, todo medio legal de que dispone el
+particular que se considere afectado en sus derechos o intereses por un acto administrativo
+determinado, para obtener de la autoridad gdministrativa una revisión del propio acto a fin
+de que dicha autoridad lo revoque, modifique ú confirme, según el caso.
+ARTÍCULO 70, El particular que se considere afectado en sus derechos o intereses por un
+acto de la autoridad municipal, podrá interponer como medio de defensa los Recursos de
+Revisión o Reconsideración, según el caso.
+AAA  A AE  25
+Reglarnerto de Policia y Buen Gobemo del Municipio de Acallár de Juárez, Jal.
+
+<!-- page: 27 -->
+## Pagina 27
+
+GACETA MUNICIPAL
+ñ A  A  A E E A A  A
+SECCIÓN SEGUNDA
+DEL RECURSO DE RECONSIDERACION
+ARTÍCULO 71. En contra de los actos y procedimientos precisados en el articulo siguiente,
+y que emanen de las Autoridades Fiscales Municipales, solo procederá el Recurso
+Administrativo de Reconsideración; sin embargo, el afectado podrá optar entre interponer
+el recurso a que se refiere este capítulo, o demandar su nulidad ante el Tribunal de lo
+Administrativo del Estado, siguiendo el procedimiento establecido para este efecto, en la
+Ley Orgánica del propio Tribunal y en la del Procedimiento Administrativo.
+La Resolución que se dicte en el recurso de reconsideración será también impuanable en el
+citado Tribunal,
+ARTÍCULO 72. Este recurso procederá:
+|. Contra resoluciones definitivas en que se delerrinen créditos fiscales, o se niegue
+la devolución de las cantidades pagadas indebidamente,
+Il. Contra él procedimiento ejeculivo cuando se afirme:
+al  Que el crédito que se exige se ha extinguido por cualquiera de los medios
+que para el efecto establezca esta Ley;
+b)  Que el monto del crédito es interior al exigido; y
+Il. En los casos en que las notificaciones se hicieren en contravención a las
+disposiciones legales,
+La declaratoria de nulidad de notificación traerá como consecuencia la de las actuaciones
+posteriores a la notificación anulada, que tenga relación con ella.
+Cuando se haya interpuesto algún medio de defensa, ante el Tribunal de lo Administrativo,
+será imarocedente la solicitud de nulidad de notificaciones ante la Autoridad Administrativa,
+mediante el Recurso de Reconsideración, y se hará valer mediante ampliación de la demanda
+respectiva.
+ARTÍCULO 73. El superior jerárquico de la autoridad señalada como responsable, resolverá
+acerca de la admisión del Recurso y las pruebas ofrecidas por el recurrente, señalando en
+el mismo escrito de admisión, la fecha del desahogo de las pruebas que asilo requieren y
+en su caso la suspensión del acto reclamado.
+ARTÍCULO 74, El superior jerárquico de la autoridad impugnada, deberá resolver sobre la
+confirmación, revocación o modificación del acuerdo recurrido, en un plazo no mayor a
+quince días a partir de la techa de admisión del recurso.
+26  q  ___ _
+Raglanemo de Pelkcla y Buen Goblemo del Municpia de Acatlán de Juárez, dal.
+
+<!-- page: 28 -->
+## Pagina 28
+
+GACETA MUNICIPAL  Ó  -ú
+SECCIÓN TERCERA
+DEL JUICIO DE NULIDAD
+ARTÍCULO 75. En contra de las resoluciones dictadas porla Autoridad Municipal al resolver
+los recursos. podra interponerse el Juicio de Nulidad ante el Tribunal de lo Administrativo.
+ARTÍCULOS TRANSITORIOS:
+ARTÍCULO PRIMERO. Este Reglamento entrará en vigor al día siguiente de su publicación
+en la Gaceta Municipal.
+ARTICULO SEGUNDO, Se abroga el Reglamento de Policia y Buen Gobierno para el Municipio
+de Acatlán de Juárez, Jalisco de fecha 29 del mes de mayo del 2002,
+ARTÍCULO TERCERO.  Se dejan sin efecto todas las disposiciones que se opongan al
+presente Reglamento.
+Salón de sesiones del H. Ayuntamiento
+Acallán de Juárez, Jalisco, a 31 de mayo del 2010
+Regidor Presidente de la Comisión Edilicia Permanente de Reglamentos
+FERNANDO RUIZ SERRANO
+(RUBRICA)
+REGIDOR VOCAL  REGIDOR VOCAL
+ALFREDO ZARATE MENDOZA  MARÍA DE JESUS VILLEGAS SOTELO
+(RÚBRICA)  (RÚBRICA)
+A  |  27
+Reglamento de Policta y Buen Soblemao dal Murrcipio de Acallán de Juésez, Jal.
+
+<!-- page: 29 -->
+## Pagina 29
+
+"a A  GACETA MUNICIPAL
+d8
+En merito de lo anterior, mando seimprima, publique, divulgue y se dé el debido cumplimiento.
+Emitido en Palacio de Gobierno, sede del Poder Ejecutivo del Municipio de Acatlán de
+Juárez, Jalisco, al primer día del mes de agosto del 2010.
+El Presidente Constitucional del Municipio
+EDGAR SANTIAGO AVIÑA MEJÍA
+(RÚBRICA)
+El Secretario Ganeral del Municipio
+FRANCISCO JAVIER GUTIÉRREZ DE JESUS
+(RUBRICA)
+Gaceta Municipal
+Número 001/2010
+Se terminó de imprimir el 01
+del mes de agosto del 2010 en
+Acatlán de Juárez, Jalisco.
+28 A A  A
+Reglamentdoe Pobcía y Buen Gobierno del Municipio de Acatlán da Juárez, ¿al

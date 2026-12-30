@@ -6,8 +6,8 @@ category: municipio-valle-de-guadalupe
 pillars: pilar-09,pilar-08
 authority: "Ayuntamiento de Valle de Guadalupe"
 url: https://valledeguadalupe.gob.mx/sitevgpe/data/Dependencias/Sindicatura/Reglamentos/2021-2024/Reglamento%20de%20Gobierno%20y%20Administraci%C3%B3n%20P%C3%BAblica%20.pdf
-retrieved_at: 2026-12-27T22:28:42Z
-sha256: 76e15da76f6f0a159083e47d0a48ffa8b584aa3000cbcfbb0d76f987e3522146
+retrieved_at: 2026-12-30T17:32:51Z
+sha256: 8dcf5412e8509ef85a6fea39ab71bdafef7585c7f30c1e3a077319e9026cda27
 pages: 84
 ---
 

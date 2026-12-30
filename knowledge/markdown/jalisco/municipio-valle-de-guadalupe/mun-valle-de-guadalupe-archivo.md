@@ -6,8 +6,8 @@ category: municipio-valle-de-guadalupe
 pillars: pilar-16
 authority: "Ayuntamiento de Valle de Guadalupe"
 url: http://valledeguadalupe.gob.mx/sitevgpe/data/Dependencias/Sindicatura/Reglamentos/2024-2027/Reglamento%20Archivo%20M.pdf
-retrieved_at: 2026-12-27T22:28:42Z
-sha256: 4fde970463089372997624817140834d0c008f1f187099abc955a0c0acda1d72
+retrieved_at: 2026-12-30T17:32:51Z
+sha256: a6d3407333f6aa90ce69aef817ff2589850f8a64a8c465e811cee78ecd11878a
 pages: 14
 ---
 
@@ -37,7 +37,7 @@ FUNDAMENTO JURÍDICO
 Con base en lo establecido en el artículo 115 constitucional fracción II, articulo 77 de la Constitución del 
 Estado de Jalisco y el artículo 37 fracción II 40,42 y 44 de la Ley de Gobierno y la Administración Pública 
 Municipal, del estado de Jalisco
-Artículo 1: El Archivo Municipal es el área perteneciente al H. Ayuntamiento que tiene por función di­
+Artículo 1: El Archivo Municipal es el área perteneciente al H. Ayuntamiento que tiene por función di-
 fundir, facilitar los usos de la información bajo su resguardo y conservar en condiciones adecuadas los 
 acervos del Archivo Municipal.
 Artículo 2: En lo no previsto por el presente Reglamento, de manera supletoria se tomarán en cuenta las 
@@ -63,7 +63,7 @@ lV. Disponibilidad: las medidas adecuadas para la fácil localización de los do
 
 REGLAMENTO DE 
 ARCHIVO MUNICIPAL
-V. Integridad: Conservar los documentos de manera que siempre se encuentren en las me­
+V. Integridad: Conservar los documentos de manera que siempre se encuentren en las me-
 jores condiciones posibles para cuidar la información contenida y veracidad de los mismos. 
 Vl. Procedencia: Conservar el origen de cada fondo documental producidos dentro del H. 
 Ayuntamiento para su distinción y orden cronológico. 
@@ -71,7 +71,7 @@ Artículo 5: Para los efectos del presente Reglamento se entenderá por:
 l. Archivo de Concentración: el integrado por los documentos transferidos desde las áreas 
 o unidades productoras, cuyo uso y consulta es esporádico y que permanecen ahí hasta su 
 disposición documental. 
-ll. Archivo Histórico: el integrado por documentos de conservación permanente y de rele­
+ll. Archivo Histórico: el integrado por documentos de conservación permanente y de rele-
 vancia para la memoria municipal y estatal de carácter público. 
 lll. Archivo de Trámite: el integrado por documentos de archivo de uso cotidiano emitidos 
 por cada dependencia y que conservan en la misma antes de ser transferidos al archivo de 
@@ -79,15 +79,15 @@ concentración
 lV. Área Coordinadora de Archivo: encargada de promover y vigilar el cumplimiento del 
 presente Reglamento y demás disposiciones en materia de archivo, así como coordinar las 
 áreas operativas del sistema Institucional de archivo municipal. 
-V. Baja documental: eliminación de los documentos cuya vigencia haya prescrito de sus va­
+V. Baja documental: eliminación de los documentos cuya vigencia haya prescrito de sus va-
 lores administrativos, legales, fiscales o contables, y en su caso plazos de conservación, 
 siempre y cuando no posea valores históricos. 
 Vl. Catálogo de disposición documental: el registro general y sistemático que identifica los 
 valores documentales, la vigencia documental, los plazos de conservación y la disposición 
 documental. 
-Vll. Ciclo vital: las etapas por las que atraviesan los documentos de archivo desde su pro­
+Vll. Ciclo vital: las etapas por las que atraviesan los documentos de archivo desde su pro-
 ducción o recepción hasta su baja documental o transferencia a un archivo histórico. 
-Vlll. Cuadro general de clasificación archivística: el instrumento técnico que refleja la es­
+Vlll. Cuadro general de clasificación archivística: el instrumento técnico que refleja la es-
 tructura de un archivo con base en las series documentales generadas por las atribuciones 
 y funciones de cada dependencia. 
 lX. Datos abiertos: los datos que sean de acceso público y que también son accesibles en 
@@ -99,13 +99,13 @@ línea y puedan ser usados y redistribuidos.
 REGLAMENTO DE 
 ARCHIVO MUNICIPAL
 X. Disposición documental: la selección sistemática de los expedientes de los archivos de 
-trámite o de concentración cuya vigencia documental o uso ha prescrito con el fin de reali­
+trámite o de concentración cuya vigencia documental o uso ha prescrito con el fin de reali-
 zar transferencias ordenadas o bajas documentales. 
 Xl. Documento de archivo: aquel que registra un hecho, acto administrativo, jurídico, fiscal 
 o contable producido en cada dependencia en el ejercicio de sus facultades. 
 Xll. Documento histórico: los que se preservan permanentemente porque poseen valores 
 evidénciales, testimoniales e informativos relevantes. 
-Xlll. Ficha técnica de valoración documental: el instrumento que permite identificar, anali­
+Xlll. Ficha técnica de valoración documental: el instrumento que permite identificar, anali-
 zar y establecer el contexto y valoración de la serie documental. 
 XlV: Fondo: Nombre que se le dará al sujeto obligado que emite un conjunto de documentos 
 relacionados entre sí. 
@@ -126,7 +126,7 @@ en el desarrollo de una misma atribución general integrados en expedientes de a
 un asunto o trámite en específico. 
 XXl: Sub serie: la división de la serie documental. 
 XXll: Resguardo digital: los medios además de papel, audiovisuales, fotográficos, fílmicos 
-digitales y electrónicos en los cuales se contiene la información que se encuentra en los ar­
+digitales y electrónicos en los cuales se contiene la información que se encuentra en los ar-
 
 <!-- page: 5 -->
 ## Pagina 5
@@ -134,20 +134,20 @@ digitales y electrónicos en los cuales se contiene la información que se encue
 REGLAMENTO DE 
 ARCHIVO MUNICIPAL
 chivos de trámite, concentración e histórico. 
-XXlll. Sistema institucional: el conjunto de registros, procesos, procedimientos, criterios, es­
-tructuras, herramientas y funciones archivísticas del H. Ayuntamiento de Valle de Guadalu­
+XXlll. Sistema institucional: el conjunto de registros, procesos, procedimientos, criterios, es-
+tructuras, herramientas y funciones archivísticas del H. Ayuntamiento de Valle de Guadalu-
 pe, Jalisco. 
 XXIV: Sistema Estatal: el Sistema de Archivos del Estado de Jalisco. 
 XXV: Transferencia primaria: el traslado de los documentos de archivo de trámite al archivo 
 de concentración. 
 XXVl: Transferencia secundaria: el traslado del archivo de concentración al archivo histórico. 
-XXVll: Valoración documental: análisis e identificación de los valores documentales consis­
-tente en el estudio de la condición de los documentos que les confiere características especí­
+XXVll: Valoración documental: análisis e identificación de los valores documentales consis-
+tente en el estudio de la condición de los documentos que les confiere características especí-
 ficas en los archivos de trámite, de concentración o histórico, con la finalidad de establecer 
 criterios finales para su destino final, así como para su disposición documental a través de 
 los plazos de vigencia. 
 XXVlll: Vigencia documental: periodo durante el cual un documento de archivo mantiene 
-sus valores administrativos, legales, fiscales o contables de conformidad con las disposicio­
+sus valores administrativos, legales, fiscales o contables de conformidad con las disposicio-
 nes legales aplicables. 
 CAPÍTULO ll
 DE LAS AUTORIDADES COMPETENTES
@@ -165,8 +165,8 @@ ARCHIVO MUNICIPAL
 CAPÍTULO lll
 DEL TITULAR DEL SUJETO OBLIGADO
 Artículo 7: El Titular del Sujeto Obligado en conjunto con el Área coordinadora de Archivo del Estado 
-podrán celebrar convenios con la Dirección General de Archivos del Estado cuando sea necesario el res­
-guardo de diferentes expedientes que integren documentos con valores históricos para su debido res­
+podrán celebrar convenios con la Dirección General de Archivos del Estado cuando sea necesario el res-
+guardo de diferentes expedientes que integren documentos con valores históricos para su debido res-
 guardo con la finalidad de proteger el patrimonio documental del H. Ayuntamiento, así como solicitar 
 asesoría y capacitaciones en materia archivística a los diferentes organismos del Estado especializados 
 en la materia. 
@@ -178,7 +178,7 @@ Artículo 9: Por brindar información cuando así se solicite, se cobrará de ac
 Municipal de año en curso. 
 CAPÍTULO V
 DE LAS DEPENDENCIAS Y EL RESPALDO DIGITAL
-Artículo 10: El buen estado y conservación de los documentos que emita cada dependencia será res­
+Artículo 10: El buen estado y conservación de los documentos que emita cada dependencia será res-
 ponsabilidad de ellos mientras se encuentren en su respectivo archivo de trámite. 
 Artículo 11: Los archivos y documentos que se emitan en las dependencias de Registro Civil y Catastro 
 Municipal se regirán bajo la normativa de su materia.
@@ -188,33 +188,33 @@ Municipal se regirán bajo la normativa de su materia.
 
 REGLAMENTO DE 
 ARCHIVO MUNICIPAL
-Artículo 12: La organización, resguardo y administración de los documentos de archivo de las depen­
-dencias a las que hace referencia el artículo anterior estarán únicamente bajo su responsabilidad, pu­
+Artículo 12: La organización, resguardo y administración de los documentos de archivo de las depen-
+dencias a las que hace referencia el artículo anterior estarán únicamente bajo su responsabilidad, pu-
 diendo pedir auxilio al Área coordinadora de archivo para el resguardo de documentos o capacitación 
 en materia de archivo. 
 Artículo 13: Se contará con un respaldo digital de todo documento que exista en los archivos de trámite, 
-concentración e histórico. Así mismo, cada dependencia será la encargada de realizar su debido respal­
+concentración e histórico. Así mismo, cada dependencia será la encargada de realizar su debido respal-
 do digital mediante escaneo y entregar en memoria usb, cada trimestre al Área coordinadora de Archivo 
 antes de realizar la transferencia primaria.
 l. La información digital deberá estar organizada por carpetas de forma mensual 
 ll. en cada una de las carpetas mensuales se guardarán con respectivo código clasificador 
 que contendrá la sección y series que se emiten en cada dependencia; conteniendo como 
-mínimo oficios emitidos, oficios recibidos, oficios de la unidad de transparencia; y las de­
+mínimo oficios emitidos, oficios recibidos, oficios de la unidad de transparencia; y las de-
 más necesarias dentro de sus funciones. 
-lll. El Coordinador de archivo tiene la facultad para que de manera enunciativa se modifi­
+lll. El Coordinador de archivo tiene la facultad para que de manera enunciativa se modifi-
 que la estructura organizacional de los archivos del resguardo digital que sean entregados 
 por las dependencias en caso de no acatar las disposiciones del párrafo anterior. 
  
- Artículo 14: En caso de no haberse recibido o emitido ningún tipo de documento durante los tres me­
+ Artículo 14: En caso de no haberse recibido o emitido ningún tipo de documento durante los tres me-
 ses antes de entregar el respaldo digital de cada dependencia se deberá realizar un oficio dirigido al 
 Encargado del Área Coordinadora de Archivo para constar de la inexistencia de documentos.  
 Artículo 15: Las auditorías archivísticas las deberá realizar el Titular del Órgano Interno de Control cada 
-año. Previniendo de cualquier desperfecto a quien recaiga la responsabilidad del Archivo ya sea de trá­
+año. Previniendo de cualquier desperfecto a quien recaiga la responsabilidad del Archivo ya sea de trá-
 mite, concentración e histórico. 
-Artículo 16: Todo servidor público durante el ejercicio de sus funciones en el H. Ayuntamiento, al reti­
+Artículo 16: Todo servidor público durante el ejercicio de sus funciones en el H. Ayuntamiento, al reti-
 rarse de sus funciones deberá entregar al Titular del Órgano Interno de Control todos los documentos 
 que hayan estado bajo su custodia para que haga lo conducente de acuerdo a sus funciones, debiendo 
-este último dar parte al Área coordinadora de archivo municipal para hacer las anotaciones correspon­
+este último dar parte al Área coordinadora de archivo municipal para hacer las anotaciones correspon-
 dientes.  
 Artículo 17: Las dependencias y personal de éstas deberán registrarse y pedir ingreso previo al Área
 
@@ -223,7 +223,7 @@ Artículo 17: Las dependencias y personal de éstas deberán registrarse y pedir
 
 REGLAMENTO DE 
 ARCHIVO MUNICIPAL
-coordinadora de archivo cuando así sea necesario en caso de ingreso o egreso de material de archi­
+coordinadora de archivo cuando así sea necesario en caso de ingreso o egreso de material de archi-
 vo para que el encargado haga las anotaciones pertinentes. Así como mantener el orden en el que se 
 encuentra el material archivístico, el personal tiene la obligación de dejar las cajas en el lugar que se 
 encontraban. 
@@ -234,7 +234,7 @@ Artículo 18: Será quien vigile la operación y cumplimiento de las presentes d
 que se involucren en el sistema de archivo institucional.  
 Artículo 19: El Área Coordinadora del Archivo Municipal podrá encomendar distintas comisiones a los 
 miembros del Grupo Interdisciplinario a fin de que coadyuven en la organización de éste. 
-Artículo 20: El Coordinador de Archivo deberá elaborar un Programa Anual de Archivo que debe presen­
+Artículo 20: El Coordinador de Archivo deberá elaborar un Programa Anual de Archivo que debe presen-
 tar al titular del sujeto obligado, en donde especifique los instrumentos de control archivísticos a utilizar 
 y el sistema de gestión documental. 
 Artículo 21: Coordinarse con el personal de las dependencias para llevar a cabo de manera eficiente el 
@@ -258,9 +258,9 @@ servidores públicos pertenecientes al Sujeto Obligado, el Área Coordinadora de
 Oficial Mayor para que éste haga lo conducente. 
 CAPÍTULO Vll
 DEL GRUPO INTERDISCIPLINARIO
-Artículo 26: El Grupo Interdisciplinario, en coordinación con el Área Coordinadora de Archivo, será res­
+Artículo 26: El Grupo Interdisciplinario, en coordinación con el Área Coordinadora de Archivo, será res-
 ponsable de proponer lineamientos y estrategias para el manejo integral del archivo institucional, emitir 
-observaciones técnicas que contribuyan a la mejora continua de la gestión documental, diseñar herra­
+observaciones técnicas que contribuyan a la mejora continua de la gestión documental, diseñar herra-
 mientas de apoyo que fortalezcan los procesos archivísticos, y celebrar sesiones ordinarias de trabajo 
 que serán moderadas por el Área Coordinadora de Archivo, la cual tendrá a su cargo la elaboración de 
 las constancias correspondientes que documenten los acuerdos adoptados; asimismo, será atribución 
@@ -273,7 +273,7 @@ c)	 Área Coordinadora de Archivo Municipal
 d)	 Director de la Unidad de Transparencia y Estadística Municipal 
 e)	 Titular del Órgano Interno de Control
 f)	 Secretario General
- Artículo 28: Cuando se soliciten documentos con valores históricos, el Grupo interdisciplinario en con­
+ Artículo 28: Cuando se soliciten documentos con valores históricos, el Grupo interdisciplinario en con-
 junto con el Área coordinadora de archivo determinará la manera en que éstos puedan ser utilizados y 
 removidos de su lugar de resguardo para su consulta, velando siempre por su integridad del documento.
 
@@ -296,7 +296,7 @@ f)	 Fondo
 g)	 Sección 
 h)	 Serie 
 i)	 Sub serie en caso de existir 
-Artículo 30: El Inventario documental se utilizará cuando se hagan transferencias, movimientos en ge­
+Artículo 30: El Inventario documental se utilizará cuando se hagan transferencias, movimientos en ge-
 neral o bajas documentales propios del Archivo Municipal, para que quede evidencia de ello debiendo 
 precisar cuándo se trata de bajas documentales, transferencias o movimientos en general, debiendo 
 contener por lo menos lo siguiente;
@@ -355,7 +355,7 @@ Segundo. - El Programa Anual debe estar listo a más tardar el 01 de diciembre d
 presentado al Titular del sujeto obligado y Grupo interdisciplinario para su valoración y así cada año 
 siguiente. 
 Tercero. - El Grupo interdisciplinario se deberá conformar dentro de los primeros 60 días naturales 
-posteriores a la entrada en vigencia del presente Reglamento y así consecutivamente en las adminis­
+posteriores a la entrada en vigencia del presente Reglamento y así consecutivamente en las adminis-
 traciones siguientes. 
 Cuarto. - Los costos a que se refiere el presente Reglamento variarán de acuerdo a la Ley de Ingresos 
 Municipal vigente. 

@@ -13676,13 +13676,13 @@
     },
     {
       "id": "mun-acatlan-de-juarez-justicia-civica",
-      "title": "Reglamento de Policía y Buen Gobierno (Municipio de Acatlán de Juárez, Jalisco)",
+      "title": "Los bandos de policía y gobierno (Municipio de Acatlán de Juárez, Jalisco)",
       "scope": "jalisco",
       "authority": "Ayuntamiento de Acatlán de Juárez",
       "fetch_mode": "municipal",
-      "url": "http://www.ordenjuridico.gob.mx/./Estatal/JALISCO/Municipios/Acatlan/AcaReg01.pdf",
-      "pagina_oficial": "http://www.ordenjuridico.gob.mx/fichaOrdenamiento.php?idArchivo=34010&ambito=MUNICIPAL",
-      "origen": "compendio-federal",
+      "url": "https://acatlandejuarez.gob.mx/docs_trans/reglamentos/1-0-14.pdf",
+      "pagina_oficial": "https://acatlandejuarez.gob.mx/transparencia/articulo-15/",
+      "origen": "portal",
       "topics": [
         "justicia-civica",
         "municipio"
@@ -20695,13 +20695,14 @@
     },
     {
       "id": "mun-juanacatlan-archivo",
-      "title": "REGLAMENTO DEL ARCHIVO MUNICIPAL DE JUANACATLÁN (Municipio de Juanacatlán, Jalisco)",
+      "title": "Aprobacion del cumplimiento del catalogo de disposicion y guia de archivo documental y documento de seguridad (Municipio de Juanacatlán, Jalisco)",
       "scope": "jalisco",
       "authority": "Ayuntamiento de Juanacatlán",
       "fetch_mode": "municipal",
-      "url": "https://transparencia.info.jalisco.gob.mx/sites/default/files//REGLAMENTO%20DEL%20ARCHIVO%20MUNICIPAL%20DE%20JUANACATL%C3%81N.doc",
-      "pagina_oficial": "https://transparencia.info.jalisco.gob.mx/transparencia/municipio/273",
-      "origen": "ficha-estatal",
+      "url": "https://juanacatlan.gob.mx/transparencia_docs/articulo_8/1/G/RESOLUCIONES 2018-2019/2019/abril/acta de sesion ord num 3 comirte de transparencia.pdf",
+      "pagina_oficial": "https://juanacatlan.gob.mx/actas-transparencia.html",
+      "origen": "portal",
+      "anio": 2019,
       "topics": [
         "archivo",
         "municipio"
@@ -31618,13 +31619,13 @@
     },
     {
       "id": "mun-union-de-tula-justicia-civica",
-      "title": "REGLAMENTO DE POLICIA Y BUEN GOBIERNO (Municipio de Unión de Tula, Jalisco)",
+      "title": "REGLAMENTO DE POLICÍA Y BUEN GOBIERNO PARA EL MUNICIPIO DE UNIÓN DE TVLA, JALISCO (Municipio de Unión de Tula, Jalisco)",
       "scope": "jalisco",
       "authority": "Ayuntamiento de Unión de Tula",
       "fetch_mode": "municipal",
-      "url": "https://transparencia.info.jalisco.gob.mx/sites/default/files//REGLAMENTO%20DE%20POLICIA%20Y%20BUEN%20GOBIERNO_3.pdf",
-      "pagina_oficial": "https://transparencia.info.jalisco.gob.mx/transparencia/municipio/69",
-      "origen": "ficha-estatal",
+      "url": "http://uniondetula.gob.mx/filetransparencia/Articulo_8/Fraccion_II/d/Reglamentos%20Municipales/SEGURIDAD%20PÚBLICA/REGLAMENTO%20DE%20POLICÍA%20Y%20BUEN%20GOBIERNO%20PARA%20EL%20MUNICIPIO%20DE%20UNIÓN%20DE%20TVLA%2C%20JALISCO.pdf",
+      "pagina_oficial": "https://uniondetula.gob.mx/transparencia/fracc-2d/",
+      "origen": "portal",
       "topics": [
         "justicia-civica",
         "municipio"
@@ -33225,13 +33226,14 @@
     },
     {
       "id": "mun-zapopan-interior-ayuntamiento",
-      "title": "Reglamento Interno del Ayuntamiento y la Administración Pública Municipal de Zapopan, Jalisco (Municipio de Zapopan, Jalisco)",
+      "title": "Reglamento del Ayuntamiento de Zapopan, Jalisco. (Municipio de Zapopan, Jalisco)",
       "scope": "jalisco",
       "authority": "Ayuntamiento de Zapopan",
       "fetch_mode": "municipal",
-      "url": "http://www.ordenjuridico.gob.mx/./Estatal/JALISCO/Municipios/Zapopan/ZPPReg30.pdf",
-      "pagina_oficial": "http://www.ordenjuridico.gob.mx/fichaOrdenamiento.php?idArchivo=34051&ambito=MUNICIPAL",
-      "origen": "compendio-federal",
+      "url": "https://servicios.zapopan.gob.mx:8000/wwwportal/publicfiles/descargasEnlaces/09-2026/Reglamento%20del%20Ayuntamiento%20de%20Zapopan%2C%20Jalisco._0.pdf",
+      "pagina_oficial": "https://www.zapopan.gob.mx/v3/normatividad/reglamentos-de-aplicacion-municipal",
+      "origen": "portal",
+      "anio": 2026,
       "topics": [
         "interior-ayuntamiento",
         "municipio"
@@ -34431,6 +34433,91 @@
         "pilar-02",
         "pilar-05",
         "pilar-06"
+      ]
+    },
+    {
+      "id": "mun-degollado-padron-licencias",
+      "title": "Reglamento de Licencias y Comercios del Municipio de Degollado, Jalisco. (Municipio de Degollado, Jalisco)",
+      "scope": "jalisco",
+      "authority": "Ayuntamiento de Degollado",
+      "fetch_mode": "municipal",
+      "url": "https://degollado.gob.mx/wp-content/uploads/2024/03/REGLAMENTO-DE-LICENCIAS-Y-COMERCIOS-DEL-MUNICIPIO-DE-DEGOLLADO-JALISCO.pdf",
+      "pagina_oficial": "https://degollado.gob.mx/articulo-15/",
+      "origen": "portal",
+      "anio": 2024,
+      "topics": [
+        "padron-licencias",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-degollado",
+      "pillars": [
+        "pilar-02",
+        "pilar-06"
+      ]
+    },
+    {
+      "id": "mun-huejuquilla-el-alto-presupuesto-egresos",
+      "title": "Presupuesto de Egresos Municipal 2025 (Municipio de Huejuquilla el Alto, Jalisco)",
+      "scope": "jalisco",
+      "authority": "Ayuntamiento de Huejuquilla el Alto",
+      "fetch_mode": "municipal",
+      "url": "https://app-sapumu.sfo2.digitaloceanspaces.com/huejuquilla/content/2025/02/1047/hYNqY6l6Aq.xlsx",
+      "pagina_oficial": "https://huejuquillaelalto.gob.mx/municipio/transparencias",
+      "origen": "portal",
+      "anio": 2025,
+      "alojado_en": "app-sapumu.sfo2.digitaloceanspaces.com",
+      "topics": [
+        "presupuesto-egresos",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-huejuquilla-el-alto",
+      "pillars": [
+        "pilar-02",
+        "pilar-11"
+      ]
+    },
+    {
+      "id": "mun-sayula-presupuesto-egresos",
+      "title": "Presupuesto de Egresos Municipal. (Municipio de Sayula, Jalisco)",
+      "scope": "jalisco",
+      "authority": "Ayuntamiento de Sayula",
+      "fetch_mode": "municipal",
+      "url": "http://www.sayula.gob.mx/Transparencia/art8/Fraccion5/a/2026/MUNICIPAL.xlsx",
+      "pagina_oficial": "http://www.sayula.gob.mx/Articulo8FVa.html",
+      "origen": "portal",
+      "anio": 2026,
+      "topics": [
+        "presupuesto-egresos",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-sayula",
+      "pillars": [
+        "pilar-02",
+        "pilar-11"
+      ]
+    },
+    {
+      "id": "mun-tlajomulco-de-zuniga-presupuesto-egresos",
+      "title": "Presupuesto 2026 (Municipio de Tlajomulco de Zúñiga, Jalisco)",
+      "scope": "jalisco",
+      "authority": "Ayuntamiento de Tlajomulco de Zúñiga",
+      "fetch_mode": "municipal",
+      "url": "https://www.tlajomulco.gob.mx/sites/default/files/transparencia/presupuestos/Egresos_presupuesto_2026.xlsx",
+      "pagina_oficial": "https://transparencia.tlajomulco.gob.mx/transparencia/articulo-8/presupuesto",
+      "origen": "portal",
+      "anio": 2026,
+      "topics": [
+        "presupuesto-egresos",
+        "municipio"
+      ],
+      "enabled": true,
+      "category": "municipio-tlajomulco-de-zuniga",
+      "pillars": [
+        "pilar-02",
+        "pilar-11"
       ]
     }
   ]
